@@ -1,0 +1,1181 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:19:20.207769+08:00",
+  "fetched_ids": [
+    "pubmed:43105795",
+    "pubmed:43105557",
+    "pubmed:43113881",
+    "pubmed:43113880",
+    "pubmed:43105728",
+    "pubmed:43115545",
+    "pubmed:43114048",
+    "pubmed:43109308",
+    "pubmed:43114845",
+    "pubmed:43112433",
+    "pubmed:43111747",
+    "pubmed:43111738",
+    "pubmed:43111715",
+    "pubmed:43111666",
+    "pubmed:43111663",
+    "pubmed:43111624",
+    "pubmed:43111522",
+    "pubmed:43111449",
+    "pubmed:43109643",
+    "pubmed:43109355",
+    "pubmed:43109147",
+    "pubmed:43109145",
+    "pubmed:43108930",
+    "pubmed:43108763",
+    "pubmed:43108649",
+    "pubmed:43108489",
+    "pubmed:43108463",
+    "pubmed:43108244",
+    "pubmed:43110130",
+    "pubmed:43110128",
+    "pubmed:43106666",
+    "pubmed:43106262",
+    "pubmed:43112622",
+    "pubmed:43104600",
+    "pubmed:43104122",
+    "pubmed:43103914",
+    "pubmed:43103878",
+    "pubmed:43103877",
+    "pubmed:43103732",
+    "pubmed:43103718",
+    "pubmed:43103712",
+    "pubmed:43103563",
+    "pubmed:43103562",
+    "pubmed:43103367",
+    "pubmed:43103304",
+    "pubmed:43110726",
+    "pubmed:43103226",
+    "pubmed:43111021",
+    "pubmed:43114112",
+    "pubmed:43115033",
+    "pubmed:43115032",
+    "pubmed:43113152",
+    "pubmed:43112745",
+    "pubmed:43109083",
+    "pubmed:43110488",
+    "pubmed:43115560",
+    "pubmed:43115462",
+    "pubmed:43109066",
+    "pubmed:43105905",
+    "pubmed:43105605",
+    "pubmed:43105232",
+    "pubmed:43104981",
+    "pubmed:43105537",
+    "pubmed:43105519",
+    "pubmed:43112004",
+    "pubmed:43108133",
+    "pubmed:43113943",
+    "pubmed:43114515",
+    "pubmed:43114399",
+    "pubmed:43114355",
+    "pubmed:43108096",
+    "pubmed:43108865",
+    "pubmed:43108114",
+    "pubmed:43114525",
+    "pubmed:43114876",
+    "pubmed:43111208",
+    "pubmed:43106816",
+    "biorxiv:10.64898/2026.11.26.769439",
+    "biorxiv:10.64898/2026.11.25.769346",
+    "rss:15e8ef1877d631cd",
+    "rss:a517d55ee1f5d794",
+    "rss:ac2bf08b0bbeed32",
+    "rss:02ef795303045583",
+    "rss:4c7c16c6125afb98",
+    "rss:d58e3dd32fe5d9ee",
+    "rss:359859ab329a54be",
+    "rss:7fda430c7dbfbb3f",
+    "rss:0e3c299515a95a81",
+    "rss:af291a44b321299f",
+    "rss:4789cf005310c74b",
+    "rss:7c8f6e1d4638d400",
+    "rss:5c1951a2511c731a",
+    "rss:6cec2e8d6dea4804",
+    "rss:9b525d419f56636d",
+    "rss:4617356640f4b5c8",
+    "rss:397af5626a5418d0",
+    "rss:c5bf62ef6cf1fb7a",
+    "rss:fce196538eda423a",
+    "rss:dfe406c26fbb8355",
+    "rss:48bfe92fb2e7e1f5",
+    "rss:f6703ccb9fdaa3e5",
+    "rss:e14a5632f659792e",
+    "rss:7193fa5194ab80d0",
+    "rss:f42a157d0abbe145",
+    "rss:34ae1e813dd18c27",
+    "rss:32c1befc6a8990d0",
+    "rss:5882a821c35e475c",
+    "rss:0ef63a9f71bc4cf5",
+    "ema:681ff8dc55a961ec",
+    "ema:58e14fa92b1d885b",
+    "ema:fda51eba7d0213c2",
+    "ema:5932dfc8f2e46892",
+    "ema:69e32d2362a433f0",
+    "ema:9ac360af1a1ccc60",
+    "ema:c12b505a690a52cb",
+    "ema:d1f1b0ebb1361654",
+    "ema:34d5266a4c33a995",
+    "ema:e2a395dd9eb5316f",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "pbc:27585c75bd907191",
+    "pbc:836a3736a95e15a1",
+    "pbc:48521fe439092c06",
+    "pbc:b118f58bb380e374",
+    "pbc:57f099da2140f00d",
+    "pbc:7d4d3700236e4423",
+    "pbc:a793020af84b25cf",
+    "pbc:bc441341540f7cd2",
+    "pbc:b03c4c3e4e5d6e0d",
+    "pbc:c9c2a664dfef06be",
+    "pbc:a515c1196a04ffd0",
+    "pbc:a4f4a83e9f442fa1",
+    "pbc:e7245ba10a6c39da",
+    "nhsa:5e2bc46bd3e688f4",
+    "nhsa:b0605967c10fe0d2",
+    "nhsa:d689e30d66fd67d0",
+    "nhsa:771a09fb34232774",
+    "nhsa:59bd6c3bca91e204",
+    "nhsa:cad26d4e14842bf0",
+    "nhsa:e9696a61fa25c9f8",
+    "nhsa:f6805023c4aed1ff",
+    "nhsa:921dfe1287c30de5",
+    "nhsa:cc0854052b3c999b",
+    "rss:918119b97d22407d",
+    "rss:a7cf6815d7e06832",
+    "rss:421841b9f134c1a7",
+    "rss:2fb78c77ddc3c48b",
+    "rss:5b23d2436c25024d",
+    "rss:6e7f073ccc2e7965",
+    "rss:57c260d39b61c459",
+    "rss:b13885c65c3dcbb9",
+    "rss:4dc6c6490d75196c",
+    "rss:4201990503e1793f",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:5d2eb708222dfe77",
+    "rss:454af483986caafd",
+    "rss:b0558878cc433ef8",
+    "rss:e38c92a7cefc59fe",
+    "rss:dd875e3abb805b46",
+    "rss:ddcdbef63b1fc022",
+    "rss:6c31d4893839b85f",
+    "rss:81fa53dfe6aa3fd9",
+    "rss:13d16a0e4bbd24f9",
+    "rss:2ccb6e4a9e0a2dda",
+    "rss:882e8ff3e67a8578",
+    "rss:1201a2117f939c86",
+    "rss:8bfa4ea16b24ff5d",
+    "rss:49571635069c0ef1",
+    "rss:c832112cdee2a8a9",
+    "rss:a9133b366dc9b588",
+    "rss:33c0641f91f3a48b",
+    "rss:b3f84be7b68d31ca",
+    "rss:300a732e22914ea6",
+    "rss:e4f462a8bf15453b",
+    "rss:73ffbd7264b7bfb9",
+    "rss:958f91cc41231ceb",
+    "rss:b497e1c348128916",
+    "rss:9f6621ea5066ce49",
+    "rss:f8346b1ef3e4ade6",
+    "rss:2d59d538532c0063"
+  ],
+  "stats": {
+    "fetched": 182,
+    "new_items": 96,
+    "kept": 37,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43109083",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity.",
+            "abstract": "Transcriptional control arises from the specific recognition of promoter DNA by transcription factors (TFs), forming the basis of cellular information processing and gene regulation. In synthetic biology, TF-promoter interactions are assembled into genetic circuits to program cellular behaviors. To ensure expected circuit performance, most synthetic genetic circuits rely on combinations of well-characterized and orthogonal transcriptional regulations. This reliance minimizes cross talk but constrains circuit complexity and information integration. Engineering transcriptional regulators with programmable or hybrid promoter-recognition properties, so that a single regulatory element can address multiple promoters, could therefore expand the design space of synthetic regulatory systems. However, it remains unclear whether hybrid functions can be created by mixing amino-acid sequences. Here, we show that a variational autoencoder (VAE) trained on LuxR-family DNA-binding domains can generate transcriptional activators with hybrid and partially novel promoter-recognition properties. By sampling intermediate regions of the VAE-learned latent space, we designed hybrid DNA-binding proteins that activate both the lux and las promoters. Sort-seq assays together with individual in vivo assays revealed that a subset of functional variants exhibited dual promoter activation while maintaining sequence-selective DNA recognition. Together, these results provide a data-driven strategy for exploring functional intermediate sequences between closely related proteins.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43109083/",
+            "journal": "Nucleic acids research",
+            "authors": "Okuda, Minami, Aiko, et al.",
+            "published": "2026-11-23",
+            "doi": "10.1093/nar/gkag1269"
+          },
+          "score": 85,
+          "score_reason": "生成式AI设计转录激活因子，基因线路核心",
+          "title_cn": "基于生成式AI设计具有杂合DNA结合特异性的转录激活蛋白",
+          "one_liner": "用VAE在LuxR家族DNA结合域潜空间采样，生成能同时激活lux与las启动子的杂合转录激活因子。",
+          "key_findings": [
+            "以LuxR家族DNA结合域训练变分自编码器，采样潜空间中间区域设计杂合蛋白。",
+            "Sort-seq结合体内单克隆验证，部分变体实现双启动子激活且保持序列选择性识别。",
+            "证明混合氨基酸序列可产生杂合启动子识别功能，拓展合成回路设计空间。"
+          ],
+          "why_it_matters": "为合成生物学提供数据驱动的调控元件设计策略，可突破正交元件数量限制，提升基因回路复杂度与信息整合能力，值得关注其工程化落地。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43106816",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.",
+            "abstract": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling paradigms to enable the generation of proteins with computationally predicted functions at scale. Trained on sequences, three-dimensional structures and annotations for 128 million proteins across the evolutionary landscape, ProDiT generates diverse, novel proteins that are computationally predicted to preserve known active- and binding-site motifs and can be conditioned on a wide range of molecular functions, spanning 463 Gene Ontology terms. We introduce a diffusion sampling protocol to design proteins with multiple functional states, and illustrate this protocol by computationally scaffolding enzymatic active sites from carbonic anhydrase and lysozyme such that they are predicted to be deactivated by a calcium effector. Our results showcase the capacity of ProDiT to satisfy design specifications inaccessible to existing generative models, thereby expanding the protein design toolkit.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43106816/",
+            "journal": "Nature machine intelligence",
+            "authors": "Jing, Sappington, Bafna, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1038/s42256-026-01329-2"
+          },
+          "score": 85,
+          "score_reason": "多模态扩散生成功能蛋白，蛋白设计突破",
+          "title_cn": "多模态扩散模型生成具有计算预测功能和多状态的蛋白质",
+          "one_liner": "ProDiT多模态扩散模型可规模化生成具预测功能与多状态的新型蛋白质。",
+          "key_findings": [
+            "融合序列与结构建模，基于1.28亿蛋白训练，覆盖463个GO功能条目",
+            "生成蛋白保留已知活性位点和结合位点基序，并可按分子功能条件生成",
+            "提出扩散采样协议设计多功能状态蛋白，如钙效应器可失活的酶活性位点"
+          ],
+          "why_it_matters": "为合成生物学提供可按功能与状态定制蛋白的生成工具，利于酶设计与调控元件开发，值得关注其可设计性与实验验证前景。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43115032",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Csy4-dependent mRNA processing to produce gRNAs expressed from Pol II-recruiting promoters for inducible and tissue-specific gene modulation.",
+            "abstract": "CRISPR guide RNAs (gRNAs) are typically expressed from RNA polymerase III promoters, which are constitutively active and cannot restrict editing to a chosen tissue. RNA polymerase II (Pol II) promoters offer constitutive, inducible, and tissue-specific expression but require post-transcriptional processing to release functional gRNAs. The bacterial endoribonuclease Csy4 can perform this processing, and Csy4-mediated gRNA-array processing has been demonstrated in cultured cells; whether it can confer spatial and temporal control of editing in vivo has remained untested. Here, we adapt Csy4-dependent processing of Pol II transcripts for use in mice. We optimize an adeno-associated virus compatible transcript that co-expresses Csy4 and one or more gRNAs and show that efficient editing is contingent on Csy4 activity. The same architecture supports multiplexed gRNA arrays, transcriptional activation, precise mutation by prime editing, and tissue-specific and/or doxycycline-inducible genome engineering, enabling tissue-restricted editing that can be gated by induction. Integrating the Csy4 expression cassette at a safe-harbor locus by zygote injection produced founder mice with lineage-restricted editing, recreating a hereditary multiple exostoses model in 3 months without multigenerational breeding. This platform extends Pol II-driven, Csy4-processed gRNA expression to controllable in vivo gene modulation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43115032/",
+            "journal": "Nucleic acids research",
+            "authors": "Hunt, Qian, Kehrer, et al.",
+            "published": "2026-11-23",
+            "doi": "10.1093/nar/gkag1317"
+          },
+          "score": 82,
+          "score_reason": "Csy4介导Pol II gRNA，CRISPR体内时空控制",
+          "title_cn": "Csy4依赖的mRNA加工实现Pol II启动子驱动的gRNA表达，用于诱导型和组织特异性基因调控",
+          "one_liner": "在小鼠中利用Csy4切割Pol II转录本释放gRNA，实现组织特异和可诱导的体内基因编辑。",
+          "key_findings": [
+            "优化AAV兼容转录本共表达Csy4与gRNA，编辑效率依赖Csy4活性。",
+            "支持多gRNA阵列、转录激活、prime editing及多西环素诱导编辑。",
+            "安全港位点整合可三月内建遗传性多发性骨软骨瘤模型。"
+          ],
+          "why_it_matters": "为合成生物学提供可时空控制的体内CRISPR工具，突破Pol III启动子组成型限制，利于疾病建模与精准基因治疗。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43108133",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Sequence Display generates large-scale sequence-activity datasets for reprogramming SlugCas9 toward difficult-to-access PAMs.",
+            "abstract": "Protospacer adjacent motif (PAM) requirements constrain the targeting scope of CRISPR-Cas9 systems and limit genome editing applications that require precise nuclease positioning. Although broad-PAM and near-PAMless Cas9 variants have expanded the editable genome, robust targeting across certain PAM families remains difficult, particularly at NNAN PAMs. Here, we apply Sequence Display to generate multiplexed, large-scale sequence-activity datasets for Staphylococcus lugdunensis Cas9 (SlugCas9) across the NNAN PAM family, including NNAA, NNAT, NNAC and NNAG. These datasets quantitatively resolve how individual and combinatorial mutations reshape nuclease activity across distinct PAM contexts. By integrating Sequence Display-derived datasets with protein language models, we construct fine-grained activity landscapes and identify SlugCas9 variants with enhanced and broadened activity across NNAN PAMs. The resulting variants reprogram PAM recognition beyond the native G-compatible landscape of SlugCas9 and enable improved base editing at selected endogenous NNAN-constrained sites in cultured mammalian cells, including disease-relevant sites in APOC3 and PCSK9. Together, our results establish a strategy for reprogramming PAM preference in compact Cas9 nucleases and highlight Sequence Display as a general platform for evolving genome editors toward specific and difficult-to-access PAM spaces.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43108133/",
+            "journal": "Nature communications",
+            "authors": "Cheng, Zheng, Ding, et al.",
+            "published": "2026-10-30",
+            "doi": "10.1038/s41467-026-79035-1"
+          },
+          "score": 82,
+          "score_reason": "Sequence Display重编程Cas9 PAM，编辑工具重要进展",
+          "title_cn": "Sequence Display 生成大规模序列-活性数据集，重编程 SlugCas9 以靶向难及 PAM",
+          "one_liner": "用 Sequence Display 构建 SlugCas9 在 NNAN PAM 上的大规模活性数据，结合蛋白语言模型获得广谱高活性变体。",
+          "key_findings": [
+            "Sequence Display 高通量测定 SlugCas9 在 NNAA/NNAT/NNAC/NNAG 四类 PAM 上的序列-活性数据",
+            "整合蛋白语言模型构建精细活性景观，解析单点与组合突变对 PAM 偏好的重塑",
+            "所得变体突破原生 G 兼容限制，在 APOC3、PCSK9 等内源位点提升碱基编辑"
+          ],
+          "why_it_matters": "为紧凑型 Cas9 的 PAM 重编程提供可复用平台，直接拓展碱基编辑可及位点，对深圳做基因编辑工具改造与疾病位点治疗开发有参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.11.25.769346",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+            "abstract": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an -synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769346v1",
+            "journal": "bioRxiv · bioinformatics",
+            "authors": "Zhao, Y.,  Gao, Z.,  Wang, J.,  Wang, K.,  Chen, J.,  Gu, C.,  Heng, P.-A.,  Hsi",
+            "published": "NA",
+            "doi": "10.64898/2026.11.25.769346"
+          },
+          "score": 80,
+          "score_reason": "LLM进化蛋白设计程序，设计新范式",
+          "title_cn": "DASTevolve：用大语言模型演化可执行的蛋白质设计程序",
+          "one_liner": "DASTevolve 用双抽象语法树表示设计任务，让 LLM 依据评估反馈修订可执行设计程序。",
+          "key_findings": [
+            "功能树定义目标与状态关系，结构树限定各目标允许编辑的位置。",
+            "α-突触核蛋白结合剂设计中，最佳候选 pLDDT 63.1，优于单树对照的 52.9。",
+            "酶骨架重设计中，前 10 个接受提案有 4 个修订了编辑规则或功能映射。"
+          ],
+          "why_it_matters": "对多目标蛋白工程，它把设计目标与序列编辑可追溯地连接，LLM 据反馈自动改程序，适合合成生物学中酶与结合剂的多目标优化。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43111522",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Advances in the design, mechanism and clinical translation of engineered bacteria in cancer therapy.",
+            "abstract": "Engineered bacterial therapies have emerged as a promising class of living therapeutics for cancer treatment, enabled by intrinsic tumor tropism, programmable genetic circuits, and versatile payload delivery. Advances in synthetic biology have shifted the field from attenuated live bacteria toward intelligent and controllable systems capable of environmental sensing and precise therapeutic regulation, offering new strategies to address tumor immune suppression, limited targeting specificity, and therapeutic resistance. This review summarizes recent progress in engineered bacteria-based cancer therapy, with particular emphasis on rational chassis selection and safety engineering, modular genetic design, tumor-responsive and externally controllable regulatory systems, therapeutic payloads and mechanisms of action, and the critical barriers to clinical translation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43111522/",
+            "journal": "Acta biochimica et biophysica Sinica",
+            "authors": "Fu, Liao, Wang, et al.",
+            "published": "2026-11-30",
+            "doi": "10.3724/abbs.2026207"
+          },
+          "score": 78,
+          "score_reason": "工程菌癌症治疗，合成生物学线路与转化",
+          "title_cn": "工程化细菌肿瘤治疗：设计、机制与临床转化进展",
+          "one_liner": "综述工程化细菌抗癌疗法的底盘选择、模块化基因线路、可控调控与临床转化瓶颈。",
+          "key_findings": [
+            "从减毒活菌转向可感知环境、精准调控的智能活体治疗系统",
+            "涵盖底盘与安全工程、模块化基因设计、肿瘤响应及外部可控调控",
+            "系统梳理效应载荷、作用机制及临床转化的关键障碍"
+          ],
+          "why_it_matters": "为合成生物学活体治疗提供设计框架与转化路线图，对肿瘤靶向递送与基因线路研究者有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43112745",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D.",
+            "abstract": "KRAS is one of the most frequently mutated oncogenes in human cancer, and KRAS G12D is the predominant substitution in pancreatic ductal adenocarcinoma. We set out to design single-domain antibody fragments (nanobodies) against the Switch-II pocket (S-IIP) of KRAS G12D using a Boltz-based pipeline, but instead report an audit of that pipeline, which is the substantive result of this work. A total of 30,000 candidates were generated against the KRAS G12D structure (PDB: 8F0M): 29,000 in a single job that specified no epitope residues, and 1000 in a pilot that specified the 13 S-IIP residues. Composite-score ranking by binding confidence, interface-predicted TM-score (ipTM), and predicted aligned error selected ten candidates, all from the epitope-free job. Structural audit of the predicted complexes shows that none of the ten contacts any S-IIP residue: all ten dock on the α4-α5 face, with their nearest atoms 19-22 Å from Asp12 and at least 9.7 Å from the nearest epitope atom. A symmetric control panel of 112 predictions establishes two further points. First, the candidates do not discriminate residue 12: they reach ipTM 0.91-0.95 on G12D, wild-type, G12V, and G12R KRAS alike, in either nucleotide state, and contact no epitope residue in any sample, so we withdraw the G12D-selectivity claim of the submitted version. Second, the scoring function is miscalibrated against the one interaction in the panel that is known to exist: the 12D5 monobody, whose S-IIP engagement is established crystallographically, scored ipTM 0.57-0.70, below every candidate that never approaches the pocket. Replicate 100 ns all-atom simulations show that the predicted α4-α5 interfaces persist in the force field, which speaks to the force field, not evidence that those interfaces exist. No molecule reported here has been expressed, folded, or subjected to any physical measurement; polyspecificity has not been assessed, and several values reported in the submitted version proved irreproducible and have been withdrawn. Three transferable lessons follow: binding confidence is site-agnostic unless the epitope is specified; a wild-type comparison is uninterpretable unless both arms run in the same mode and the predicted complexes occupy the mutated site; and equilibration must be verified against the predicted pose, with per-chain RMSD never offered as evidence of interface stability.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43112745/",
+            "journal": "Biochemical and biophysical research communications",
+            "authors": "Viknesh, Desai, Alothaim, et al.",
+            "published": "2026-11-23",
+            "doi": "10.1016/j.bbrc.2026.154927"
+          },
+          "score": 78,
+          "score_reason": "纳米抗体de novo设计审计，蛋白质设计重要",
+          "title_cn": "从头设计纳米抗体中的位点无关结合置信度：对靶向 KRAS G12D 的 3 万序列 Boltz 设计流程的结构审计",
+          "one_liner": "Boltz 流程生成的 3 万条纳米抗体候选均未结合 KRAS G12D 的 S-IIP 表位，评分函数存在误校准。",
+          "key_findings": [
+            "3 万条候选中选出 10 条，全部落在 α4-α5 面，距 Asp12 19-22 Å，无一接触 S-IIP 残基。",
+            "候选对 G12D、野生型、G12V、G12R 的 ipTM 均为 0.91-0.95，无突变选择性，原 G12D 选择性结论撤回。",
+            "已知结合 S-IIP 的 12D5 monobody 仅得 ipTM 0.57-0.70，低于所有未接近口袋的候选，评分函数误校准。"
+          ],
+          "why_it_matters": "对用 AI 做结合物设计的团队是重要警示：不指定表位时结合置信度与位点无关，评分不可靠，且所有结果均未经湿实验验证。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43114876",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Adenine Base Editing for p53 Targeting: A Safer Cancer Immunotherapy.",
+            "abstract": "The p53 pathway is important in cellular responses to DNA damage, often limiting CAR-T engineering when nuclease-induced double-strand breaks (DSBs) activate stress programs that impair viability, expansion, and persistence. Adenine base editors (ABEs) enable precise A→G conversions without DSBs, decreasing p53 activation and downstream genotoxic stress. Research has indicated that ABE-edited CAR-T cells exhibit higher proliferation rates, lower genomic instability, and improved functional durability versus Cas9-edited counterparts, with decreased risk of TP53-deficient clonal selection. Mechanistic evidence from transcriptomic and chromatin profiling supports minimal DDR activation under ABE, while preclinical studies indicate superior tumor clearance and scalability for allogeneic manufacturing. This review synthesizes current understanding of p53 modulation by ABE in CAR-T engineering, compares ABE and Cas9 performance, evaluates delivery and safety considerations, and outlines potential clinical and regulatory pathways for developing safer and more persistent immunotherapies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43114876/",
+            "journal": "Iranian biomedical journal",
+            "authors": "Rezaei, Ranjbar",
+            "published": "2026-06-06",
+            "doi": "10.22034/IBJ.30.5.290"
+          },
+          "score": 78,
+          "score_reason": "碱基编辑p53靶向CAR-T，编辑应用重要",
+          "title_cn": "腺嘌呤碱基编辑靶向 p53：更安全的癌症免疫治疗",
+          "one_liner": "综述指出 ABE 无 DSB 编辑 CAR-T 可降低 p53 激活，提升持久性与安全性。",
+          "key_findings": [
+            "ABE 实现 A→G 精准转换且不产生双链断裂，减少 p53 激活与基因毒性应激。",
+            "相比 Cas9 编辑，ABE 编辑的 CAR-T 增殖更快、基因组更稳定、功能更持久。",
+            "转录组与染色质图谱显示 ABE 下 DDR 激活极少，临床前肿瘤清除更优。"
+          ],
+          "why_it_matters": "为 CAR-T 及通用细胞治疗提供低基因毒性编辑策略，降低 TP53 缺失克隆风险，对合成生物学改造免疫细胞的安全设计有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43108489",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+            "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43108489/",
+            "journal": "Genomics, proteomics & bioinformatics",
+            "authors": "Hu, He, Li, et al.",
+            "published": "2026-11-30",
+            "doi": "10.1093/gpbjnl/qzag107"
+          },
+          "score": 75,
+          "score_reason": "蛋白质设计基准与综述，直接相关",
+          "title_cn": "PRIDE：面向深度学习结构引导蛋白质设计的综述与基准",
+          "one_liner": "提出PRIDE基准数据集与统一评价指标，系统综述并横向比较现有蛋白质设计方法。",
+          "key_findings": [
+            "构建结构引导蛋白质设计的基准数据集，并给出数据构造流程",
+            "提出新的统一评价指标，缓解数据集与指标不一致导致的比较困难",
+            "对现有方法分类综述，并在基准上对比代表性方法性能"
+          ],
+          "why_it_matters": "为蛋白质设计提供统一评测口径，便于合成生物学团队公平比较生成模型、选型与复现，降低方法验证成本。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43109643",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From vaccines to new modalities: The expanding clinical landscape of mRNA therapeutics.",
+            "abstract": "Messenger RNA (mRNA) therapeutics have expanded rapidly from a vaccine platform to a versatile drug modality with broad clinical potential. In this review, we compiled a comprehensive inventory of mRNA-based candidates that have entered clinical testing, including conventional linear mRNA, self-amplifying RNA, and circular RNA modalities. We organized these candidates into six application categories: prophylactic vaccines, therapeutic cancer vaccines, immunomodulatory therapeutics, protein replacement and supplementation therapies, gene therapies, and cell therapies. For each category, we summarized representative clinical programs and their trial status. For gene and cell therapies, we further discuss emerging mRNA-enabled modalities that combine mRNA with established therapeutic frameworks, including ex vivo transient expression of chimeric antigen receptors and T-cell receptors in T cells, in vivo immune-cell programming, and gene editing using nuclease or base-editing components. Despite these advances, key translational challenges remain, including off-target biodistribution, immunogenicity and barriers to redosing, and weak thermostability. Continued innovation in delivery systems, immunomodulation, and product design is expected to address these hurdles and broaden the clinical application of mRNA-based medicines.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43109643/",
+            "journal": "Chinese medical journal",
+            "authors": "Niu, Tian, Luo, et al.",
+            "published": "2026-11-30",
+            "doi": "10.1097/CM9.0000000000004388"
+          },
+          "score": 74,
+          "score_reason": "mRNA疗法全景含碱基编辑，新疗法相关",
+          "title_cn": "从疫苗到新模态：mRNA 疗法的临床版图持续扩展",
+          "one_liner": "综述系统梳理进入临床的 mRNA 疗法，涵盖线性 mRNA、自扩增 RNA 与环状 RNA 三大模态。",
+          "key_findings": [
+            "按预防疫苗、治疗性癌症疫苗、免疫调节、蛋白替代、基因治疗、细胞治疗六类归纳临床项目与试验状态。",
+            "基因与细胞治疗方向涵盖 CAR/TCR 的体外瞬时表达、体内免疫细胞编程及核酸酶或碱基编辑。",
+            "转化瓶颈集中在脱靶生物分布、免疫原性与再给药障碍、热稳定性差三方面。"
+          ],
+          "why_it_matters": "可快速掌握 mRNA 临床全景与竞争格局，为深圳的合成生物学递送、环状 RNA 与细胞治疗研发提供立项与差异化参考。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43113881",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Designing and Implementing Quorum Sensing-Controlled CRISPRi Circuits for Dynamic Cell Programming.",
+            "abstract": "Quorum sensing (QS)-regulated CRISPR interference (CRISPRi) circuits provide a robust and dynamic approach for automatic regulation in microbial systems. By integrating the LuxR/LuxI QS system with CRISPRi cassettes such as dCas9 and custom-designed sgRNAs, dynamic gene silencing can be achieved with temporal precision, without genome editing. This chapter presents a detailed methodology for designing, constructing, and implementing QS-CRISPRi circuits in Escherichia coli, with applications in metabolic engineering and microbial community control. Step-by-step protocols are provided for plasmid assembly, bacterial transformation, and fluorescence-based characterization. Together, these approaches enable robust, automatic, and dynamic regulation of microbial behavior for research and biotechnology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43113881/",
+            "journal": "Methods in molecular biology (Clifton, N.J.)",
+            "authors": "Abo-Hashesh, Sengupta, Liu, et al.",
+            "published": "2027-01-01",
+            "doi": "10.1007/978-1-0716-5691-4_12"
+          },
+          "score": 72,
+          "score_reason": "QS-CRISPRi基因线路方法学，直接相关",
+          "title_cn": "设计与实现群体感应控制的CRISPRi回路用于动态细胞编程",
+          "one_liner": "本章提供在大肠杆菌中构建QS-CRISPRi回路的详细方法，实现无需基因组编辑的动态基因沉默。",
+          "key_findings": [
+            "将LuxR/LuxI群体感应系统与dCas9及定制sgRNA整合，实现时序精确的动态基因沉默。",
+            "给出质粒组装、细菌转化及荧光表征的分步实验流程。",
+            "可应用于代谢工程与微生物群落控制。"
+          ],
+          "why_it_matters": "为合成生物学提供可复用的动态调控工具链，适合代谢工程与群落控制研究；方法学章节可直接指导实验搭建。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43108763",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
+            "abstract": "MOTIVATION: Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity.\nRESULTS: To address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Through extensive experiments, we demonstrate that AminSFlow excels at generating suitable residue sequences for desired protein scaffolds and exhibits excellent performance in a variety of application scenarios.\nAVAILABILITY AND IMPLEMENTATION: The source code of the proposed method are available at GitHub (https://github.com/alideroo/AminSFlow.).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/",
+            "journal": "Bioinformatics (Oxford, England)",
+            "authors": "Zhang, Lou, Chen, et al.",
+            "published": "2026-11-30",
+            "doi": "10.1093/bioinformatics/btag880"
+          },
+          "score": 72,
+          "score_reason": "蛋白质逆折叠生成模型，与蛋白质设计相关",
+          "title_cn": "AminSFlow：面向位置感知的离散流匹配用于蛋白质逆折叠",
+          "one_liner": "AminSFlow 用位置感知的离散流匹配框架，逐步精修序列先验，提升逆折叠的多样性与结构兼容性。",
+          "key_findings": [
+            "训练时构建结构先验到天然序列的离散概率路径，采用位置相关插值调度与兼容性加权。",
+            "推理时按残基特异性更新概率调制精修，并用伯努利采样引入随机性以保留序列多样性。",
+            "实验表明其能为目标骨架生成合适残基序列，在多种应用场景表现优异。"
+          ],
+          "why_it_matters": "逆折叠是蛋白质设计的关键环节；该框架兼顾位置约束与序列多样性，对合成生物学中酶与结合蛋白的从头设计有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43113880",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Developing and Characterizing Standardized QS Systems for Gram-Negative Bacteria.",
+            "abstract": "Advancing towards multicellular systems is a key objective in synthetic biology, as it enables the design of distributed and coordinated cellular behaviors. However, the development of such systems remains limited by the lack of standardized genetic tools and experimental workflows beyond traditional model organisms. This limitation is particularly evident in Pseudomonas putida, a non-model bacterium that is gaining increasing attention as a robust synthetic biological chassis. Here, we present an automated workflow for the standardization and characterization of quorum sensing (QS) systems, which act as intercellular communication channels. The workflow relies on the design of QS genetic modules as standardized parts compatible with the Standard European Vector Architecture (SEVA) and integrates the use of an automated liquid handling robot, the Opentrons OT-2. This protocol enables reproducible construction, measurement, and comparison of QS systems in P. putida, contributing to the expansion of standardized toolkits for multicellular synthetic biology in non-model hosts.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43113880/",
+            "journal": "Methods in molecular biology (Clifton, N.J.)",
+            "authors": "Múgica-Galán, Hueso-Gil, Goñi-Moreno",
+            "published": "2027-01-01",
+            "doi": "10.1007/978-1-0716-5691-4_11"
+          },
+          "score": 70,
+          "score_reason": "标准化QS元件与非模式底盘，线路工程相关",
+          "title_cn": "面向革兰氏阴性菌的标准化群体感应系统开发与表征",
+          "one_liner": "建立自动化流程，在恶臭假单胞菌中标准化构建并表征群体感应系统。",
+          "key_findings": [
+            "将QS遗传模块设计为兼容SEVA的标准化元件，便于复用与比较。",
+            "整合Opentrons OT-2液体处理机器人，实现构建与测量的自动化。",
+            "在非模式菌P. putida中实现QS系统的可重复构建、测量与比较。"
+          ],
+          "why_it_matters": "为合成生物学在多细胞体系与非模式底盘中的标准化工具箱扩展提供可复用方案，适合关注QS工程化与自动化实验流程的团队参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43115545",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Molecular engineering of zinc finger nucleases significantly enhances genome-editing efficiency in cells.",
+            "abstract": "Among the technologies used in the fields of biomedical sciences and medicine to edit genomes, zinc finger nucleases (ZFNs) are smaller in size than transcription activator-like effector nucleases and CRISPR-Cas9; therefore, ZFN-encoding DNAs are more easily packaged into viral vectors with a limited cargo space for in vivo delivery. Furthermore, ZFN patents expired in 2020, removing significant financial barriers to their clinical application. However, ZFNs with high genome editing activity are required. We previously increased the genome editing efficiency of ZFNs by 5% through targeted mutations; however, further enhancements were difficult. We herein significantly increased the genome editing efficiency of ZFNs by performing site-directed alanine scanning and using specific mutations identified using AlphaFold, Coot, and Rosetta. This structural engineering approach increased the baseline editing efficiency by up to 31% without increasing the off-target mutation rates. Our study provides a robust platform for high-efficiency, cost-effective genome editing using ZFNs, facilitating the next generation of clinical gene correction therapies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43115545/",
+            "journal": "Molecular therapy. Nucleic acids",
+            "authors": "Katayama, Watanabe, Kato, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1016/j.omtn.2026.103179"
+          },
+          "score": 68,
+          "score_reason": "AlphaFold辅助ZFN工程，编辑效率提升",
+          "title_cn": "锌指核酸酶的分子工程显著提升细胞内基因组编辑效率",
+          "one_liner": "通过结构导向的丙氨酸扫描与计算设计改造ZFN，编辑效率最高提升31%且不增加脱靶。",
+          "key_findings": [
+            "结合AlphaFold、Coot与Rosetta进行定点丙氨酸扫描，鉴定可提升活性的关键突变。",
+            "结构工程改造使基线编辑效率最高提高31%，脱靶突变率未上升。",
+            "ZFN体积小于TALEN和CRISPR-Cas9，更易装入容量有限的病毒载体用于体内递送。"
+          ],
+          "why_it_matters": "ZFN专利已于2020年到期，成本壁垒消除；高效低脱靶的ZFN可补充CRISPR在大片段递送受限场景的应用，对基因校正疗法开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43109147",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Chiral-Phase Liquid Chromatography-Mass Spectrometry Guided Engineering of Nonheme Iron Enzymes for Enantioselective Intermolecular Benzylic C(sp3)─H Azidation.",
+            "abstract": "Directed evolution enables the catalytic functions of enzymes to be improved through iterative rounds of mutagenesis and screening. The identification of an enzyme with a detectable level of activity serves as a universal requirement for the development of any new-to-nature biocatalytic reaction. However, validation of these initial hits can be challenging due to the low levels of activity exhibited by unoptimized enzymes for non-native reactions. Here we show that liquid chromatography-mass spectrometry (LC-MS) coupled with a chiral stationary phase provides a highly sensitive method for enantioselectivity determination, enabling unambiguous validation of trace enzymatic activity that would otherwise remain unexplored. Using this approach, we identified the nonheme iron oxygenase 4-hydroxyphenylpyruvate dioxygenase from Streptomyces avermitilis (SavHPPD) as a promising scaffold for enantioselective intermolecular C(sp3)─H azidation. Chiral LC-MS analysis was then utilized in combination with a high-throughput fluorogenic assay in a two-stage evolutionary campaign, yielding an engineered azidase that catalyzes the formation of chiral azide products in up to 85% yield and 92% enantiomeric excess (e.e.). This work expands the scope of enzymatic C(sp3)─H functionalization and, more importantly, establishes a general analytical strategy that will greatly facilitate the discovery and development of new biocatalytic reactions.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43109147/",
+            "journal": "Angewandte Chemie (International ed. in English)",
+            "authors": "Zhang, Huang",
+            "published": "2026-11-30",
+            "doi": "10.1002/anie.7315722"
+          },
+          "score": 65,
+          "score_reason": "定向进化非血红素酶，方法学有价值",
+          "title_cn": "手性液相色谱-质谱联用指导非血红素铁酶工程实现不对称分子间苄位C(sp3)─H叠氮化",
+          "one_liner": "用手性LC-MS灵敏检测痕量酶活，定向进化非血红素铁酶实现苄位C-H不对称叠氮化，e.e.达92%。",
+          "key_findings": [
+            "手性固定相LC-MS可灵敏测定对映选择性，验证原本难以检测的痕量新酶活。",
+            "以SavHPPD为骨架，结合荧光高通量筛选开展两轮进化获得叠氮化酶。",
+            "最优突变体催化产物收率85%、对映体过量92%。"
+          ],
+          "why_it_matters": "为合成生物学提供新生物催化反应与通用分析筛选策略，手性叠氮产物可用于药物中间体，方法可迁移至其他新酶发现。",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:359859ab329a54be",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+            "abstract": "Summit Therapeutics’ experimental cancer treatment ivonescimab beat Merck’s Keytruda in a global head-to-head study for the first time, Summit said Monday morning, likely answering a key question about the drug’s viability outside of China. When ...",
+            "url": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 90,
+          "score_reason": "依沃西单抗头对头击败K药里程碑",
+          "title_cn": "Summit宣布ivonescimab在全球肺癌试验中头对头击败Keytruda，属首次",
+          "one_liner": "Summit公布ivonescimab在全球肺癌头对头试验中首次击败默沙东Keytruda。",
+          "key_findings": [
+            "全球头对头研究首次证实ivonescimab疗效优于Keytruda",
+            "该结果或解答其在中国以外市场可行性的关键疑问",
+            "适应症为肺癌，具体数据尚未在摘要中披露"
+          ],
+          "why_it_matters": "双抗挑战PD-1霸主的关键临床验证，对肿瘤免疫药物研发与合成生物学抗体工程方向有参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "rss:f42a157d0abbe145",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+            "abstract": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
+            "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "依沃西单抗全球试验胜K药",
+          "title_cn": "Summit公布ivonescimab全球头对头试验中肺癌疗效超越Keytruda",
+          "one_liner": "Summit称其ivonescimab在中国以外肺癌头对头试验中首次击败默沙东Keytruda。",
+          "key_findings": [
+            "ivonescimab在非中国开展的肺癌头对头研究中疗效超过Keytruda",
+            "这是该药首次在中国以外头对头试验中胜出",
+            "Keytruda为默沙东重磅PD-1药物，此次对比具标志性意义"
+          ],
+          "why_it_matters": "头对头击败Keytruda是PD-1/VEGF双抗领域的里程碑，提示新一代免疫联合策略可能重塑肺癌一线格局，值得关注其机制与后续注册路径。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "rss:ac2bf08b0bbeed32",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "China cements status as global leader in clinical trials",
+            "abstract": "China now hosts the largest share of global industry-sponsored clinical trials, according to a new report from the research company IQVIA and the European Federation of Pharmaceutical Industries and Associations (EFPIA). Nearly 23% of trials ...",
+            "url": "https://endpoints.news/china-cements-status-as-global-leader-in-clinical-trials/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "中国临床试验地位，深圳相关",
+          "title_cn": "中国临床试验规模跃居全球首位",
+          "one_liner": "IQVIA与EFPIA报告显示，中国承接的全球产业界发起临床试验占比近23%，居全球第一。",
+          "key_findings": [
+            "中国占全球产业界发起临床试验近23%，份额居首",
+            "数据来自IQVIA与EFPIA联合发布的报告",
+            "反映跨国药企临床试验布局向中国转移"
+          ],
+          "why_it_matters": "中国临床试验资源与患者入组优势增强，对合成生物学衍生的新药管线而言，在华开展早期临床与转化研究的可行性和速度提升。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:d58e3dd32fe5d9ee",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
+            "abstract": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics. Biogen and METiS TechBio strike LNP research deal: The Chinese AI drug delivery company will receive “up ...",
+            "url": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "LNP合作及多企动态，相关",
+          "title_cn": "Biogen 与 METiS 达成 LNP 研究合作；诺华皮肤病药物结果喜忧参半",
+          "one_liner": "Biogen 与 AI 递送公司 METiS 达成 LNP 研究合作，诺华皮肤病药物结果喜忧参半。",
+          "key_findings": [
+            "Biogen 与 METiS TechBio 达成 LNP 研究合作，METiS 将获得预付款",
+            "诺华一款皮肤病药物研究结果喜忧参半",
+            "同期还有 Vertex、强生、先声药业等多项动态"
+          ],
+          "why_it_matters": "LNP 是 mRNA 与基因递送的核心载体，AI 设计递送系统对合成生物学读者有直接参考价值；诺华数据可作皮肤适应症对照。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:f6703ccb9fdaa3e5",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+            "abstract": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+            "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "BioNTech转向肿瘤，高管变动",
+          "title_cn": "BioNTech 聘请 GSK 肿瘤研发负责人任 CMO，加速转向肿瘤药",
+          "one_liner": "BioNTech 任命 GSK 肿瘤研发负责人为新任 CMO，进一步聚焦癌症药物。",
+          "key_findings": [
+            "新任 CMO 来自 GSK，曾任其肿瘤研发最高负责人。",
+            "BioNTech 借高管调整释放信号：未来重心转向肿瘤药。",
+            "公司此前以 Covid-19 mRNA 疫苗闻名，正拓展肿瘤管线。"
+          ],
+          "why_it_matters": "BioNTech 是 mRNA 肿瘤免疫治疗的重要玩家，高管变动可能影响其肿瘤管线推进节奏，值得关注其 mRNA 癌症疫苗与个体化新抗原疗法进展。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:02ef795303045583",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+            "abstract": "The FDA warned Candel Therapeutics that data the company plans to submit for a prostate cancer drug review are “incomplete,” providing feedback that took some Wall Street analysts by surprise and triggered a stock slide. ...",
+            "url": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "FDA数据质疑，前列腺癌药受挫",
+          "title_cn": "FDA指数据不完整，Candel前列腺癌药物申报受阻、股价大跌",
+          "one_liner": "FDA告知Candel其前列腺癌药物申报数据不完整，公司股价应声大跌。",
+          "key_findings": [
+            "FDA认定Candel计划提交的前列腺癌药物审评数据不完整",
+            "该反馈出乎部分华尔街分析师意料，并引发股价下滑",
+            "摘要未披露具体药物名称、临床数据及后续申报时间表"
+          ],
+          "why_it_matters": "对做肿瘤免疫/溶瘤病毒等合成生物学疗法转化的读者，这是监管沟通风险的实例：申报前数据完整性预沟通直接影响估值与开发节奏。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7fda430c7dbfbb3f",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "How Structure Therapeutics plans to break into the obesity pill market",
+            "abstract": "LONDON — Structure Therapeutics is hoping to prove that obesity pills can be as powerful as injections. Its lead candidate, called aleniglipron, is in two pivotal trials in obesity patients and patients with obesity and diabetes ...",
+            "url": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "口服减肥药竞争，新疗法关注",
+          "title_cn": "Structure Therapeutics 计划以口服肥胖药 aleniglipron 打入减肥药市场",
+          "one_liner": "Structure Therapeutics 拟证明口服肥胖药可媲美注射剂，先导候选药 aleniglipron 已进入两项关键临床试验。",
+          "key_findings": [
+            "aleniglipron 正在肥胖患者及肥胖合并糖尿病患者中开展两项关键临床试验。",
+            "公司目标是验证口服肥胖药疗效可与注射类减重药相当。",
+            "若成功，将切入由注射剂主导的肥胖治疗市场。"
+          ],
+          "why_it_matters": "口服小分子减重药若疗效接近注射剂，将改变肥胖治疗给药方式与可及性，对合成生物学改造多肽/小分子药物研发方向有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:a517d55ee1f5d794",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Trump administration health official Sara Brenner named acting head of FDA",
+            "abstract": "Sara Brenner, who has held multiple health posts in the Trump administration, will take over as acting commissioner of the FDA, HHS Secretary Robert F. Kennedy Jr. announced on Monday. Jeff ...",
+            "url": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "FDA人事变动，影响监管走向",
+          "title_cn": "Sara Brenner 被任命为 FDA 代理局长",
+          "one_liner": "特朗普政府卫生官员 Sara Brenner 出任 FDA 代理局长，接替 Jeff 相关职务。",
+          "key_findings": [
+            "HHS 部长 Robert F. Kennedy Jr. 于周一宣布该任命。",
+            "Brenner 曾在特朗普政府担任多个卫生职位。",
+            "摘要未披露具体政策方向或药品审评安排。"
+          ],
+          "why_it_matters": "FDA 领导层变动可能影响新药审评节奏与监管取向，对合成生物学衍生的基因治疗、mRNA 等管线在美申报策略有潜在影响，值得关注后续政策信号。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:d689e30d66fd67d0",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "ä»éè´­æ°æ®çå»ä¿å¯¹åæ°è¯çæ¯æ",
+            "abstract": "",
+            "url": "https://www.nhsa.gov.cn/art/2026/11/30/art_14_23556.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "创新药医保支持，生物医药相关",
+          "title_cn": "从采购数据看医保对创新药的支持",
+          "one_liner": "国家医保局发布文章，从采购数据角度说明医保对创新药的支持情况。",
+          "key_findings": [
+            "来源为国家医保局医保动态栏目，属政策解读类文章",
+            "以采购数据为切入点，阐述医保对创新药的支持",
+            "原文无摘要，具体数据与结论未披露"
+          ],
+          "why_it_matters": "医保采购与支付导向直接影响创新药放量与定价；合成生物学来源的药物若走创新药路径，需关注医保准入与采购趋势。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:b0605967c10fe0d2",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "æ·±åDRGæºè½å®¡æ ¸åºç¨ æå»ºå»ä¿åºéå®å ¨âé²æ¤ç½â",
+            "abstract": "",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23559.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "DRG智能审核，医保支付相关",
+          "title_cn": "深化DRG智能审核应用，构建医保基金安全“防护网”",
+          "one_liner": "国家医保局推进DRG智能审核应用，强化医保基金安全监管。",
+          "key_findings": [
+            "推进DRG智能审核应用，构建医保基金安全防护网",
+            "发布主体为国家医保局，属医保监管动态",
+            "摘要未提供具体措施与生效时间"
+          ],
+          "why_it_matters": "DRG审核趋严将影响医院诊疗与用药行为，间接波及创新疗法与检测项目的医保准入和临床推广节奏。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "nhsa:5e2bc46bd3e688f4",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "æ¨è¿å»çæå¡ä»·æ ¼è°æ´ çªåºå³å¡ä»·å¼ä¿è¿å»çæºæè¯æ§è¿è½¬",
+            "abstract": "",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23561.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "医疗服务价格调整，常规政策",
+          "title_cn": "推进医疗服务价格调整，突出劳务价值促进医疗机构良性运转",
+          "one_liner": "国家医保局推进医疗服务价格调整，突出医务人员劳务价值，促进医疗机构良性运转。",
+          "key_findings": [
+            "政策方向为调整医疗服务价格，突出劳务价值。",
+            "目标是促进医疗机构良性运转。",
+            "具体调整幅度、生效时间与适用范围未在标题中说明。"
+          ],
+          "why_it_matters": "医疗服务价格调整可能影响合成生物学相关检测、治疗项目的定价与医院采购意愿，值得关注后续细则。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:771a09fb34232774",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿é±å ä»£ç¼´å± æ°å»ä¿è´¹ç»ç­¹å°åºå ¨è¦ç å°±å»è´­è¯æºæèå´ä¸æ­æ©å¤§",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿é±å ä»£ç¼´å± æ°å»ä¿è´¹ç»ç­¹å°åºå ¨è¦ç å°±å»è´­è¯æºæèå´ä¸æ­æ©å¤§ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿é±å ä»£ç¼´å± æ°å»ä¿è´¹ç»ç­¹å°åºå ¨è¦ç å°±å»è´­è¯æºæèå´ä¸æ­æ©å¤§end--> æ¥æï¼2026-11-30 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->æªè³2026å¹´11æ29æ¥ï¼å ¨å½31ä¸ªçï¼èªæ²»åºãç´è¾å¸ï¼åæ°ççäº§å»ºè®¾å µå¢çææç»ç­¹å°åºå·²æ¯æè¢«å ±æµäººä½¿ç¨å»ä¿é±å 2.0çå ±æµéé¢ç¼´çº³æå¨å°çåä¿è´¹ãç´¯è®¡ä»£ç¼´å± æ°å»ä¿201.69ä¸äººæ¬¡ãéé¢7.73äº¿å ãå ¨å½æ¯æå»ä¿é±å æ¬å°æ¶è´¹çå®ç¹å»è¯æºæå·²è¾¾86.01ä¸å®¶ï¼å ¶ä¸­å®ç¹å»çæºæ44.7ä¸å®¶ï¼å®ç¹é¶å®è¯åº41.31ä¸å®¶ãå ¨å½ç´¯è®¡å°±å»è´­è¯æ¶è´¹1.59äº¿å ãåå°æ¯æå»ä¿é",
+            "url": "https://www.nhsa.gov.cn/art/2026/11/30/art_14_23553.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 50,
+          "score_reason": "医保代缴扩面，民生常规政策",
+          "title_cn": "医保钱包代缴居民医保费已覆盖全部统筹地区，就医购药机构范围持续扩大",
+          "one_liner": "全国所有统筹地区已支持用医保钱包2.0代缴居民医保费，定点医药机构范围持续扩大。",
+          "key_findings": [
+            "截至2026年11月29日，31省及新疆生产建设兵团全部统筹地区支持医保钱包2.0代缴居民医保费",
+            "累计代缴201.69万人次、7.73亿元；支持本地消费的定点医药机构达86.01万家",
+            "定点机构含医疗机构44.7万家、零售药店41.31万家，累计就医购药消费1.59亿元"
+          ],
+          "why_it_matters": "医保钱包打通个人账户跨省共济与居民参保缴费，涉及支付端与定点机构准入；合成生物学相关诊断、试剂或药品若走医保零售渠道，需关注定点资质与结算覆盖。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:9f6621ea5066ce49",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+            "abstract": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+            "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "Anthropic延迟训练，AI安全里程碑",
+          "title_cn": "Anthropic 推迟 AI 模型训练，应对安全与“自我改进”担忧",
+          "one_liner": "Anthropic 因安全与“自我改进”担忧推迟模型训练，并设 14 天等待期限制迭代速度。",
+          "key_findings": [
+            "Anthropic 主动推迟 AI 模型训练，理由是安全与“自我改进”风险。",
+            "新增 14 天等待期，为 AI“自我改进”设定速度上限。"
+          ],
+          "why_it_matters": "前沿 AI 自我改进的速度限制与安全审查，正成为生物设计等 AI 驱动研发的上游变量；合成生物学团队若依赖大模型做蛋白或通路设计，需关注模型迭代节奏与合规窗口。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b497e1c348128916",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+            "abstract": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+            "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "黄仁勋国会听证，英伟达重大事件",
+          "title_cn": "国会质询黄仁勋前，英伟达面临公开特朗普会谈记录的压力",
+          "one_liner": "美国国会质询黄仁勋前，要求英伟达公开其与特朗普的会谈记录。",
+          "key_findings": [
+            "议员怀疑黄仁勋为英伟达利益而牺牲美国立场",
+            "国会将在听证会上就相关交易质询黄仁勋",
+            "公开会谈记录的压力出现在听证会之前"
+          ],
+          "why_it_matters": "对合成生物学读者直接关联有限，但反映美国科技出口与政商审查趋严，可能影响中美技术合作与供应链环境。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:300a732e22914ea6",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "China’s new export rules may block US access to robotics hardware",
+            "abstract": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+            "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "中国机器人出口管制影响供应链",
+          "title_cn": "中国新出口管制或限制美国获取机器人硬件",
+          "one_liner": "中国拟出台新出口规则，可能限制美国企业获取机器人硬件，特斯拉等仍依赖中国供应链。",
+          "key_findings": [
+            "新出口规则可能限制美国企业获取中国机器人硬件",
+            "特斯拉等美国公司仍高度依赖中国机器人供应链",
+            "规则细节与生效时间尚未明确"
+          ],
+          "why_it_matters": "机器人硬件供应链受限将影响自动化与实验室设备采购成本与交付，合成生物学实验室的自动化平台和耗材供应可能间接受波及。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:33c0641f91f3a48b",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+            "abstract": "Cerebras and NVIDIA today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate AI agents with disaggregated inference.",
+            "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 76,
+          "score_reason": "Cerebras与英伟达合作加速推理",
+          "title_cn": "Cerebras 与 NVIDIA 达成多年战略合作，加速智能体推理",
+          "one_liner": "Cerebras 与 NVIDIA 宣布多年合作，将 NVIDIA 加速计算与 Dynamo 推理软件同其晶圆级引擎结合，以解耦推理加速 AI 智能体。",
+          "key_findings": [
+            "双方将 NVIDIA 加速计算与 Dynamo 推理软件接入 Cerebras 晶圆级引擎 WSE。",
+            "采用解耦推理架构，目标加速 AI 智能体推理负载。",
+            "合作期为多年，属战略级协作，而非单次产品集成。"
+          ],
+          "why_it_matters": "推理基础设施正围绕智能体负载重构；对合成生物学读者而言，这关系到未来 AI 设计工具与自动化实验智能体的算力成本与响应速度。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c832112cdee2a8a9",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+            "abstract": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
+            "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 74,
+          "score_reason": "英伟达量子纠错突破，性能大幅提升",
+          "title_cn": "NVIDIA 用 Groq 3 LPX 实现量子纠错突破，强化美国量子领导地位",
+          "one_liner": "NVIDIA 称 Groq 3 LPX 运行量子纠错解码算法，精度提升至 5 倍、速度提升近 14 倍。",
+          "key_findings": [
+            "LPX 原为推理设计，现用于量子纠错解码，属首次此类尝试。",
+            "关键解码算法精度最高提升 5 倍，性能提升近 14 倍。",
+            "NVIDIA 称该突破服务于构建实用量子超级计算机。"
+          ],
+          "why_it_matters": "纠错解码是实用量子计算瓶颈；若数据可复现，将影响量子与 AI 融合的算力路线，值得合成生物学读者关注其与生物计算交叉的潜力。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:81fa53dfe6aa3fd9",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+            "abstract": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+            "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "英伟达5G/6G感知物理AI新平台",
+          "title_cn": "NVIDIA 推出 Aerial Sense：用 5G/6G 信号实现无雷达感知",
+          "one_liner": "NVIDIA 发布开源 Aerial Sense，从 5G/6G 信号中提取信息，实现目标检测、跟踪与定位。",
+          "key_findings": [
+            "Aerial Sense 为开源软件组合，含软件、开发工具与数据集。",
+            "无需专用雷达硬件，利用现有无线信号感知物理世界。",
+            "当前基于 5G，未来扩展至 6G 信号。"
+          ],
+          "why_it_matters": "对合成生物学实验室而言，这类无雷达感知可低成本改造现有无线网络，用于环境与设备监测；但与你核心研究方向关联有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:f8346b1ef3e4ade6",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+            "abstract": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+            "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-11-30",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "OpenAI硬件动向，AI巨头竞争",
+          "title_cn": "OpenAI 指控苹果打压其硬件雄心",
+          "one_liner": "OpenAI 称苹果试图压制其硬件计划，昔日 AI 伙伴转为硬件竞争对手。",
+          "key_findings": [
+            "OpenAI 指控苹果试图打压其硬件业务布局",
+            "双方在筹备硬件竞争之际互相指责",
+            "两家公司此前曾是 AI 合作伙伴"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但反映 AI 巨头向硬件延伸的竞争格局，或影响未来实验室 AI 工具生态。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:8bfa4ea16b24ff5d",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+            "abstract": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+            "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "英伟达美国芯片制造产能扩张",
+          "title_cn": "NVIDIA 携手合作伙伴加速美国工业扩张，支持芯片生产、就业与本地供应商",
+          "one_liner": "NVIDIA 与合作伙伴扩大美国制造产能，以满足加速计算需求并推动制造业数字化。",
+          "key_findings": [
+            "NVIDIA 及合作伙伴在美国扩大制造产能，以应对加速计算需求增长。",
+            "NVIDIA 与工业软件伙伴合作，重塑产品与工厂设计及生产流程。",
+            "相关投资正在创造技术工种就业并带动本地供应商。"
+          ],
+          "why_it_matters": "加速计算产能与工业软件生态扩张，可能影响合成生物学所需的算力供给、自动化与生物制造工具链，值得关注供应链与平台机会。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:13d16a0e4bbd24f9",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+            "abstract": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+            "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "英伟达地理空间基础模型工具包",
+          "title_cn": "NVIDIA 发布 GeoNeMo 开源工具包，加速地理空间智能体开发",
+          "one_liner": "NVIDIA 推出开源工具包 GeoNeMo，帮助开发者构建地理空间基础模型与智能体，加速卫星数据分析。",
+          "key_findings": [
+            "GeoNeMo 是开源工具包，面向地理空间基础模型与智能体开发。",
+            "目标是把卫星观测转化为可行动洞察，覆盖地面与轨道场景。",
+            "应用包括野火检测、作物监测与灾害响应，缩短分析耗时。"
+          ],
+          "why_it_matters": "地理空间基础模型与智能体可加速遥感数据解析，对合成生物学中的环境监测、农业与灾害响应数据管线有潜在复用价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:49571635069c0ef1",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+            "abstract": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+            "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-01",
+            "doi": null
+          },
+          "score": 66,
+          "score_reason": "英伟达模型风险评估工具套件",
+          "title_cn": "NVIDIA 推出 Model Risk Bench，助力识别与缓解模型安全风险",
+          "one_liner": "NVIDIA 发布 Model Risk Bench 套件，用于评估模型风险并验证缓解措施。",
+          "key_findings": [
+            "该套件基于与微软的联合风险管理与评估工作，并整合生态贡献。",
+            "面向开发者与企业，提供模型风险评估与缓解效果验证能力。",
+            "联合 Open Secure AI Alliance 等伙伴共建共享评估资源。"
+          ],
+          "why_it_matters": "合成生物学团队若用大模型辅助设计或文献分析，可借此评估模型安全风险，但需关注其对生物领域风险的覆盖度。",
+          "priority": 2
+        }
+      ]
+    }
+  ]
+}
