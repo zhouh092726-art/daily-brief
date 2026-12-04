@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:54:03.917174+08:00",
+  "generated_at": "2026-12-04T19:21:39.300919+08:00",
   "fetched_ids": [
     "pubmed:43121947",
     "pubmed:43113881",
@@ -8,7 +8,23 @@
     "pubmed:43116452",
     "pubmed:43117822",
     "pubmed:43115545",
+    "pubmed:43134062",
+    "pubmed:43133944",
     "pubmed:43124186",
+    "pubmed:43133448",
+    "pubmed:43132912",
+    "pubmed:43132518",
+    "pubmed:43132515",
+    "pubmed:43132268",
+    "pubmed:43132176",
+    "pubmed:43132174",
+    "pubmed:43132173",
+    "pubmed:43132153",
+    "pubmed:43132036",
+    "pubmed:43131462",
+    "pubmed:43130891",
+    "pubmed:43130744",
+    "pubmed:43130640",
     "pubmed:43130072",
     "pubmed:43129978",
     "pubmed:43128293",
@@ -28,6 +44,8 @@
     "pubmed:43122572",
     "pubmed:43122491",
     "pubmed:43120653",
+    "pubmed:43134048",
+    "pubmed:43131506",
     "pubmed:43130530",
     "pubmed:43129924",
     "pubmed:43129814",
@@ -51,59 +69,36 @@
     "pubmed:43117108",
     "pubmed:43116998",
     "pubmed:43114048",
-    "pubmed:43109308",
     "pubmed:43124400",
     "pubmed:43124345",
     "pubmed:43124326",
     "pubmed:43115759",
     "pubmed:43114845",
-    "pubmed:43112433",
-    "pubmed:43111747",
-    "pubmed:43111738",
-    "pubmed:43111715",
-    "pubmed:43111666",
-    "pubmed:43111663",
-    "pubmed:43111624",
-    "pubmed:43111522",
-    "pubmed:43111449",
-    "pubmed:43109643",
-    "pubmed:43109355",
-    "pubmed:43109147",
-    "pubmed:43109145",
-    "pubmed:43108930",
-    "pubmed:43108763",
-    "pubmed:43108649",
-    "pubmed:43108489",
-    "pubmed:43108463",
-    "pubmed:43108244",
     "pubmed:43125824",
-    "pubmed:43110130",
-    "pubmed:43110128",
     "pubmed:43128923",
     "pubmed:43125000",
     "pubmed:43122003",
     "pubmed:43121987",
-    "pubmed:43112622",
     "pubmed:43125940",
     "pubmed:43125018",
     "pubmed:43122180",
     "pubmed:43116729",
-    "pubmed:43110726",
     "pubmed:43121943",
-    "pubmed:43111021",
     "pubmed:43114112",
     "pubmed:43125036",
     "pubmed:43124961",
     "pubmed:43115033",
     "pubmed:43115032",
-    "pubmed:43113152",
-    "pubmed:43112745",
-    "pubmed:43109083",
     "pubmed:43124921",
     "pubmed:43115993",
-    "biorxiv:10.64898/2026.11.26.769381",
-    "biorxiv:10.64898/2026.11.26.769105",
-    "biorxiv:10.64898/2026.11.26.769166",
+    "pubmed:43124396",
+    "pubmed:43124357",
+    "pubmed:43124388",
+    "pubmed:43115717",
+    "pubmed:43115560",
+    "pubmed:43115462",
+    "pubmed:43124416",
+    "pubmed:43124374",
     "rss:5ae85392ede5e7f0",
     "rss:735289ec09091a24",
     "rss:9d98f6c24c7c7ae5",
@@ -124,12 +119,12 @@
     "rss:efa69ff3b5895f57",
     "rss:b7a33f15c9ff4441",
     "rss:1fe10075ddcec247",
+    "rss:f82c323200e47a07",
     "rss:f7f3633940c6298d",
     "rss:9f057b43c22cd75a",
     "rss:e5bab656c8b17037",
     "rss:6cedb555a4dbc0ae",
     "rss:b82c1b7c0772d38d",
-    "rss:60964d7c70752276",
     "ema:e8475a7cf9f3410c",
     "ema:681ff8dc55a961ec",
     "ema:58e14fa92b1d885b",
@@ -140,6 +135,8 @@
     "ema:c12b505a690a52cb",
     "ema:d1f1b0ebb1361654",
     "ema:34d5266a4c33a995",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
     "pbc:5f359fed8c2eb174",
     "pbc:3db9a269a6d26154",
     "pbc:af130b97f971f678",
@@ -153,8 +150,8 @@
     "pbc:a793020af84b25cf",
     "pbc:bc441341540f7cd2",
     "pbc:b03c4c3e4e5d6e0d",
-    "pbc:c9c2a664dfef06be",
-    "pbc:a515c1196a04ffd0",
+    "nhsa:b4ecb6bd9b49b16f",
+    "nhsa:0809437b667287ff",
     "nhsa:57308ffa7f12b28a",
     "nhsa:3b0a9b7ee88d4e43",
     "nhsa:d795ef3a16a8cd20",
@@ -163,8 +160,6 @@
     "nhsa:d689e30d66fd67d0",
     "nhsa:771a09fb34232774",
     "nhsa:cad26d4e14842bf0",
-    "nhsa:e9696a61fa25c9f8",
-    "nhsa:f6805023c4aed1ff",
     "rss:76e8e51788c3b3ad",
     "rss:a0f109730caad378",
     "rss:34afae1a207510bd",
@@ -185,6 +180,8 @@
     "rss:454af483986caafd",
     "rss:b0558878cc433ef8",
     "rss:e38c92a7cefc59fe",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
     "rss:602bde816290736e",
     "rss:93689718e36227a2",
     "rss:8312c4346136d52d",
@@ -193,21 +190,18 @@
     "rss:57a67f1c4c0a83cb",
     "rss:379ad7e5864493fd",
     "rss:e97fccb543cb702c",
-    "rss:7802f8f089d28df7",
-    "rss:81fa53dfe6aa3fd9",
     "rss:0038f9361e30a589",
     "rss:75d888d284df0acb",
     "rss:23db3342f1e9560a",
     "rss:42024d183b3ba95c",
     "rss:c07b51b47b22231c",
     "rss:77822750c6b7b8e9",
-    "rss:1aa950ae652fc8df",
-    "rss:2a5af510b817a428"
+    "rss:1aa950ae652fc8df"
   ],
   "stats": {
-    "fetched": 201,
-    "new_items": 72,
-    "kept": 35,
+    "fetched": 195,
+    "new_items": 30,
+    "kept": 22,
     "mock": false
   },
   "sections": [
@@ -217,392 +211,392 @@
       "cards": [
         {
           "item": {
-            "id": "pubmed:43126997",
+            "id": "pubmed:43132515",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "Towards large-scale genome editing.",
-            "abstract": "Genome editing has revolutionized biomedical research by enabling programmable alterations to DNA. However, many genetic diseases cannot be addressed through simple nucleotide corrections. Indeed, diseases caused by repeat expansions or the loss of large functional coding regions often require precise insertion, deletion, replacement or reconstruction of genomic segments at the kilobase scale. Furthermore, because pathogenic mutations are distributed across multiple sites within the same gene, small-scale editing strategies require patient- or mutation-specific editors, thereby limiting the development of broadly applicable therapies. Recent technological advancements that enable large-scale genetic manipulation without introducing double-strand breaks indicate that genome editing is shifting to structural-level manipulation. Various transposon/retrotransposon-based and recombinase/integrase-based systems have been identified and engineered to support programmable, large-scale genome engineering. Specifically, prime editing technology, which can insert tens of base pairs at cargo landing sites or generate multiple single-stranded 3'-flaps for hybridization either between genome sequences or between the genome and a donor, has substantially accelerated the development of large-scale genome editing tools. This Review outlines the concepts underlying large-scale genome editing technologies and explores how these approaches could expand therapeutic applications, including mutation-agnostic structural editing, structural restoration of abnormal genes and virus-independent cell engineering.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43126997/",
-            "journal": "Nature",
-            "authors": "Jung, Im, Kim, et al.",
-            "published": "2026-12-01",
-            "doi": "10.1038/s41586-026-11306-9"
-          },
-          "score": 85,
-          "score_reason": "大规模基因组编辑综述，核心方向",
-          "title_cn": "迈向大规模基因组编辑",
-          "one_liner": "综述指出基因组编辑正转向千碱基级结构操作，无需双链断裂即可实现大片段插入、删除与替换。",
-          "key_findings": [
-            "重复扩增或大片段缺失类疾病需千碱基级精准插入、删除、替换，简单碱基修正难以覆盖。",
-            "转座子/逆转座子与重组酶/整合酶系统可编程实现大规模基因组工程，且不引入双链断裂。",
-            "prime editing 可插入数十碱基或生成多个单链 3' 翼片，加速大规模编辑工具开发。"
-          ],
-          "why_it_matters": "为合成生物学提供结构级基因组改造工具箱，支撑大片段基因回路植入与细胞工程，值得跟踪其治疗与底盘改造潜力。",
-          "priority": 3
-        },
-        {
-          "item": {
-            "id": "pubmed:43125018",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "Engineering Transcription Factor-Based Biosensors across Prokaryotic and Eukaryotic Systems for Functional Genetic Circuitry.",
-            "abstract": "Transcription factor (TF)-based biosensors are foundational tools in synthetic biology, enabling cells to sense molecular cues, process information, and execute programmable responses. Yet, their engineering behavior is not determined by ligand recognition alone; it emerges from the interplay between TF architecture, regulatory mechanism, evolutionary origin, host context, and circuit design. Prokaryotic TFs typically employ compact regulatory architectures that directly couple ligand sensing to transcriptional control, facilitating modular and streamlined biosensor construction. In contrast, eukaryotic TFs function within chromatin-, cofactor-, and signaling-dependent regulatory environments that support richer signal integration but introduce greater context dependence and engineering complexity. In this review, we present a comparative framework for understanding TF-based biosensors across prokaryotic and eukaryotic systems. We examine how differences in regulatory architecture shape signal processing, portability, orthogonality, and host compatibility and highlight emerging cross-domain strategies that combine regulatory components from distinct biological systems. We further discuss how TF engineering, adaptive regulatory circuits, cybergenetics, and artificial intelligence-assisted design are expanding biosensor functionality and design space. By linking evolutionary origin and regulatory architecture to engineering performance, this review establishes a framework for rational TF selection and circuit design and outlines opportunities for developing more predictable, portable, and programmable biosensing systems.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43125018/",
-            "journal": "ACS synthetic biology",
-            "authors": "Rong, Huang, Wang, et al.",
-            "published": "2026-11-26",
-            "doi": "10.1021/acssynbio.6c00261"
-          },
-          "score": 85,
-          "score_reason": "TF生物传感器基因线路综述，核心",
-          "title_cn": "跨原核与真核系统的转录因子生物传感器工程：面向功能性基因线路",
-          "one_liner": "综述提出跨原核/真核的转录因子生物传感器比较框架，将调控架构与工程性能关联。",
-          "key_findings": [
-            "原核TF调控架构紧凑，配体感知直接偶联转录控制，便于模块化构建。",
-            "真核TF依赖染色质、辅因子与信号环境，信号整合更丰富但情境依赖强。",
-            "跨域元件组合、自适应线路、cybergenetics与AI辅助设计拓展了设计空间。"
-          ],
-          "why_it_matters": "为合成生物学中TF传感器选型与基因线路设计提供理性框架，有助于提升可移植性与正交性，对构建可编程细胞传感系统有直接参考价值。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "biorxiv:10.64898/2026.11.26.769381",
-            "source": "biorxiv",
-            "source_label": "bioRxiv",
-            "tier": "official",
-            "title": "An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system",
-            "abstract": "Genome editing technologies, such as CRISPR/Cas9, have revolutionized life science research. However, their application can be constrained by protospacer-adjacent motif (PAM) requirements and complex intellectual property frameworks. Here, we established an RNA-guided genome editing platform, Universal CRNA-guided GE AssemblY (UCAY), which uses a FokI-Nova fusion protein recruited to target sequences through guide RNA containing UCAY motifs. We evaluated the UCAY-mediated cleavage activity in a PCR-amplified fragment containing the target site and mammalian cell lines using GFP-expressing HEK293 cells. Introduction of GFP-targeted UCAY components by electroporation disrupted GFP fluorescence, suggesting genome-editing activity in cultured cells. We examined whether UCAY could be applied to mammalian embryos using in vitro-fertilized porcine zygotes targeting the GGTA1 gene. Cytoplasmic microinjection of UCAY ribonucleoprotein complexes induced mutations in up to 73.9% of blastocysts without impairing embryonic development. These findings demonstrate the feasibility of UCAY-mediated genome editing in mammalian cells and embryos and establish UCAY as a versatile alternative platform for future biomedical and industrial applications.",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1",
-            "journal": "bioRxiv · bioengineering",
-            "authors": "Nguyen, S. T.,  Makabe, S.,  Kodama, H.,  Kobashi, Y.,  Yaku, Y.,  Nakayama, Y.,",
-            "published": "NA",
-            "doi": "10.64898/2026.11.26.769381"
-          },
-          "score": 82,
-          "score_reason": "新型RNA引导编辑平台，重要",
-          "title_cn": "UCAY：一种用于哺乳动物细胞与胚胎的RNA引导基因组编辑系统",
-          "one_liner": "UCAY用FokI-Nova融合蛋白经含UCAY基序的gRNA招募，在细胞和猪胚胎中实现编辑。",
-          "key_findings": [
-            "UCAY不依赖PAM，通过gRNA上的UCAY基序招募FokI-Nova融合蛋白切割靶序列。",
-            "在表达GFP的HEK293细胞中电穿孔导入UCAY组件，成功破坏GFP荧光。",
-            "猪受精卵胞质注射UCAY RNP靶向GGTA1，囊胚突变率最高73.9%且不影响发育。"
-          ],
-          "why_it_matters": "为合成生物学提供规避PAM限制与CRISPR专利的替代编辑平台，且已在哺乳动物胚胎验证，适合基因编辑工具开发与动物模型方向评估。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "pubmed:43124961",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems.",
-            "abstract": "Bottom-up synthetic biology thrives at the intersection of biotechnology, chemistry, physics, and engineering. Bringing together researchers from these diverse fields is essential not only for understanding how living systems work but also for building molecular systems with functions and capabilities that go beyond them. The Special Issue \"Cell-free systems\" aims to showcase advances in the design and construction of cell-free systems, constructed only from defined components, and to explore methodologies and strategies for integrating biomolecules, synthetic chemicals, polymers, and nano-/micro-scale devices that exhibit valuable functions for practical application. Most cell-free systems consist of a large number of components, and their functions depend on how those components are combined. Although most of the components are well defined, creating such multi-component molecular systems and optimizing them to express the desired function remains challenging.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43124961/",
-            "journal": "ACS synthetic biology",
-            "authors": "Matsuura, Kawano",
-            "published": "2026-11-23",
-            "doi": "10.1021/acssynbio.6c00908"
-          },
-          "score": 80,
-          "score_reason": "无细胞系统专刊，核心方向",
-          "title_cn": "无细胞构建：将生物分子、合成材料与器件整合为无细胞系统",
-          "one_liner": "专刊综述如何用明确组分整合生物分子、合成材料与微纳器件，构建具实用功能的无细胞系统。",
-          "key_findings": [
-            "无细胞系统由大量明确组分构成，功能取决于组分的组合方式。",
-            "整合生物分子、合成化学物、聚合物与微纳器件可赋予系统实用功能。",
-            "多组分系统的构建与功能优化仍是主要挑战。"
-          ],
-          "why_it_matters": "对合成生物学研究者，无细胞系统可绕开细胞复杂性，快速原型化基因线路与器件集成，是深圳合成生物平台值得关注的技术路线。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "pubmed:43125036",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "Development of Mutagenic Plasmids to Expedite Adaptive Evolution of Pseudomonas putida.",
-            "abstract": "Adaptive laboratory evolution has surged as an alternative to deterministic genetic editing. Exploiting random mutation under selective pressure can facilitate the emergence of desired traits, often conferred through novel mechanisms. To expedite adaptive laboratory evolution of the common biotechnology chassis Pseudomonas putida, we have generated a suite of mutagenic plasmids that augment the DNA mutation rate across the genome. By combining various exogenous and dominant-negative mutagenic sequences, these plasmids increase the basal mutation rate 20- to 800-fold with different mutational spectra. Carriage of these plasmids aids in the development of distinct phenotypes, increasing the occurence of spontaneous resistance to multiple antimicrobial compounds. During adaptive laboratory evolution, the more potent mutator plasmids enabled greater survival despite robust increases in sodium fluoride concentration, expediting development of a fluoride-tolerant phenotype. This suite of mutator plasmids aids adaptive laboratory evolution, optimizing and expanding the potential biomanufacturing applications of P. putida.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43125036/",
-            "journal": "ACS synthetic biology",
-            "authors": "Obille, Andrews, Steczynska, et al.",
-            "published": "2026-11-23",
-            "doi": "10.1021/acssynbio.6c00562"
+            "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.",
+            "abstract": "Radiopharmaceutical therapies have become central to precision oncology but remain limited by the size, pharmacokinetics, and development timelines of traditional molecular scaffolds. Recent advances in de novo protein design offer a potential strategy to rapidly generate customizable protein binders optimized for imaging and therapeutic applications. However, the feasibility of translating such designs into functional in vivo theranostics remains largely untested. Methods: We used a protein design platform to create small de novo binders (50-75 amino acids) targeting a clinically relevant tumor-associated antigen (human epidermal growth factor receptor 2). Candidate binders were screened using enzyme-linked immunosorbent assay and biolayer interferometry, followed by biophysical characterization, radiolabeling with 64Cu, and evaluation in cell-based assays and murine xenograft models using PET imaging. Results: From an initial design campaign, 3 binders demonstrated target-specific binding in vitro, with 1 candidate, V4n0, selected for further study. V4n0 is a 6.4-kDa de novo-designed protein exhibiting nanomolar affinity, high thermal stability, and efficient recombinant expression. When conjugated to NOTA and radiolabeled with 64Cu, V4n0 demonstrated specific binding to target-positive cells and rapid tumor accumulation in vivo, with favorable tumor-to-blood contrast relative to negative controls. Conclusion: These findings establish the feasibility of de novo protein design as a viable and rapid approach for generating functional radiopharmaceuticals. Although further development will be required for clinical translation, this study demonstrates that computationally designed proteins can be translated from computer-generated models to in vivo imaging agents within weeks, highlighting the potential of generative protein design for next-generation radiopharmaceuticals.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132515/",
+            "journal": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+            "authors": "Rathbun, Houson, Mahmood, et al.",
+            "published": "2026-12-03",
+            "doi": "10.2967/jnumed.126.273422"
           },
           "score": 78,
-          "score_reason": "诱变质粒加速定向进化，核心",
-          "title_cn": "诱变质粒套件的开发以加速恶臭假单胞菌的适应性进化",
-          "one_liner": "构建诱变质粒套件，将恶臭假单胞菌全基因组突变率提高20–800倍，加速适应性实验室进化。",
+          "score_reason": "从头设计蛋白用于HER2放射诊疗",
+          "title_cn": "从头设计蛋白开发HER2靶向放射性药物",
+          "one_liner": "从头设计6.4 kDa小蛋白V4n0，数周内实现HER2靶向PET显像。",
           "key_findings": [
-            "组合外源与显性负性诱变序列，构建多款质粒，使基础突变率提升20–800倍且突变谱各异。",
-            "携带诱变质粒可提高对多种抗菌药物的自发耐药频率，产生不同表型。",
-            "强效诱变质粒在高浓度氟化钠下提高存活率，加速耐氟表型进化。"
+            "设计50-75 aa小结合蛋白，3个体外特异性结合，V4n0入选",
+            "V4n0为6.4 kDa，纳摩尔亲和力、热稳定性高、可高效重组表达",
+            "64Cu-NOTA标记后靶向细胞特异结合，小鼠移植瘤快速富集、瘤血比良好"
           ],
-          "why_it_matters": "为合成生物学常用底盘恶臭假单胞菌提供加速适应性进化的工具，可快速获得耐受与生产性状，拓展生物制造应用；对深圳底盘改造与菌株工程有直接参考价值。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "biorxiv:10.64898/2026.11.26.769166",
-            "source": "biorxiv",
-            "source_label": "bioRxiv",
-            "tier": "official",
-            "title": "Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor",
-            "abstract": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression within a single transcriptional regulatory layer. Here, we developed a modular transcription factor-toehold switch (TF-TS) biosensor architecture. This architecture couples TF-mediated metabolite recognition to downstream translational activation with a toehold switch as an additional RNA regulatory layer. Using two rounds of Design-Build-Test-Learn cycles guided by Design of Experiments, we systematically optimized the toehold switch module by tuning plasmid copy number, ribosome binding site (RBS) strength, and inducer-controlled RNA expression. A medium-copy-number construct with a strong RBS achieved the highest ON/OFF ratio of 33.70 {+/-} 2.36. This optimized module was coupled to the pyruvate-responsive transcription factor PdhR. The resulting Pyr-toehold biosensor showed a 44.7-fold higher dynamic range and a 210-fold lower basal expression compared with the conventional PdhR-based biosensor. Temporal induction experiments further demonstrated that the two regulatory layers could be activated independently, enabling modulation of the timing and magnitude of reporter activation. Together, these results demonstrate that coupling TF-mediated metabolite recognition with programmable RNA-level translational control can improve both the dynamic range and temporal controllability of whole-cell biosensors. This modular architecture provides a potential framework for engineering biosensors with independently tunable signal output and regulatory dynamics.",
-            "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1",
-            "journal": "bioRxiv · synthetic biology",
-            "authors": "Gao, Z.,  Suarez-Diez, M.,  Candry, P.",
-            "published": "NA",
-            "doi": "10.64898/2026.11.26.769166"
-          },
-          "score": 76,
-          "score_reason": "TF-toehold传感器扩展动态范围",
-          "title_cn": "整合toehold开关拓展基于转录因子的全细胞丙酮酸生物传感器动态范围",
-          "one_liner": "在TF与报告基因间加toehold开关层，动态范围提升44.7倍、基态表达降210倍。",
-          "key_findings": [
-            "构建TF-toehold开关模块化架构，将代谢物识别与翻译激活解耦为两层调控。",
-            "经两轮DBTL与实验设计优化质粒拷贝数、RBS强度与诱导型RNA表达，最优ON/OFF比达33.70。",
-            "偶联丙酮酸响应TF PdhR后，两层可独立激活，实现报告输出时序与幅度的可调。"
-          ],
-          "why_it_matters": "为全细胞生物传感器提供可独立调节信号输出与动态的模块化框架，对代谢物检测与合成生物学线路优化有直接参考价值。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "pubmed:43127040",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "A general framework for modelling realistic protein evolution in time.",
-            "abstract": "Models of protein evolution are foundational to biology, underpinning essential techniques such as phylogenetic tree inference1-3, ancestral sequence reconstruction4, multiple sequence alignment5, variant effect prediction6 and protein design7. Historically, for computational tractability, these models have relied on the simplifying-but biologically unrealistic-assumption that sites in a given protein evolve independently of each other. A crucial test of any evolutionary model is its ability to simulate realistic evolutionary trajectories, but the independent-sites assumption leads to simulations that poorly reflect the complexity of natural protein evolution. Here we introduce PEINT (protein evolution in time)-a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves over time while incorporating complex interactions between sites. This framework enables learning realistic patterns of constrained evolutionary transitions directly from millions of protein sequences spanning diverse fold families. Furthermore, unlike classical models that require pre-aligned sequences, PEINT learns indel dynamics directly from raw, unaligned sequences, thereby eliminating potential biases from alignment errors that can lead to incorrect inference of evolutionary patterns. By capturing higher-order epistatic interactions and modelling insertion-deletion processes that classical models typically ignore, PEINT accurately reproduces key signatures of natural evolution, including conservation patterns and family-specific dynamics. When simulating evolution along phylogenetic trees, PEINT generates sequences that preserve protein function, which we validate through experimental characterization of simulated carbonic anhydrase variants that retain enzymatic activity. PEINT thus enables realistic simulation of protein evolution that explores new sequence space while respecting structural and functional constraints. This evolution-informed generative modelling framework offers a powerful new tool for advancing both phylogenetic inference and protein engineering.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43127040/",
-            "journal": "Nature",
-            "authors": "Koehl, Prillo, Cao, et al.",
-            "published": "2026-12-02",
-            "doi": "10.1038/s41586-026-11370-1"
-          },
-          "score": 75,
-          "score_reason": "蛋白进化深度学习模型，蛋白质设计相关",
-          "title_cn": "PEINT：模拟真实蛋白质时间演化的通用深度学习框架",
-          "one_liner": "PEINT 用深度学习从海量未比对序列中学习位点互作与 indel 动态，可逼真模拟蛋白质演化。",
-          "key_findings": [
-            "以深度学习建模全序列演化，纳入位点间高阶上位互作，突破独立位点假设。",
-            "直接从原始未比对序列学习插入缺失动态，规避比对误差带来的推断偏差。",
-            "沿系统发育树模拟的碳酸酐酶变体经实验验证仍保留酶活性。"
-          ],
-          "why_it_matters": "对做蛋白质工程与定向演化的团队，它提供尊重结构与功能约束的序列空间生成器，可用于变体设计与系统发育推断。",
+          "why_it_matters": "证明生成式蛋白设计可在数周内产出体内可用的放射性诊疗分子，为合成生物学改造靶向蛋白与快速构建诊疗探针提供可复用范式。",
           "priority": 3
         },
         {
           "item": {
-            "id": "pubmed:43125000",
+            "id": "pubmed:43124388",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level ΔΔG Effects.",
-            "abstract": "Accurately predicting protein thermostability and identifying mutations with favorable stability effects remain major challenges in protein engineering. Existing approaches often treat stability-related prediction as a single learning problem, despite the distinct biological scales underlying optimal growth temperature (OGT)-associated thermal adaptation and mutation-induced changes in unfolding free energy (ΔΔG). Although protein language models (PLMs) have substantially improved sequence-based prediction, downstream representations derived from globally pooled PLM embeddings may obscure localized mutation-associated signals and dilute residue-interaction patterns. Here, we present ProSpect-Stab, an interaction-aware deep learning framework that extracts implicit residue dependency signals directly from transformer attention maps without requiring experimental three-dimensional structures. ProSpect-Stab integrates a dual-branch OGT-associated temperature-threshold classifier with a difference-aware Siamese regressor for mutation-level ΔΔG prediction. On the >60 °C OGT-associated classification task, the full dual-branch classifier achieved an average precision (AP) of 0.7909 under the controlled frozen-backbone evaluation; however, sequence-only and capacity-matched sequence-only controls achieved comparable AP values of 0.7909 and 0.7924, respectively. For the primary mutation-level ΔΔG evaluation, the microscopic rational design module achieved a root mean squared error (RMSE) of 1.553, a Pearson correlation of 0.358, and a Spearman correlation of 0.380 under protein-grouped five-fold cross-validation on S669. When applied without retraining or calibration to 4778 curated single-mutant records from FireProtDB with experimentally measured mutation-induced changes in melting temperature (ΔTm), the model showed a modest cross-property association (Pearson r = 0.217; Spearman ρ = 0.274). Overall, ProSpect-Stab provides a sequence-based framework for OGT-associated protein screening and mutation-level ΔΔG prediction without requiring experimental three-dimensional structures as model inputs.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43125000/",
+            "title": "A Low-Cost, High-Throughput Design-Build-Test Pipeline for Engineering Genetic Systems: Stress Testing with Complex Structural Proteins.",
+            "abstract": "Genetic systems engineering is constrained by high DNA synthesis costs, assembly inefficiencies, and challenges in expressing complex proteins. To address these limitations, we developed a highly parallel, low-cost pipeline for the design, assembly, and functional screening of genetic systems, which we stress-tested on highly repetitive structural proteins, including spider silk, biocements, reflectins, and talins. The integrated pipeline combines computational genetic systems design, low-cost many-plasmid DNA assembly from oligopools, automated many-to-many mapping using nanopore sequencing data, and a label-free biosensor to measure single-cell protein expression levels. We applied this pipeline to build 240 plasmids, achieving an 88% success rate (up to 2000 bp) using standard clonal isolation and 58% average assembly efficiency (700 bp to 5600 bp) without selective DNA purification, while lowering material costs by up to 24-fold. We applied the biosensor to identify genetic factors that create distinct cellular subpopulations with varying protein expression levels. Overall, the integrated pipeline will dramatically lower the cost of high-throughput synthetic biology, while demonstrating how designing genetic systems to improve build efficiency (\"design for build\") and directly incorporating biosensors into genetic systems (\"design for test\") will greatly accelerate design-build-test workflows.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43124388/",
             "journal": "ACS synthetic biology",
-            "authors": "Deng, Wang, Wu, et al.",
-            "published": "2026-11-27",
-            "doi": "10.1021/acssynbio.6c00500"
+            "authors": "Adamson, McLellan, Singhal, et al.",
+            "published": "2026-11-16",
+            "doi": "10.1021/acssynbio.6c00684"
+          },
+          "score": 78,
+          "score_reason": "低成本高通量DBT管线，直接相关",
+          "title_cn": "低成本高通量基因系统工程设计-构建-测试流水线：以复杂结构蛋白进行压力测试",
+          "one_liner": "低成本高通量DBT流水线成功构建240个质粒，成本降低24倍，并用于复杂结构蛋白表达筛选。",
+          "key_findings": [
+            "整合计算设计、寡核苷酸池低成本组装、纳米孔测序映射与无标记生物传感器，构建240个质粒。",
+            "标准克隆法成功率88%（≤2000 bp），无选择性纯化平均组装效率58%（700–5600 bp），材料成本降低最多24倍。",
+            "生物传感器识别出导致细胞亚群蛋白表达水平差异的遗传因素。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该流水线大幅降低高通量构建与筛选成本，'为构建而设计'与'为测试而设计'思路可直接用于复杂蛋白与基因线路工程。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43124357",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Accelerating Iterative Data-Driven Hotspot Protein Engineering Using Annealed Oligos and Cell-Free Expression.",
+            "abstract": "Protein engineering increasingly leverages data-driven strategies to navigate complex fitness landscapes, but conventional high-throughput screening workflows mainly capture sequence-function data for only high-performing variants, producing limited datasets for learning. Recent approaches retaining full sequence-function information frequently rely on laborious cell-based cloning and expression or broad sequencing, which slows iterative design. This problem has been partly addressed through the rapid cell-free assembly and expression of predefined variants from gene fragments. However, gene fragments present limitations for hotspot engineering, where their size can prevent closely spaced mutations from being independently swapped, and the limited quantities typically supplied do not readily support multiple screening rounds. We extend this approach to hotspot engineering using short (∼20-40 bp) annealed oligo fragments to rapidly screen predefined variants in <9 h while preserving complete sequence-function data. Bulk-prepared oligos provide sufficient material for repeated screening rounds without cloning or amplification. Their small size also facilitates the independent swapping of hotspot mutations. This workflow is validated by screening 3 to 10 fragment assemblies for two proteins. Its utility for high-iteration protein engineering is demonstrated with an additive model-guided screening campaign, which identified variants with >100% increase in fitness.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43124357/",
+            "journal": "ACS synthetic biology",
+            "authors": "Godin, Hejazi, Lange, et al.",
+            "published": "2026-11-18",
+            "doi": "10.1021/acssynbio.6c00446"
+          },
+          "score": 74,
+          "score_reason": "无细胞表达加速定向进化",
+          "title_cn": "利用退火寡核苷酸与无细胞表达加速迭代式数据驱动热点蛋白工程",
+          "one_liner": "用短退火寡核苷酸片段结合无细胞表达，9小时内完成热点变体筛选并保留完整序列-功能数据。",
+          "key_findings": [
+            "以约20-40 bp退火寡核苷酸替代基因片段，可独立替换紧密相邻的热点突变，无需克隆或扩增。",
+            "批量制备的寡核苷酸量足以支持多轮重复筛选，单轮流程在9小时内完成。",
+            "在两种蛋白上验证3-10片段组装，并通过加性模型指导的筛选获得适应度提升超过100%的变体。"
+          ],
+          "why_it_matters": "对深圳从事酶或蛋白定向进化的团队，该流程可低成本、高通量地获取完整序列-功能数据，加速迭代设计循环。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43134062",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes.",
+            "abstract": "Catalytic asymmetric dearomatization provides a powerful strategy for converting readily available aromatic feedstocks into valuable three-dimensional molecular scaffolds. Despite substantial advances over the past several decades, general methods for catalytic asymmetric dearomatization of electrophilic arenes, particularly nonheterocyclic substrates with high aromatic stabilization energies, remain a challenging task. Here, we report the use of a hydrogen atom transfer mechanism for biocatalytic radical dearomatization of electron-deficient arenes. Repurposing and directed evolution of our previously developed P450 halogen atom transferases furnished hydrogen atom transfer dearomatases that catalyze the stereoselective dearomatization of a range of electrophilic arenes, including electron-deficient indoles, pyrroles, and simple benzene derivatives. These evolved biocatalysts facilitated both diastereodivergent and enantiodivergent radical dearomatization, providing access to fused and spirocyclic chiral scaffolds bearing challenging quaternary and/or contiguous stereocenters. Computational and experimental studies revealed that a strategically positioned active-site lysine residue enables enzyme-controlled proton transfer against the intrinsic thermodynamic stereopreference, allowing catalyst-controlled reversal of diastereoselectivity from a common radical intermediate. Importantly, the evolved dearomatases efficiently transformed challenging arene substrates that proved recalcitrant under previously optimized Fe, Mn and Co-based metal-hydride hydrogen atom transfer conditions. Collectively, these results establish new-to-nature metalloredox biocatalysis as a powerful strategy for overcoming longstanding challenges in asymmetric radical catalysis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43134062/",
+            "journal": "Journal of the American Chemical Society",
+            "authors": "Lin, Xie, Tian, et al.",
+            "published": "2026-12-04",
+            "doi": "10.1021/jacs.6c15449"
           },
           "score": 72,
-          "score_reason": "蛋白热稳定性预测，蛋白工程有用",
-          "title_cn": "ProSpect-Stab：面向OGT相关热适应与突变级ΔΔG效应的任务特异性建模",
-          "one_liner": "ProSpect-Stab用注意力图提取残基依赖信号，双分支预测OGT热适应与突变ΔΔG，无需三维结构。",
+          "score_reason": "定向进化P450实现芳烃去芳构化",
+          "title_cn": "生物催化不对称自由基去芳构化：面向亲电杂环与非杂环芳烃",
+          "one_liner": "改造P450卤素转移酶为氢原子转移去芳构化酶，实现亲电芳烃的立体选择性去芳构化。",
           "key_findings": [
-            "从transformer注意力图提取残基依赖信号，无需实验三维结构输入。",
-            "双分支含OGT温度阈值分类器与Siamese ΔΔG回归器；S669上RMSE 1.553、Pearson 0.358。",
-            ">60°C分类AP 0.7909，但与序列-only对照相当；FireProtDB ΔTm迁移相关性仅r=0.217。"
+            "将P450卤素转移酶定向改造为氢原子转移去芳构化酶，可催化缺电子吲哚、吡咯及简单苯衍生物。",
+            "实现非对映发散与对映发散的自由基去芳构化，构建含季碳及连续手性中心的稠环与螺环骨架。",
+            "活性位点赖氨酸残基控制质子转移，可逆反热力学立体偏好，实现催化剂控制的非对映选择性反转。"
           ],
-          "why_it_matters": "为无结构条件下的酶热稳定性筛选与突变设计提供序列方案，但ΔΔG精度与跨性质迁移有限，宜作初筛参考而非定量依据。",
+          "why_it_matters": "为简单芳烃向三维手性骨架转化提供生物催化新路径，拓展P450金属氧化还原生物催化在合成生物学与手性药物中间体合成的应用。",
           "priority": 2
         },
         {
           "item": {
-            "id": "pubmed:43124400",
+            "id": "pubmed:43124416",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "Establish and Enhance Quadruplet Codon Decoding in Saccharomyces cerevisiae.",
-            "abstract": "Quadruplet codons offer an expanded coding capacity for genetic code expansion but remain inefficiently explored in yeast. Here, we establish an efficient platform to enhance quadruplet codon decoding in Saccharomyces cerevisiae by engineering both the decoding tRNA and recoding signals embedded in mRNA. Directed evolution of a UAGA-decoding tRNA resulted in nearly an order-of-magnitude improvement in decoding efficiency. Identification of short recoding signals further enhanced quadruplet codon decoding in a mRNA sequence-dependent manner. Together, these results establish a practical strategy for improving quadruplet codon decoding in yeast and enable expanded genetic code applications in this important eukaryotic system.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43124400/",
+            "title": "CRISPR-Cas Precision: Principles, Engineering, Applications, and AI-Assisted Design.",
+            "abstract": "CRISPR-Cas genome editing technology, originally derived from the adaptive immune system of bacteria, has expanded its applications to a wide range of organisms. Despite its broad applicability, several technical challenges still limit the precision and versatility of CRISPR-Cas systems. In this review, we systematically discuss technological advances developed to overcome these limitations. We examine the engineering of Cas orthologs to expand the target recognition range and improve targeting specificity, as well as guide RNA (gRNA) modification that enhance editing efficiency and specificity. We also highlight recent applications of advanced CRISPR-Cas technologies in crop improvement, probiotic and microbial engineering, and pathogen diagnostics. Finally, we discuss the growing role of computational and artificial intelligence (AI)-assisted approaches in gRNA design, Cas protein engineering, and the optimization of base and prime editing systems. Overall, this review provides an integrated overview of current engineering strategies, their emerging biotechnological applications, and future AI-assisted approaches that will accelerate precision genome editing across diverse biological systems.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43124416/",
             "journal": "ACS synthetic biology",
-            "authors": "Gao, Tennakoon, Pandey, et al.",
-            "published": "2026-11-30",
-            "doi": "10.1021/acssynbio.6c00273"
+            "authors": "Jeong, Lee, Kim, et al.",
+            "published": "2026-11-14",
+            "doi": "10.1021/acssynbio.6c00663"
+          },
+          "score": 72,
+          "score_reason": "CRISPR工程与AI设计综述，有参考价值",
+          "title_cn": "CRISPR-Cas 精准编辑：原理、工程化改造、应用与 AI 辅助设计",
+          "one_liner": "综述系统梳理提升 CRISPR-Cas 精准性的工程策略、应用场景及 AI 辅助设计进展。",
+          "key_findings": [
+            "改造 Cas 同源蛋白可扩展靶向识别范围并提升特异性",
+            "gRNA 修饰能同时提高编辑效率与特异性",
+            "AI 已用于 gRNA 设计、Cas 蛋白工程及碱基/先导编辑优化"
+          ],
+          "why_it_matters": "为合成生物学中菌株与底盘细胞的精准基因组改造提供工程路线图，AI 设计工具可直接用于 gRNA 与编辑系统选型。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43132912",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Programmable assembly of living materials via microbial consortia.",
+            "abstract": "Synthetic biology has made substantial progress in engineering single-species biofilms as living materials, yet controlling their macroscopic architecture and functional diversity remains a challenge. Here we present a modular platform that programmes microbial consortia to self-assemble into spatially organized, multifunctional living materials. We create discrete microbial niches by encapsulating microorganisms with stimulus-responsive polysaccharides. As these communities grow, their metabolic activity remodels the surrounding environment, triggering a phase transition that fuses the dispersed niches into a compartmentalized yet interconnected living assembly. We demonstrate the versatility of this framework by engineering materials capable of patterning, communication and division of labour. The functionality of the system can be expanded through integration with automation to serve as an evolutionary platform, or deployment as a living seed coating to enhance plant-based bioremediation and nitrogen fixation. Together, this approach bridges synthetic biology with materials science, offering a scalable and modular framework for tailoring next-generation living materials.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132912/",
+            "journal": "Nature materials",
+            "authors": "Wang, Wang, Wang, et al.",
+            "published": "2026-12-03",
+            "doi": "10.1038/s41563-026-02810-4"
           },
           "score": 70,
-          "score_reason": "四联密码子解码，遗传密码扩展",
-          "title_cn": "在酿酒酵母中建立并增强四联体密码子解码",
-          "one_liner": "通过定向进化tRNA并优化mRNA重编码信号，在酵母中大幅提升四联体密码子解码效率。",
+          "score_reason": "合成生物学活体材料菌群组装",
+          "title_cn": "通过微生物群落可编程组装活体材料",
+          "one_liner": "用刺激响应多糖封装微生物构建生态位，群落代谢触发相变融合，自组装成空间有序的多功能活体材料。",
           "key_findings": [
-            "对解码UAGA的tRNA进行定向进化，解码效率提升近一个数量级。",
-            "鉴定出短重编码信号，以mRNA序列依赖方式进一步增强四联体解码。",
-            "在酿酒酵母中建立了一个可用的四联体密码子解码增强平台。"
+            "以刺激响应多糖封装微生物形成离散生态位，生长代谢重塑环境并触发相变，使生态位融合为分区互联的活体组装体。",
+            "实现图案化、通讯与分工等功能，并可结合自动化作为进化平台，或作为活体种子涂层提升植物生物修复与固氮。",
+            "该模块化平台可扩展，桥接合成生物学与材料科学，用于定制下一代活体材料。"
           ],
-          "why_it_matters": "为酵母这一重要真核系统的遗传密码扩展提供实用策略，对合成生物学中非天然氨基酸引入与正交翻译体系构建有直接参考价值。",
+          "why_it_matters": "为多物种群落活体材料提供可编程、模块化组装策略，对深圳合成生物学在活体材料、生物修复与农业固氮方向有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43133448",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.",
+            "abstract": "De novo binder design produces thousands of candidate sequences per campaign and experimental success stays low, so a campaign on a target that already has labelled candidates needs an inexpensive way to decide which to test. We present RATAN-PBind (Retrieval-Augmented, Target-Aware Nomination for Protein Binding), a gradient-boosted model that ranks candidate binders from composition and physicochemical descriptors, design-method priors, structure-derived scores and a target-conditioned prototype-similarity feature from ESM-2 embeddings, fitted on 1,846 of 2,630 labelled protein-target pairs across 24 targets. The central result is a measured applicability domain, with the regime reported for each candidate. In distribution the model reaches a held-out area under the receiver operating characteristic curve (AUROC) of 0.946 (95% confidence interval 0.920-0.969); a fresh campaign on a known target gives 0.70-0.76, and the leakage-free nested cross-validated estimate is 0.895. The top-ranked 10% is enriched 4.65-fold over the 17.1% test-set binding rate in distribution, and 1.7 to 3.6-fold when a design method or author is held out. Performance falls to near chance for a target held out of training and to chance for an independent external collection of binders. The new-target case is partly recoverable: over 100 support draws, adding two labelled binders and two non-binders to the prototype database raises mean AUROC from 0.574 to 0.685 without retraining, with draws from 0.302 to 0.994. The model classifies binding rather than ranking affinity, and its nominations have not been tested prospectively.Scientific contribution We give a quantitative applicability domain for de novo binder prioritization, mapping performance across four generalization axes with negative controls, leakage audits and grouped prospective splits, so a practitioner knows which predictions to act on. We introduce a target-conditioned prototype-similarity feature from protein language model embeddings, which contributes more to the discriminative signal than any other feature block on a random split and lets a new target be added without retraining. Scope: AUROC 0.946 in distribution, 0.70-0.76 for a fresh campaign on a known target, and near chance for an unseen target until a few labels are supplied.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43133448/",
+            "journal": "Journal of cheminformatics",
+            "authors": "Kartic, Choi, Park",
+            "published": "2026-12-03",
+            "doi": "10.1186/s13321-026-01345-9"
+          },
+          "score": 68,
+          "score_reason": "蛋白结合子设计排序工具",
+          "title_cn": "RATAN-PBind：在已表征适用域内检索增强、靶点感知的 de novo 蛋白结合子提名模型",
+          "one_liner": "梯度提升模型为 de novo 结合子排序，分布内 AUROC 0.946，但新靶点需少量标注才能脱离随机水平。",
+          "key_findings": [
+            "融合序列组成、理化描述符、设计方法先验、结构评分与 ESM-2 靶点条件原型相似度特征。",
+            "分布内 AUROC 0.946，新一批已知靶点实验降至 0.70-0.76，未见靶点接近随机。",
+            "新靶点加 2 个结合子与 2 个非结合子入原型库，无需重训即把 AUROC 从 0.574 提至 0.685。"
+          ],
+          "why_it_matters": "为 de novo 结合子筛选提供带适用域量化的低成本优先级工具，可减少湿实验验证量；但仅分类结合与否、未前瞻验证，需谨慎用于新靶点。",
           "priority": 2
         },
         {
           "item": {
-            "id": "pubmed:43123649",
+            "id": "pubmed:43124374",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "Bioengineered Elongated β-Barrel Nanopore Enabling Single-Molecule Sensing in Biomimetic Membranes.",
-            "abstract": "Hydrophobic mismatch between transmembrane proteins (TMPs) and synthetic polymers impedes progress in the fabrication of biohybrid materials. To address this challenge, we implemented a directed evolution approach to engineer the membrane-compatible β-barrel TMP FhuA Δ1-160 to extend its hydrophobic span over 170 amino acids. Structural predictions reveal a rigid and fully elongated β-barrel architecture that overcomes the limitations of previous disordered extensions. This variant exhibits markedly enhanced polymer compatibility, achieving higher insertion ability into 10 nm thick synthetic polymer membranes relative to the previously reported 5-residue rationally elongated FhuA variant and exclusive transport functionality in 15 nm thick membranes. Significantly, single-molecule experiments demonstrate a record-high peptide capture rate of 50.6 ± 3.6 s-1·μM-1, revealing superior capture efficiency relative to classical nanopores such as α-hemolysin. This work provides a generalizable nanoscale engineering blueprint for tailoring TMPs to synthetic systems, with applications for advanced biohybrid materials in biotechnology, nanomedicine, and single-molecule sensing.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43123649/",
-            "journal": "ACS nano",
-            "authors": "Liu, Gao, Bruch, et al.",
-            "published": "2026-12-02",
-            "doi": "10.1021/acsnano.6c10616"
+            "title": "Dynamic Cell Factories for Feedback Regulated Expression of Therapeutic Proteins.",
+            "abstract": "The biomanufacturing of complex therapeutic proteins is often limited by endoplasmic reticulum (ER) stress and chronic activation of the unfolded protein response (UPR), which leads to apoptosis and reduced productivity. Traditional engineering strategiesrelying on constitutive modulationfrequently fail due to the emergence of secondary bottlenecks, disruption of endogenous homeostasis, and an inability to account for clonal variations or temporal fluctuations in cellular folding capacity over the course of a bioprocess. Here, we report the development of feedback-responsive cell factories that sense proteotoxic stress and dynamically modulate therapeutic transgene expression in real time, utilizing a closed-loop \"sense-and-respond\" architecture. We demonstrate that this approach mitigates ER stress and preserves cell viability without compromising overall protein production. This framework significantly enhanced the titers of two challenging therapeutic candidates: the bispecific antibody blinatumomab and tissue plasminogen activator (tPA). Our findings establish a proof-of-concept framework for the dynamic management of cellular stress, offering a valuable strategy that could be adapted to optimize the bioproduction of complex biologics.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43124374/",
+            "journal": "ACS synthetic biology",
+            "authors": "Llanos, Xie, Segatori",
+            "published": "2026-11-13",
+            "doi": "10.1021/acssynbio.6c00265"
+          },
+          "score": 68,
+          "score_reason": "反馈调控细胞工厂，合成生物学应用",
+          "title_cn": "反馈调控治疗性蛋白表达的动态细胞工厂",
+          "one_liner": "构建闭环“感知-响应”细胞工厂，实时感知蛋白毒性应激并动态调节转基因表达，缓解ER应激且不降低产量。",
+          "key_findings": [
+            "以闭环sense-and-response架构使细胞实时感知蛋白毒性应激并动态调节治疗性转基因表达",
+            "该策略减轻内质网应激、维持细胞活力，同时不牺牲整体蛋白产量",
+            "双特异性抗体blinatumomab与tPA两种难表达候选物的滴度显著提升"
+          ],
+          "why_it_matters": "为复杂生物药生产中的ER应激与UPR瓶颈提供动态调控思路，对合成生物学改造底盘细胞、提升难表达蛋白产量有直接借鉴价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43131462",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis.",
+            "abstract": "Chitin oligosaccharides (CTOSs) are valuable functional oligosaccharides with broad applications in nutraceuticals and pharmaceuticals. In previous work, we achieved the first de novo synthesis of structurally defined CTOSs in Bacillus subtilis by combinatorial pathway engineering. However, further titer improvement is constrained by strong metabolic competition from endogenous pathways. In this study, we further improved CTOSs titer via dynamic regulation of B. subtilis. Specifically, an autonomous bifunctional dynamic regulation tool was developed in B. subtilis by integrating the Lux quorum sensing (QS) system and recombinase. The Lux QS-mediated upregulation function and the QS- and recombinase-mediated downregulation function were systematically verified and characterized. We applied this dynamic control network to regulate the biosynthesis of CTOSs in B. subtilis and achieved a balance between cell growth and product synthesis. This allowed CTOSs biosynthesis to reach 3 g/L in shake-flask cultures, the highest reported to date for B. subtilis. To our knowledge, this is the first report of the autonomous bifunctional dynamic tool based on QS and recombinase in B. subtilis. The engineering strategy described herein may be useful for the production of other value-added biochemicals, and the versatile recombinase-based DNA manipulation toolbox validated in this study is expected to facilitate future synthetic biology research in B. subtilis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43131462/",
+            "journal": "ACS synthetic biology",
+            "authors": "Ling, Tian, Wu, et al.",
+            "published": "2026-12-03",
+            "doi": "10.1021/acssynbio.6c00722"
+          },
+          "score": 66,
+          "score_reason": "群体感应动态调控基因线路",
+          "title_cn": "基于群体感应与重组酶的双功能动态调控网络提升枯草芽孢杆菌壳寡糖产量",
+          "one_liner": "在枯草芽孢杆菌中整合Lux群体感应与重组酶，构建自主双功能动态调控网络，使壳寡糖摇瓶产量达3 g/L。",
+          "key_findings": [
+            "构建Lux群体感应介导上调、QS与重组酶介导下调的自主双功能动态调控工具并系统验证。",
+            "应用于CTOS生物合成，平衡细胞生长与产物合成，摇瓶产量达3 g/L，为枯草芽孢杆菌最高报道。",
+            "首次在枯草芽孢杆菌中报道基于QS与重组酶的自主双功能动态工具，并验证重组酶DNA操作工具箱。"
+          ],
+          "why_it_matters": "为枯草芽孢杆菌提供可复用的动态调控与重组酶DNA操作工具箱，缓解代谢竞争，对合成生物学底盘改造与高值化合物生产有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43132268",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Orthogonal post-translational modifications (oPTMs) as programmable tools for protein rewiring.",
+            "abstract": "Protein post-translational modifications (PTMs) are fundamental regulators of cellular function, expanding proteomic diversity and enabling dynamic control of signaling pathways. Unlike canonical reversible PTMs in eukaryotes, bacterial pathogens have evolved specialized virulence effectors that catalyze non-canonical covalent modifications on host proteins, termed orthogonal PTMs (oPTMs), to reprogram host signaling pathways and evade immune defenses. This review provides a comprehensive overview of the diverse oPTM chemistries employed by bacterial effectors on host proteins, underlying molecular mechanisms, and their roles in disrupting cellular homeostasis. We further highlight emerging translational potential of bacterial effectors for developing next-generation therapeutics, diagnostic platforms and synthetic biology tools.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132268/",
+            "journal": "Drug discovery today",
+            "authors": "Chopra, Chaudhary",
+            "published": "2026-12-03",
+            "doi": "10.1016/j.drudis.2026.104864"
           },
           "score": 65,
-          "score_reason": "定向进化工程纳米孔，技术有价值",
-          "title_cn": "定向进化延长β-桶纳米孔实现仿生膜单分子传感",
-          "one_liner": "定向进化延长FhuA β-桶疏水区至170个氨基酸，使其兼容厚聚合物膜并实现高捕获率单分子传感。",
+          "score_reason": "正交翻译后修饰工具综述",
+          "title_cn": "正交翻译后修饰（oPTMs）作为蛋白质重编程的可编程工具",
+          "one_liner": "细菌效应蛋白催化的正交翻译后修饰可重编程宿主蛋白，并有望成为合成生物学工具。",
           "key_findings": [
-            "定向进化获得疏水跨度延长170个氨基酸的FhuA Δ1-160变体，结构预测显示刚性完全延长的β-桶。",
-            "该变体在10 nm聚合物膜中插入能力显著优于5残基理性延长版，并在15 nm膜中保持专属转运功能。",
-            "单分子实验显示肽捕获率达50.6 ± 3.6 s⁻¹·μM⁻¹，高于α-溶血素等经典纳米孔。"
+            "细菌病原体效应蛋白对宿主蛋白施加非经典共价修饰，即正交PTM（oPTM）。",
+            "综述梳理了oPTM的化学类型、分子机制及其扰乱细胞稳态的作用。",
+            "提出细菌效应蛋白在下一代疗法、诊断平台与合成生物学工具中的转化潜力。"
           ],
-          "why_it_matters": "为跨膜蛋白适配合成聚合物膜提供通用纳米工程蓝图，对生物杂化材料与单分子传感的膜平台设计有直接参考价值。",
+          "why_it_matters": "为合成生物学提供可编程的蛋白质修饰工具箱，可用于重编程信号通路与设计新型治疗或诊断元件，值得关注其工程化改造路径。",
           "priority": 2
         },
         {
           "item": {
-            "id": "pubmed:43124326",
+            "id": "pubmed:43132174",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "Aptamers with Positive Heterotropic Cooperativity.",
-            "abstract": "Aptamers have emerged as powerful synthetic alternatives to antibodies due to their high specificity, design flexibility, and broad target compatibility. However, conventional aptamers are fundamentally limited by their static binding properties, lacking the dynamic regulatory mechanisms inherent to natural biomolecular machines. Although our group has previously demonstrated that aptamer affinity can be mechanochemically regulated using a double-stranded (ds) DNA \"molecular clamp\" to perturb its folding structure, this approach is limited to reducing the affinity of existing aptamers. To overcome this constraint, we developed DSS-SELEX, a novel screening strategy for selecting aptamers with positive heterotropic cooperativity. Our approach transforms linear aptamer libraries into D-shaped structures (DSS) through hybridization with partially complementary effector strands, creating a molecular clamp that exerts mechanical tension during selection. Using thrombin as a model system, we isolated aptamers exhibiting up to ten-fold affinity enhancement upon effector binding, with tunable modulation based on effector length. Structural analyses revealed that mechanical tension induces global conformational changes (circular dichroism) and secondary-structure disruption (chemical-probing assays), while molecular docking suggested additional contributions from base masking. We further demonstrated the method's versatility by successfully applying DSS-SELEX to β-lactoglobulin, yielding aptamers with comparable positive heterotropic cooperativity. This work establishes a generalizable platform for engineering dynamically regulated aptamers, significantly expanding their functional range for applications in biosensing, molecular diagnostics, and synthetic biology. By bridging the gap between synthetic aptamers and natural allosteric systems, our strategy opens new avenues for developing smart molecular tools with programmable responsiveness.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43124326/",
-            "journal": "Analytical chemistry",
-            "authors": "Li, Guan, Yao, et al.",
-            "published": "2026-11-30",
-            "doi": "10.1021/acs.analchem.6c05373"
+            "title": "Yeast mitochondrial engineering for biomanufacturing: Pathway compatibility, physiological constraints, and design principles.",
+            "abstract": "Organelle engineering offers a strategic approach to spatially organize metabolic pathways for improved biosynthesis efficiency in yeast. Among intracellular compartments, mitochondria harbor central metabolic pathways and cofactor pools, making them attractive platforms for synthetic biology. However, their central roles in energy metabolism and cellular homeostasis impose important constraints on pathway integration. This review synthesizes recent progress in yeast mitochondrial engineering, encompassing the development of mitochondrial targeting sequences, metabolic applications, and emerging strategies for manipulating mitochondria. The efficacy of mitochondrial engineering depends on the compatibility between pathway configuration and the mitochondrial environment. Pathway-induced physiological burdens and incompletely characterized metabolite transport remain major barriers to robust application. Improved computational tools, systematic quantitative evaluation of engineering outcomes, alongside deeper mechanistic understanding of mitochondrial biology may help address these gaps, guiding selective localization of metabolic modules. Future efforts should evaluate biosynthetic performance together with mitochondrial functional fitness to facilitate more reliable deployment of mitochondria in yeast biomanufacturing.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132174/",
+            "journal": "Biotechnology advances",
+            "authors": "Fan, Yang, Xia, et al.",
+            "published": "2026-12-03",
+            "doi": "10.1016/j.biotechadv.2026.109124"
           },
           "score": 62,
-          "score_reason": "适配体变构调控，合成生物学相关",
-          "title_cn": "具正异促协同性的适配体",
-          "one_liner": "DSS-SELEX 筛选出效应链结合后亲和力最高提升十倍的动态调控适配体。",
+          "score_reason": "酵母线粒体工程综述",
+          "title_cn": "酵母线粒体工程用于生物制造：途径兼容性、生理约束与设计原则",
+          "one_liner": "综述指出线粒体工程效率取决于途径与线粒体环境的兼容性，受生理负担与代谢物转运限制。",
           "key_findings": [
-            "将线性适配体库与部分互补效应链杂交成 D 形结构，筛选时施加机械张力",
-            "以凝血酶为模型，效应链结合使亲和力最高提升十倍，且可随效应链长度调节",
-            "CD 与化学探针显示张力引发全局构象变化与二级结构破坏，对接提示碱基遮蔽也参与"
+            "系统梳理线粒体靶向序列开发、代谢应用及线粒体操控新策略",
+            "途径诱导的生理负担与未充分表征的代谢物转运是主要应用障碍",
+            "建议结合计算工具、定量评估与机制研究指导代谢模块定位"
           ],
-          "why_it_matters": "为适配体引入可编程变构调控，拓展生物传感、分子诊断与合成生物学中智能分子工具的设计空间。",
+          "why_it_matters": "为合成生物学中细胞器区室化设计提供原则，助你判断线粒体定位代谢途径的可行性与风险。",
           "priority": 2
         },
         {
           "item": {
-            "id": "pubmed:43128245",
+            "id": "pubmed:43132173",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "The Promise and the Paradox of Agricultural Microbial Biotechnology: Three Decades of Failure Modes, a Convergence Roadmap, and the Path to Lasting Field Success.",
-            "abstract": "Microbial technologies for sustainable agriculture frequently fail to translate laboratory success into field reliability. This review examines three decades of evidence across single strains, synthetic communities (SynComs), and engineered biofactories, identifying four mechanistically distinct failure modes such as priority effects, functional silencing, the stress paradox, and genetic instability. Contrary to prevailing assumptions, SynComs do not inherently outperform single strains, their advantages depend on ecologically informed design and field validation. Abiotic stresses, including drought, salinity, and heat, simultaneously impair crop performance and microbial survival, creating a distinct challenge for stress-mitigation products. To address these limitations, we propose a convergence framework integrating microbial ecology, synthetic biology, and artificial intelligence-driven prediction. Three paradigm shifts are essential. First, ecological realism must guide product development, with field validation embedded from the outset. Second, regulatory frameworks should move beyond binary genetically modified organism (GMO) classification toward risk-proportionate, tiered systems. Third, end-users must become active partners in innovation rather than passive recipients. Without these systemic changes, microbial technologies risk perpetuating decades of high expectations and inconsistent delivery. Progress requires shifting from discovery to delivery, treating failure as actionable data, designing for ecosystem complexity, and prioritizing reliable field performance as the ultimate measure of technological success.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43128245/",
-            "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-            "authors": "Imran, Alghabban, Ijaz, et al.",
+            "title": "Development of Bacillus subtilis chassis strains: addressing challenges and future perspectives.",
+            "abstract": "As biomanufacturing moves towards more sustainable production, Bacillus subtilis remains an important chassis because of its well-characterized genetics, product-specific safety record, protein-secretion capacity, and industrial fermentation experience. This review synthesizes enabling technologies for B. subtilis chassis development and examines how they have been applied to protein and chemical production. We survey advances in multi-omics resources, gene-expression control, genome editing, and high-throughput screening, and then evaluate engineering strategies targeting gene expression, secretion, protein folding and degradation, pathway catalysis, growth-production balance, and cofactor and energy supply. Representative studies illustrate both the performance gains achieved and the influence of product, strain background, and cultivation conditions on engineering outcomes. Building on this foundation, we assess the current contributions and future potential of data resources, mechanistic and hybrid models, artificial intelligence, and automation for predictive design and iterative optimization. Finally, we discuss how integrated strain and process engineering, scale-down testing, and reactor modeling can support scale-up and industrial application. Together, these perspectives connect established chassis-engineering strategies with emerging data- and intelligence-assisted approaches while identifying the experimental and process evidence needed for their broader use.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132173/",
+            "journal": "Biotechnology advances",
+            "authors": "Chen, Ji, Du, et al.",
             "published": "2026-12-03",
-            "doi": "10.1002/advs.79104"
+            "doi": "10.1016/j.biotechadv.2026.109126"
           },
           "score": 60,
-          "score_reason": "合成微生物农业，含合成生物学框架",
-          "title_cn": "农业微生物生物技术的前景与悖论：三十年失败模式、融合路线图与持久田间成功之路",
-          "one_liner": "综述指出农业微生物技术三十年田间失效的四种机制，提出生态、合成生物学与AI融合路线图。",
+          "score_reason": "枯草芽孢杆菌底盘综述",
+          "title_cn": "枯草芽孢杆菌底盘菌株开发：挑战与未来展望",
+          "one_liner": "综述系统梳理枯草芽孢杆菌底盘开发的多组学、基因编辑与高通量筛选技术及工程策略。",
           "key_findings": [
-            "识别四类失败模式：优先效应、功能沉默、胁迫悖论与遗传不稳定。",
-            "SynComs并非天然优于单菌株，优势依赖生态学设计与田间验证。",
-            "干旱、盐、热同时损害作物与微生物，胁迫缓解产品面临独特挑战。"
+            "整合多组学资源、基因表达调控、基因组编辑与高通量筛选等使能技术。",
+            "工程策略覆盖表达、分泌、蛋白折叠降解、通路催化、生长-产量平衡及辅因子供能。",
+            "展望数据资源、AI与自动化在预测设计和迭代优化中的潜力。"
           ],
-          "why_it_matters": "对做合成生物学与工程菌的读者，此文提醒从发现转向交付，田间可靠性与生态真实性应成为设计起点。",
-          "priority": 3
-        },
-        {
-          "item": {
-            "id": "pubmed:43129814",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "From Allotopic ND4 Gene Replacement to Mitochondrial Base Editing in Leber Hereditary Optic Neuropathy: Emerging Precision Therapies for Mitochondrial Blindness.",
-            "abstract": "Leber hereditary optic neuropathy (LHON) is a mitochondrial optic neuropathy associated with pathogenic variants affecting respiratory-chain complex I. The m.11778G > A variant in MT-ND4 is the most common pathogenic variant and leads to selective retinal ganglion cell (RGC) degeneration and severe central vision loss. Due to its well-defined molecular basis, the anatomical accessibility of RGCs to intravitreal treatment, and the only partial benefit provided by conventional pharmacologic treatment, the disease has become a major testing ground for precision genetic therapies. This narrative review looks at the possible evolution of therapy from mitochondrial support through gene replacement to direct mitochondrial genome editing. Allotopic expression of MT-ND4 using adeno-associated viral vectors has progressed to clinical trials, particularly through the development of lenadogene nolparvovec, an intravitreally administered recombinant adeno-associated virus serotype 2 (rAAV2/2) vector designed to deliver a nuclear-recoded wild-type MT-ND4 sequence to RGCs. This approach aims to restore functional ND4 protein expression without modifying the pathogenic mitochondrial DNA variant. The review critically examines the bilateral improvement in visual acuity observed in both the injected and contralateral noninjected eyes following unilateral intravitreal administration of lenadogene nolparvovec. Particular attention is given to the implications of this unexpected response for interpreting clinical trial efficacy, together with the influence of treatment timing, disease stage, vector biodistribution, long-term outcomes, patient selection, and regulatory translation. Following this, we discuss next-generation strategies that bypass the limitations of allotopic expression by targeting mitochondrial DNA directly. Recent mitochondrial base-editing platforms, including DddA-derived cytosine base editors (DdCBEs) and transcription activator-like effector-linked deaminases (TALEDs), have enabled precise manipulation of pathogenic mtDNA variants in cellular and animal models. Mitochondrial base editing has achieved genotypic and visual rescue in MT-ND4 LHON mouse model, while targeted correction of the human m.11778G > A variant has been demonstrated in patient-derived cells, providing proof of concept for genotype-directed mitochondrial editing. Although these techniques remain at a preclinical stage, with critical issues involving delivery, editing efficiency, heteroplasmy, off-target activity, and long-term safety still unresolved, they offer a new therapeutic paradigm for inherited mitochondrial optic neuropathies. LHON may therefore serve as a translational model for the broader development of mitochondrial precision medicine.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43129814/",
-            "journal": "Journal of ophthalmology",
-            "authors": "Capobianco, Gattazzo, D'Esposito",
-            "published": "2026-01-01",
-            "doi": "10.1155/joph-26-00540"
-          },
-          "score": 60,
-          "score_reason": "线粒体碱基编辑治疗，基因编辑应用",
-          "title_cn": "从异位ND4基因替代到线粒体碱基编辑：Leber遗传性视神经病变的精准治疗进展",
-          "one_liner": "综述LHON治疗从AAV异位ND4基因替代（已进临床）向线粒体碱基编辑（临床前）演进的路径。",
-          "key_findings": [
-            "lenadogene nolparvovec经玻璃体腔注射rAAV2/2递送核编码ND4，单眼注射后双眼视力均改善",
-            "DdCBE与TALED等线粒体碱基编辑平台已在LHON小鼠模型实现基因型与视觉挽救",
-            "人源m.11778G>A变异已在患者来源细胞中实现靶向纠正，完成概念验证"
-          ],
-          "why_it_matters": "线粒体基因组编辑是合成生物学可切入的新方向；LHON作为可及性好的模型，其递送、异质性与脱靶问题值得提前布局。",
-          "priority": 3
-        },
-        {
-          "item": {
-            "id": "pubmed:43124345",
-            "source": "pubmed",
-            "source_label": "PubMed",
-            "tier": "official",
-            "title": "sbol-rs: A Rust SDK and CLI for the Synthetic Biology Open Language (SBOL).",
-            "abstract": "The Synthetic Biology Open Language (SBOL) is the community standard for exchanging genetic designs across registries, design tools, and laboratory automation pipelines. Two versions remain in active use: SBOL3, the current data model, and SBOL2, still widely exchanged. Established implementations cover Python, JVM, and the web, but none is written in a systems programing language. We present sbol-rs, the first implementation of SBOL in a memory-safe systems language: a typed Rust SDK and a standalone sbol command-line tool. sbol-rs reads, writes, and validates both versions, converts among four RDF serializations, migrates between versions while preserving SBOL2-specific metadata, and imports FASTA and GenBank records. On tested fixtures, its output matches that of libSBOLj, pySBOL, and the reference SBOL-Converter. It validates SBOL3 7.7× to 35.3× faster than libSBOLj3 and uses 59-71% less peak memory than other libraries to rewrite a 50 MB document.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43124345/",
-            "journal": "ACS synthetic biology",
-            "authors": "Arpaia, Myers",
-            "published": "2026-11-30",
-            "doi": "10.1021/acssynbio.6c00675"
-          },
-          "score": 60,
-          "score_reason": "SBOL的Rust实现，合成生物学工具",
-          "title_cn": "sbol-rs：面向合成生物学开放语言（SBOL）的 Rust SDK 与命令行工具",
-          "one_liner": "首个用内存安全系统语言 Rust 实现的 SBOL 库，支持 SBOL2/3 读写、校验、格式转换与版本迁移。",
-          "key_findings": [
-            "提供类型化 Rust SDK 与独立 CLI，支持 SBOL2 与 SBOL3 的读写和校验，并可在四种 RDF 序列化格式间转换。",
-            "支持版本迁移并保留 SBOL2 特有元数据，可导入 FASTA 与 GenBank 记录。",
-            "在测试样本上输出与 libSBOLj、pySBOL 及参考转换器一致；校验 SBOL3 比 libSBOLj3 快 7.7–35.3 倍，重写 50 MB 文档峰值内存低 59–71%。"
-          ],
-          "why_it_matters": "对需要构建高通量设计、注册库或实验室自动化流水线的团队，Rust 实现带来更快校验与更低内存占用，便于嵌入性能敏感的工具链。",
+          "why_it_matters": "枯草芽孢杆菌是GRAS工业底盘，对合成生物学蛋白与化学品生产有直接价值；该综述可帮助判断技术路线与放大瓶颈。",
           "priority": 2
         },
         {
           "item": {
-            "id": "pubmed:43124186",
+            "id": "pubmed:43124396",
             "source": "pubmed",
             "source_label": "PubMed",
             "tier": "official",
-            "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
-            "abstract": "Empirical investigation of the quintillion-scale, functionally diverse antibody repertoires that can be generated synthetically or naturally is critical for identifying potential biotherapeutic leads yet remains burdensome. We present high-throughput nanophotonics- and bioprinter-enabled screening (HT-NaBS), a multiplexed assay for large-scale, sample-efficient, and rapid characterization of antibody libraries. Our platform is built upon independently addressable pixelated nanoantennas exhibiting wavelength-scale mode volumes, high-quality factors exceeding 5000, and pattern densities exceeding 1 million sensors per square centimeter. Our custom-built acoustic bioprinter enables individual sensor functionalization via the deposition of picoliter droplets from a library of capture antigens at rates up to 25,000 droplets per second. We detect subtle differentiation in the target binding signature through spatially resolved spectral imaging of hundreds of resonators simultaneously, elucidating antigen-antibody binding kinetic rates, affinity constant, and specificity. We demonstrate HT-NaBS on a panel of antibodies targeting severe acute respiratory syndrome coronavirus 2, influenza A, and influenza B antigens, with a subpicomolar limit of detection within 30 minutes. Furthermore, through epitope binning analysis, we demonstrate the competence and diversity of a library of native antibodies targeting functional epitopes on a priority pathogen (H5N1 bird flu) and on glycosylated therapeutic cetuximab antibodies against epidermal growth factor receptor. With a roadmap to image tens of thousands of sensors simultaneously, this high-throughput, resource-efficient, and label-free platform can rapidly screen for high-affinity and broad epitope coverage, accelerating biotherapeutic discovery and de novo protein design.",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/43124186/",
-            "journal": "Science advances",
-            "authors": "Abdollahramezani, Omo-Lamai, Bosman, et al.",
+            "title": "Light-Induced RNAi Activation through Intein-Based Split RDE-1 Reconstitution in Caenorhabditis elegans.",
+            "abstract": "RNA interference (RNAi) is a widely used tool for gene knockdown in Caenorhabditis elegans, but its systemic spread mediated by dsRNA-specific transporters limits spatial precision. More conditional RNAi approaches in C. elegans are therefore needed to expand the genetic toolbox. Here, we develop an intein-based strategy for conditional reconstitution of the essential RNAi component RDE-1, enabling conditional RNAi. Using split inteins (gp41-1 and NrdJ), we demonstrated robust tissue-specific RNAi rescue via an AND-gate logic with overlapping promoters in the body wall muscles of rde-1 null mutants while preserving RNAi resistance in non-targeted tissues. Both ectopically expressed mCherry and endogenous genes (pat-10 in muscles and dpy-13 in hypodermis) were knocked down in transgenic worms with tissue-specific RDE-1 reconstitution. Furthermore, by coupling a non-self-associating split gp41-1 variant to the optogenetic oligomerizer CRY2clust, we achieved light-inducible RNAi activation. This intein-mediated platform is a proof-of-concept route to intersectional and light-triggered RNAi in C. elegans, facilitating studies of dynamic processes in development, physiology, and behavior.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43124396/",
+            "journal": "ACS synthetic biology",
+            "authors": "Gao, Peng, Zhou, et al.",
+            "published": "2026-11-18",
+            "doi": "10.1021/acssynbio.6c00219"
+          },
+          "score": 58,
+          "score_reason": "光控RNAi条件基因线路",
+          "title_cn": "基于内含肽拆分RDE-1重建的线虫光诱导RNAi激活",
+          "one_liner": "用拆分内含肽重建RDE-1，在秀丽隐杆线虫实现组织特异与光控RNAi。",
+          "key_findings": [
+            "利用gp41-1与NrdJ拆分内含肽，在rde-1缺失体中实现组织特异RNAi救援，非靶组织保持抗性。",
+            "以重叠启动子构建AND门逻辑，成功敲低外源mCherry及内源pat-10、dpy-13基因。",
+            "将非自联gp41-1变体与光遗传寡聚器CRY2clust偶联，实现光诱导RNAi激活。"
+          ],
+          "why_it_matters": "为线虫提供交集与光控RNAi工具，提升时空精度；其内含肽拆分重建思路可迁移至合成基因回路与条件性调控设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43133944",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Substrate Specificity Determinants in the Biocatalytic Model Esterase BS2.",
+            "abstract": "BS2, a promiscuous esterase from Bacillus subtilis, is a biocatalytic model used in pharmaceutical synthesis, plastic degradation, and chemical biology. However, the structural underpinnings of its broad substrate specificity require further elucidation to maximize its industrial utility. We utilized a comprehensive two-fold approach, screening wild-type BS2 and a 15-member alanine scanning library against 77 acyl-ester and 16 alkoxy-ester substrates. Overall, BS2 preferred short acyl chains (<5 carbons), while maintaining unusually high reactivity toward sterically constrained tertiary esters but with low reactivity toward the alkoxy-ester library. Multiple substrate hotspots were identified which improved BS2 catalytic activity. Among these positions, Tyr109 was identified as a specificity hotspot with limited previous analysis. Subsequent saturation mutagenesis at position 109 revealed that evolutionary-conserved Y109T and Y109C variants significantly expanded the enzyme's catalytic scope, achieving up to a 75-fold increase in catalytic efficiency (kcat/KM) across diverse substrate classes. Structural modeling and docking simulations provide support for the hypothesis that Tyr109 serves as a steric bottleneck within the substrate access tunnel where substituting it with smaller residues relieves this pinch point. These findings establish Tyr109 as a primary determinant of substrate access and provide a framework for engineering next-generation BS2 variants for complex biocatalytic and biorthogonal applications.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43133944/",
+            "journal": "Chembiochem : a European journal of chemical biology",
+            "authors": "Chezem, Kersey, Helmerich, et al.",
             "published": "2026-12-04",
-            "doi": "10.1126/sciadv.ady1529"
+            "doi": "10.1002/cbic.70631"
           },
           "score": 55,
-          "score_reason": "高通量抗体筛选平台，与创新药相关",
-          "title_cn": "高通量纳米光子学与生物打印抗体筛选平台",
-          "one_liner": "纳米光子传感器阵列结合声学生物打印，30分钟内实现亚皮摩尔级无标记抗体筛选。",
+          "score_reason": "酯酶底物特异性常规酶工程",
+          "title_cn": "生物催化模型酯酶 BS2 的底物特异性决定因素",
+          "one_liner": "丙氨酸扫描与饱和突变揭示 Tyr109 是 BS2 底物通道的空间瓶颈与特异性决定位点。",
           "key_findings": [
-            "像素化纳米天线品质因子超5000，密度超100万传感器/平方厘米，可空间分辨光谱成像。",
-            "声学生物打印以每秒2.5万滴皮升级液滴原位功能化单个传感器。",
-            "对SARS-CoV-2、甲/乙型流感抗体实现亚皮摩尔检测限，并完成H5N1与西妥昔单抗表位分箱。"
+            "用 15 个丙氨酸突变体筛选 77 种酰基酯和 16 种烷氧基酯底物，定位多个底物热点。",
+            "第 109 位饱和突变获得 Y109T/Y109C，催化效率最高提升 75 倍，显著拓宽底物谱。",
+            "结构建模与对接支持 Tyr109 作为底物进入通道的空间瓶颈，替换为小残基可解除限制。"
           ],
-          "why_it_matters": "无标记、高通量、低样本量的抗体表征平台，可加速合成生物学中抗体库筛选、表位分析与治疗性抗体发现流程。",
+          "why_it_matters": "为酯酶底物特异性工程提供明确靶点与改造框架，对合成生物学中的酶元件设计与生物正交催化有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43132036",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Integrated multi-omics analysis of cfDNA and protein biomarkers for multi-cancer early detection from a single blood draw.",
+            "abstract": "Non-invasive multi-cancer early detection (MCED) enables timely intervention, but current single-feature approaches show suboptimal performance, especially for early-stage cancers. We developed an MCED test integrating cell-free DNA (cfDNA) methylation, somatic mutations, fragmentation patterns, and plasma protein biomarkers from a single blood draw using a targeted methylation-sensitive restriction endonuclease sequencing method to profile three cfDNA features simultaneously. In a retrospective, multi-center cohort of 5,552 participants (3,193 patients with 11 cancer types; 2,359 non-cancer controls), the integrated multi-omics classifier achieves an area under the curve (AUC) value of 0.957 (95% confidence interval [CI], 0.946-0.968), with 81.1% sensitivity (95% CI, 78.0%-84.0%) and 95.6% specificity (95% CI, 93.1%-97.2%), in an independent validation set. Stage I sensitivity is 65.3%, and top-3 tissue-of-origin accuracy is 86.1%. The multi-omics model consistently outperforms each single-analyte model, demonstrating that integrating complementary molecular layers substantially enhances MCED performance.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132036/",
+            "journal": "Cell reports. Medicine",
+            "authors": "Xu, Li, Gou, et al.",
+            "published": "2026-12-03",
+            "doi": "10.1016/j.xcrm.2026.103181"
+          },
+          "score": 50,
+          "score_reason": "多癌早筛多组学常规进展",
+          "title_cn": "单次采血整合 cfDNA 多组学与蛋白标志物的多癌种早期检测",
+          "one_liner": "单次采血整合 cfDNA 甲基化、突变、片段化与血浆蛋白，多癌种早检 AUC 达 0.957。",
+          "key_findings": [
+            "靶向甲基化敏感限制酶测序，一次建库同时获取三种 cfDNA 特征。",
+            "5552 人回顾性多中心队列，独立验证集灵敏度 81.1%、特异度 95.6%。",
+            "I 期灵敏度 65.3%，组织起源 top-3 准确率 86.1%，优于任一单组学模型。"
+          ],
+          "why_it_matters": "多分子层整合显著提升早筛性能，为液体活检产品设计提供范式；合成生物学可切入建库酶与探针体系优化。",
           "priority": 3
         }
       ]
@@ -613,210 +607,29 @@
       "cards": [
         {
           "item": {
-            "id": "rss:804f45fb0ce896dd",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "Four burning questions after Summit's positive global study",
-            "abstract": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ...",
-            "url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 85,
-          "score_reason": "Summit三期积极结果，重要",
-          "title_cn": "Summit 全球 III 期研究阳性后的四大悬念",
-          "one_liner": "Summit 实验性抗癌药 ivonescimab 全球 III 期研究获阳性结果，距验证 hype 更近一步。",
-          "key_findings": [
-            "ivonescimab 为实验性抗癌药，此次全球 III 期研究读出阳性结果。",
-            "该药此前备受关注，阳性数据是迈向验证的关键一步。",
-            "原文提出研究后仍有四大问题待解，摘要未展开具体内容。"
-          ],
-          "why_it_matters": "对做抗体与免疫疗法的读者，这是 PD-1/VEGF 双抗赛道的重要临床读出，值得跟踪其数据细节与后续监管路径。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:6e11591109b136ed",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
-            "abstract": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ...",
-            "url": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 82,
-          "score_reason": "Biogen狼疮三期两败一成",
-          "title_cn": "Biogen狼疮药物litifilimab两项系统性狼疮III期失败，皮肤型狼疮III期成功",
-          "one_liner": "Biogen的litifilimab在系统性狼疮两项III期失败，但在皮肤靶向狼疮III期成功。",
-          "key_findings": [
-            "litifilimab在系统性红斑狼疮的两项III期研究中未达主要终点。",
-            "该药在另一项针对皮肤型狼疮的III期试验中取得成功。",
-            "同一药物在不同狼疮亚型间呈现疗效分化。"
-          ],
-          "why_it_matters": "对自身免疫病抗体药开发者，亚型分层与终点选择决定成败；合成生物学可关注靶点验证与生物标志物策略。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:b82c1b7c0772d38d",
+            "id": "rss:f82c323200e47a07",
             "source": "rss",
             "source_label": "STAT News",
             "tier": "curated",
-            "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
-            "abstract": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
-            "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
+            "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+            "abstract": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+            "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
             "journal": "STAT News",
             "authors": "",
-            "published": "2026-12-03",
+            "published": "2026-12-04",
             "doi": null
           },
-          "score": 80,
-          "score_reason": "Biogen狼疮药三期混合结果",
-          "title_cn": "Biogen 狼疮药物后期临床试验结果喜忧参半",
-          "one_liner": "Biogen 公布其狼疮在研免疫药物后期临床试验结果，疗效信号不一。",
+          "score": 55,
+          "score_reason": "迷幻药疗法监管动向，相关但非核心",
+          "title_cn": "STAT：迷幻药疗法或使美国医疗体系进入未知领域",
+          "one_liner": "STAT 报道称迷幻药疗法或即将获 FDA 批准，美国医疗体系将面临未知影响。",
           "key_findings": [
-            "该药被视为 Biogen 重要增长驱动，后期试验结果好坏参半。",
-            "摘要未披露具体疗效与安全性数据及适应症细节。"
+            "迷幻药疗法可能很快获得 FDA 认可",
+            "报道聚焦获批后对美国医疗体系的冲击",
+            "摘要未披露具体药物、适应症或临床数据"
           ],
-          "why_it_matters": "自身免疫病是抗体与免疫调节药物热点；若你关注免疫学靶点验证或 Biogen 管线，可跟踪后续数据披露。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:735289ec09091a24",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-            "abstract": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
-            "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 78,
-          "score_reason": "FDA首批准罕见CNS癌新药",
-          "title_cn": "Ono旗下Deciphera的tirabrutinib获FDA加速批准，成为罕见CNS癌症首个疗法",
-          "one_liner": "FDA加速批准Ono/Deciphera的Velexbru（tirabrutinib）用于成人罕见脑癌，为该适应症首个获批疗法。",
-          "key_findings": [
-            "FDA以加速批准途径放行tirabrutinib，用于美国成人罕见中枢神经系统癌症患者。",
-            "这是该罕见脑癌适应症的首个特异性获批治疗，填补空白。",
-            "药物由Ono旗下Deciphera开发，商品名Velexbru。"
-          ],
-          "why_it_matters": "BTK抑制剂跨界进入CNS肿瘤，验证血脑屏障穿透与罕见适应症加速审批路径，对做小分子靶向与CNS递送的合成生物学团队有参考价值。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:23006b9907432234",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
-            "abstract": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
-            "url": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 72,
-          "score_reason": "上海杰优2.55亿美元B轮融资",
-          "title_cn": "上海济煜医药完成17亿元B轮融资，推进40余条管线",
-          "one_liner": "上海济煜医药完成约2.55亿美元B轮融资，推进40余条管线，其中至少10个已进入临床。",
-          "key_findings": [
-            "B轮融资17亿元人民币（约2.55亿美元），用于推进40余条管线。",
-            "管线中至少10个资产已进入临床阶段。",
-            "公司为GSK旗下RAPT的合作伙伴。"
-          ],
-          "why_it_matters": "大额融资与临床阶段管线密度显示国内创新药研发活跃，合成生物学背景读者可关注其管线中是否有可切入的靶点或技术平台。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:8b5a33970694c320",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "Flagship's Pioneering Medicines enters clinic with Rhythm-like obesity drug",
-            "abstract": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines. And the group is going into what has become one ...",
-            "url": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 68,
-          "score_reason": "Flagship肥胖药进入临床",
-          "title_cn": "Flagship 旗下 Pioneering Medicines 推进类 Rhythm 减肥药进入临床",
-          "one_liner": "Flagship 内部药物开发团队成立约七年后首次将一款类 Rhythm 机制减肥药推入临床。",
-          "key_findings": [
-            "Pioneering Medicines 成立约七年后首次进入临床阶段",
-            "候选药物为减肥药，机制与 Rhythm 公司同类药物相似",
-            "具体靶点、临床阶段及适应症细节未在摘要中披露"
-          ],
-          "why_it_matters": "减肥/代谢疾病是当前热门赛道，Flagship 内部孵化模式首次进入临床值得关注其靶点与差异化设计，对合成生物学递送与多肽药物方向有参考价值。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "ema:e8475a7cf9f3410c",
-            "source": "ema",
-            "source_label": "欧洲药品管理局 EMA",
-            "tier": "official",
-            "title": "EMA welcomes publication of new EU pharmaceutical legislation",
-            "abstract": "A new chapter for medicines regulation, innovation and patients across Europe",
-            "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
-            "journal": "欧洲药品管理局 EMA",
-            "authors": "",
-            "published": "",
-            "doi": null
-          },
-          "score": 65,
-          "score_reason": "欧盟新药品立法发布",
-          "title_cn": "EMA欢迎欧盟新药品立法正式发布",
-          "one_liner": "EMA欢迎欧盟新药品立法发布，称其为欧洲药品监管、创新与患者的新篇章。",
-          "key_findings": [
-            "欧盟新药品立法正式发布，EMA对此表示欢迎。",
-            "新立法被定位为药品监管、创新与患者领域的新篇章。",
-            "摘要未披露具体条款、生效时间或过渡安排。"
-          ],
-          "why_it_matters": "欧盟药品立法影响在欧申报与商业化路径，对关注欧洲市场的合成生物学新药研发有参考价值，但需待具体条款明确后再评估。",
+          "why_it_matters": "迷幻药属小分子神经精神药物，与合成生物学关联有限；但 FDA 审批路径与医疗体系承接模式，对关注中枢神经药物开发的读者有参考价值。",
           "priority": 1
-        },
-        {
-          "item": {
-            "id": "rss:9d98f6c24c7c7ae5",
-            "source": "rss",
-            "source_label": "Endpoints News",
-            "tier": "curated",
-            "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-            "abstract": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
-            "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-            "journal": "Endpoints News",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 62,
-          "score_reason": "GSK疫苗试验及Ono研发动态",
-          "title_cn": "GSK启动Shingrix心血管事件研究；Ono阿尔茨海默病未达终点仍推进III期",
-          "one_liner": "GSK启动Shingrix心血管事件III期试验，计划入组超1.6万人；Ono阿尔茨海默病药物未达终点仍推进III期。",
-          "key_findings": [
-            "GSK的Shingrix心血管事件III期试验将在25国以上入组超1.6万人。",
-            "Ono的阿尔茨海默病药物研究未达主要终点，公司仍计划推进III期。",
-            "同期报道还涉及Ardelyx、MaaT Pharma、Fairmount Funds和Crescent Biopharma。"
-          ],
-          "why_it_matters": "疫苗与神经退行性疾病后期开发动态，对关注临床转化与适应症拓展的合成生物学研究者有参考价值。",
-          "priority": 2
         }
       ]
     },
@@ -826,54 +639,106 @@
       "cards": [
         {
           "item": {
-            "id": "pbc:5f359fed8c2eb174",
-            "source": "pbc",
-            "source_label": "中国人民银行",
+            "id": "nhsa:b4ecb6bd9b49b16f",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
             "tier": "official",
-            "title": "true",
-            "abstract": "ä¸­å½äººæ°é¶è¡è¡é¿æ½åèä¼è§æå ³å½é ç»æµç»ç»è´è´£äººãä¸­å½äººæ°é¶è¡è¡é¿æ½åèåå«ä¼è§äºæ¥å¦é¨åºå¸­ã1+10ãå¯¹è¯ä¼çå½é è´§å¸åºéç»ç»æ»è£æ ¼å¥¥å°åºè¶å¨ãå½é æ¸ ç®é¶è¡æ»ç»çå¾·ç§æ¯ãéèç¨³å®çäºä¼ä¸»å¸­è´å©ãä¸çè´¸æç»ç»æ»å¹²äºä¼ç»´æç­å½é ç»æµç»ç»è´è´£äººãå°±ä¸­å½åå ¨çç»æµå½¢å¿ãä¸­å½ä¸æå ³å½é ç»æµç»ç»çåä½ç­é®é¢äº¤æ¢äºæè§ãä¸­å½äººæ°é¶è¡å¯è¡é¿å®£æè½åå ä¼è§ã",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html",
-            "journal": "中国人民银行",
+            "title": "å¤©æ´¥ä»¥âåä¸¥âä¸¾æªå å¼ºå»ä¿åºéå ¨é¾æ¡çç®¡",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å¤©æ´¥ä»¥âåä¸¥âä¸¾æªå å¼ºå»ä¿åºéå ¨é¾æ¡çç®¡ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å¤©æ´¥ä»¥âåä¸¥âä¸¾æªå å¼ºå»ä¿åºéå ¨é¾æ¡çç®¡end--> æ¥æï¼2026-12-04 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->2026å¹´ä»¥æ¥ï¼å¤©æ´¥å¸å»ä¿å±è®¤çè½å®å½å®¶å»ä¿å±å ³äºæ·±åå»ä¿åºéç®¡ççªåºé®é¢æ´æ²»çé¨ç½²è¦æ±ï¼éå¯¹å®ç¹å»è¯æºæåºç¡ç®¡çèå¼±ãå»å¸æ§ä¸è¡ä¸ºé¾ä»¥è¿½æº¯ãè¯çç°åºé¾ä»¥æ ¸éªãåä¿äººåå¼å¸¸è´¹ç¨å¤ç½®ç¼ºä¹ä¾æ®ç­é®é¢ï¼å´ç»æºæãå»å¸ãç°åºãè´¹ç¨åä¸ªç¯èï¼ç¸ç»§åºå°å®ç¹å»è¯æºæåºç¡ç®¡çãå»ä¿æå¡å»å¸ç®¡çãè§é¢çæ§å¯¹æ¥ãåä¿äººåå¼å¸¸è´¹ç¨æ ¸æ¥ç­å¶åº¦ï¼æçç®¡è¦æ±è½å®å°å ·ä½æºæãå ·ä½äººååå ·ä",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/4/art_14_23596.html",
+            "journal": "国家医保局 · 医保动态",
             "authors": "",
-            "published": "2026-12-03",
+            "published": "2026-12-04",
             "doi": null
           },
-          "score": 10,
-          "score_reason": "标题无效，无法判断内容",
-          "title_cn": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
-          "one_liner": "央行行长潘功胜在厦门会见IMF、BIS、FSB、WTO等国际经济组织负责人，就全球经济形势与合作交换意见。",
+          "score": 55,
+          "score_reason": "地方医保基金监管，常规相关",
+          "title_cn": "天津以“四严”举措加强医保基金全链条监管",
+          "one_liner": "天津围绕机构、医师、现场、费用四环节出台制度，强化医保基金全链条监管。",
           "key_findings": [
-            "会见对象包括IMF总裁格奥尔基耶娃、BIS总经理德科斯、FSB主席贝利、WTO总干事伊维拉等",
-            "议题为中国和全球经济形势、中国与有关国际经济组织的合作",
-            "副行长宣昌能参加会见"
+            "针对定点机构基础管理薄弱、医师执业难追溯等问题出台制度",
+            "覆盖机构、医师、现场、费用四环节，含视频监控对接与异常费用核查",
+            "2026年以来落实国家医保局专项整治部署，监管要求落到具体机构与人员"
           ],
-          "why_it_matters": "属宏观金融外交动态，未涉及生物技术监管或产业政策，对合成生物学研究方向无直接影响。",
+          "why_it_matters": "医保基金监管趋严将影响定点机构合规与费用核查，合成生物学相关检测、试剂或服务若涉医保支付，需关注准入与追溯要求。",
           "priority": 1
         },
         {
           "item": {
-            "id": "pbc:3db9a269a6d26154",
+            "id": "nhsa:0809437b667287ff",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿é±å å©å å± æ°å»ä¿åä¿ç¼´è´¹å·¥ä½æè´¨å¢æ",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿é±å å©å å± æ°å»ä¿åä¿ç¼´è´¹å·¥ä½æè´¨å¢æ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿é±å å©å å± æ°å»ä¿åä¿ç¼´è´¹å·¥ä½æè´¨å¢æend--> æ¥æï¼2026-12-04 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->âäººå¨å¤å°ï¼ææºä¸ç¹å ä¸ï¼å®¶éèäººçå± æ°å»ä¿å°±ç¼´ä¸äºãâå¦ä»ï¼è¿æ ·çåºæ¯æ­£å¨è¶æ¥è¶å¤çæ¹åå®¶åº­ä¸æ¼ãæ¹åçå»çä¿éå±å°å»ä¿é±å ä»£ç¼´å± æ°å»ä¿è´¹ä½ä¸ºæ·±åå»ä¿ä¾¿æ°æå¡æ¹é©çéè¦ææï¼å ¨åæ¨å¨è¯¥é¡¹ä¸å¡å¿«éè½å°ãé«æè¿è¡ãæªè³2026å¹´12æ3æ¥18æ¶ï¼å ¨çç´¯è®¡139431äººéè¿å»ä¿é±å æåä»£ç¼´å± æ°å»ä¿è´¹ï¼åè®¡éé¢5577.24ä¸å ãä¸åºæåä¸ä¸ªæçâéºè·¯æ­æ¡¥âæ¶é´åå°ä»å¹´7æã2026å¹´åº¦å± æ°å»",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/4/art_14_23593.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 50,
+          "score_reason": "医保参保缴费，弱相关常规",
+          "title_cn": "医保钱包助力居民医保参保缴费工作提质增效",
+          "one_liner": "国家医保局推广医保钱包代缴居民医保费，湖南已代缴13.9万人、5577万元。",
+          "key_findings": [
+            "医保钱包可代缴居民医保费，支持异地手机操作，方便家庭为老人缴费。",
+            "截至2026年12月3日，湖南累计139431人通过医保钱包成功代缴。",
+            "该业务被列为深化医保便民服务改革的重要抓手，正加速落地。"
+          ],
+          "why_it_matters": "医保支付与个人账户工具化趋势增强，合成生物学产品未来进入医保支付路径时，需关注此类便民缴费与账户改革动向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "pbc:c0f41b43e30dae80",
             "source": "pbc",
             "source_label": "中国人民银行",
             "tier": "official",
             "title": "true",
-            "abstract": "äººå·¥æºè½ãè´§å¸æ¿ç­åéèç¨³å®ãè¿å¯¹äºæ·±ååºéç»ç»ä¸ä¸­å½çåä½ãä»å¤©ä¼è®®çè®®é¢ç±ä¸­å½äººæ°é¶è¡ååºéç»ç»å ±ååå®ãèç¦äººå·¥æºè½å¯¹è´§å¸æ¿ç­åéèç¨³å®çå½±åãä¸­å¤®é¶è¡ä¸»è¦å ³æ³¨äººå·¥æºè½å¯¹ç»æµå¢é¿ãè´§å¸æ¿ç­ãéèç¨³å®åéèå®å ¨çå½±åãä¸å½äººå·¥æºè½ç¸å ³é£é©å¯è½éè¿éèå¸åºè·¨å¢å¤æº¢ãä¸­å½ç§¯ææ¥æ±äººå·¥æºè½åå±ãå æ¬äººå·¥æºè½å¨å çç§æåæ°ååæ´»è·ãä¸­å½å æ¬äººå·¥æºè½å¨å çç§æåæ°åäº§ä¸åå±æ·±åº¦èåãå¹¶æ·±å»æ¹åçä¸­å½èµæ¬å¸åºçç»æã",
-            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
+            "abstract": "ä¸­å½äººæ°é¶è¡åå½é è´§å¸åºéç»ç»èåä¸¾åãäººå·¥æºè½ãè´§å¸æ¿ç­åéèç¨³å®ãå½é è´§å¸åºéç»ç»æ»è£å éæ¯å¡å©å¨Â·æ ¼å¥¥å°åºè¶å¨ãä¸­å½äººæ°é¶è¡è¡é¿æ½åèè´å¼å¹è¾ãå ¨çäººå·¥æºè½å¿«éåå±ãå ¨çä¸»è¦ä¸­å¤®é¶è¡é«åº¦å ³æ³¨äººå·¥æºè½å¯¹ç»æµå¢é¿ãè´§å¸æ¿ç­ãéèç¨³å®åéèå®å ¨çå½±åãä¸­å½äººå·¥æºè½ç­é¢ååæ°æ´»è·ãå½åäººå·¥æºè½å¿«éåå±ãå ³æ³¨äººå·¥æºè½å¯¹è´§å¸æ¿ç­ãéèç¨³å®ãçç®¡æ¡æ¶ç­æ¹é¢çå½±åã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
             "journal": "中国人民银行",
             "authors": "",
-            "published": "2026-12-03",
+            "published": "2026-12-04",
             "doi": null
           },
           "score": 10,
           "score_reason": "标题无效，无法判断内容",
-          "title_cn": "中国人民银行与基金组织联合会议：人工智能对货币政策与金融稳定的影响",
-          "one_liner": "央行与基金组织共商AI对货币政策、金融稳定及跨境风险外溢的影响。",
+          "title_cn": "中国人民银行与IMF联合举办人工智能、货币政策与金融稳定会议",
+          "one_liner": "央行与IMF联合召开会议，聚焦AI对货币政策、金融稳定与监管框架的影响。",
           "key_findings": [
-            "会议议题由中国人民银行与基金组织共同商定，聚焦AI对货币政策与金融稳定的影响。",
-            "央行主要关注AI对经济增长、货币政策、金融稳定和金融安全的影响。",
-            "一国AI相关风险可能通过金融市场跨境外溢，中国积极拥抱AI发展。"
+            "会议由央行行长潘功胜与IMF总裁格奥尔基耶娃致开幕辞",
+            "全球主要央行高度关注AI对经济增长、货币政策与金融安全的影响",
+            "讨论聚焦AI对货币政策、金融稳定及监管框架的影响"
           ],
-          "why_it_matters": "合成生物学研发与融资依赖资本市场稳定；AI监管与跨境金融风险动向可能影响深圳生物科技企业的融资环境与数据合规预期。",
+          "why_it_matters": "合成生物学研发与融资受宏观金融环境影响；AI监管与金融稳定政策走向可能间接影响生物科技投融资与数据合规。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "pbc:e525411b92a22d81",
+            "source": "pbc",
+            "source_label": "中国人民银行",
+            "tier": "official",
+            "title": "true",
+            "abstract": "ä¸­å½äººæ°é¶è¡ä¸¾è¡æ°ä»»å±å¤çº§å¹²å®ªæ³å®£èªä»ªå¼ãä¸ºæ·±å ¥å­¦ä¹ è´¯å½»ä¹ è¿å¹³æ³æ²»ææ³ãå¼æ¬å®ªæ³ç²¾ç¥ãç»´æ¤å®ªæ³æå¨ãæ¨å¨å®ªæ³å®æ½ãä¸­å½äººæ°é¶è¡ä¸¾è¡2026å¹´åº¦å·¥ä½äººåå®ªæ³å®£èªä»ªå¼ãè¿ä¸å¹´æ¥äººæ°é¶è¡å å§ä»»å½çå±å¤çº§å¹²é¨ä¾æ³è¿è¡å®ªæ³å®£èªãå®ªæ³å®£èªä»ªå¼å¼å§åãäººæ°é¶è¡å åå¹²é¨è¦åæå¿ è¯çæ¿æ²»åæ ¼ãå­¦ä¹ è´¯å½»å çäºåå±äºä¸­å ¨ä¼ç²¾ç¥åä¹ è¿å¹³å å»ºææ³ãæ·±å»é¢æä¹ è¿å¹³æ»ä¹¦è®°å ³äºéèå·¥ä½çç³»åéè¦è®ºè¿°åéè¦æç¤ºæ¹ç¤ºç²¾ç¥ãææ¡éèå·¥ä½çæ¿æ²»æ§ãäººæ°æ§ã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
+            "journal": "中国人民银行",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "标题无效，无法判断内容",
+          "title_cn": "中国人民银行举行新任职局处级干部宪法宣誓仪式",
+          "one_liner": "人民银行2026年度新任职局处级干部依法进行宪法宣誓，属内部人事程序。",
+          "key_findings": [
+            "仪式面向近一年新任职的局处级干部，依宪法宣誓。",
+            "强调贯彻习近平法治思想与二十届五中全会精神。",
+            "要求把握金融工作的政治性、人民性。"
+          ],
+          "why_it_matters": "纯属央行内部干部人事与政治学习活动，不涉及生物技术、基因监管或科研政策，与合成生物学研究方向无直接关联。",
           "priority": 1
         }
       ]
@@ -884,262 +749,54 @@
       "cards": [
         {
           "item": {
-            "id": "rss:602bde816290736e",
+            "id": "rss:301a8f4ac4673726",
             "source": "rss",
             "source_label": "NVIDIA Newsroom",
             "tier": "official",
-            "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-            "abstract": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
-            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+            "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+            "abstract": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
             "journal": "NVIDIA Newsroom",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 74,
-          "score_reason": "英伟达量子计算进展，芯片前沿",
-          "title_cn": "NVIDIA 量子产品总监：超智能、模拟与纠错突破加速量子计算时间线",
-          "one_liner": "NVIDIA 在 GTC 华盛顿站称，加速计算正加快量子硬件迭代并降低化学等应用所需资源。",
-          "key_findings": [
-            "NVIDIA 量子产品总监 Sam Stanwyck 在 GTC 华盛顿站介绍量子计算进展。",
-            "进展集中在两方面：更快构建更好的量子硬件，以及降低化学等应用所需资源。",
-            "加速计算被视为缩小现有量子处理器与可解决科学难题的机器之间差距的关键。"
-          ],
-          "why_it_matters": "量子硬件与纠错进展会影响合成生物学中分子模拟与酶设计的算力路线，值得关注其与现有计算管线的衔接。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:76e8e51788c3b3ad",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "How we measure alignment",
-            "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-            "url": "https://openai.com/index/how-we-measure-alignment",
-            "journal": "OpenAI News",
             "authors": "",
             "published": "2026-12-03",
             "doi": null
           },
           "score": 72,
-          "score_reason": "对齐评测方法论，AI安全核心议题",
-          "title_cn": "OpenAI 如何衡量对齐：静态评估、训练与部署监控及对抗审计",
-          "one_liner": "OpenAI 介绍其对齐衡量体系：静态评估、训练与部署期监控、对抗审计三类手段。",
+          "score_reason": "英伟达网络架构，AI算力集群关键",
+          "title_cn": "NVIDIA 网络高级副总裁 Gilad Shainer：网络将服务器机架连接成“一台计算机”",
+          "one_liner": "NVIDIA 高管称，网络技术把服务器、GPU 等组件整合为单一计算单元，即“超级智能工厂”。",
           "key_findings": [
-            "静态评估、训练与部署监控、对抗审计构成对齐衡量的三类手段",
-            "文章说明各方法能揭示什么，也指出其局限与不足",
-            "属方法论说明，未披露具体模型或量化结果"
+            "Shainer 在 GTC 华盛顿 spotlight 环节提出，SI 工厂的服务器、CPU、GPU、LPU、DPU、NIC 与交换机应视为一个计算整体。",
+            "他强调网络是连接各机架、实现“一台计算机”愿景的关键，涉及从芯片到交换机的全栈协同。"
           ],
-          "why_it_matters": "对合成生物学研究者而言，理解对齐评估的边界有助于判断 AI 模型在实验设计、序列生成等场景中的可靠性与风险。",
-          "priority": 1
+          "why_it_matters": "对合成生物学而言，大规模 AI 算力与高速互联可加速蛋白设计、代谢通路建模等计算密集型研发；理解 NVIDIA 的 SI 工厂架构有助于评估本地算力部署与云端协作方案。",
+          "priority": 2
         },
         {
           "item": {
-            "id": "rss:8312c4346136d52d",
+            "id": "rss:b7a235e5806cfc52",
             "source": "rss",
             "source_label": "NVIDIA Newsroom",
             "tier": "official",
-            "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-            "abstract": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-            "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+            "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+            "abstract": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+            "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
             "journal": "NVIDIA Newsroom",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 70,
-          "score_reason": "英伟达HPC与国家级AI项目",
-          "title_cn": "美国能源部 Genesis Mission 首年：从行政令到数百个项目",
-          "one_liner": "DOE Genesis Mission 启动一年，已从行政令落地为数百个涵盖聚变能源与关键矿产的项目。",
-          "key_findings": [
-            "DOE 与 NVIDIA 高管盘点 Genesis Mission 首年进展，项目覆盖聚变能源、关键矿产等方向。",
-            "该计划一年内从行政令推进至数百个项目，体现政府主导的科研任务快速落地模式。"
-          ],
-          "why_it_matters": "政府级 AI for Science 任务加速聚变与关键矿产，合成生物学可借鉴其算力与跨机构协作模式，关注生物制造与材料交叉机会。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:676fa2e45a4f54ce",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "The demand for frontier intelligence",
-            "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-            "journal": "OpenAI News",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 68,
-          "score_reason": "前沿推理模型需求趋势，有参考价值",
-          "title_cn": "前沿智能的需求：OpenAI 经济研究解析企业如何应用前沿推理模型",
-          "one_liner": "OpenAI 经济研究分析企业使用前沿推理模型的增长趋势及不同岗位与能力的使用差异。",
-          "key_findings": [
-            "OpenAI 经济研究考察企业使用前沿推理模型的增长情况",
-            "研究分析不同岗位角色与能力水平下的使用差异",
-            "聚焦前沿推理模型在企业场景中的实际应用模式"
-          ],
-          "why_it_matters": "对合成生物学研发者而言，可借此了解前沿推理模型在企业中的真实落地方式，评估其在研发流程与团队协作中的应用潜力。",
-          "priority": 1
-        },
-        {
-          "item": {
-            "id": "rss:cda41b6935895781",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "Momentic builds software tests that adapt as products change",
-            "abstract": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-            "url": "https://openai.com/business/customer-stories/momentic",
-            "journal": "OpenAI News",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 66,
-          "score_reason": "GPT新模型驱动测试代理，值得关注",
-          "title_cn": "Momentic 推出随产品变化自适应的软件测试工具",
-          "one_liner": "Momentic 用 GPT-6.2 Sol 与 GPT-6 Luna 驱动智能体，自动测试工作流、排查缺陷并诊断失败。",
-          "key_findings": [
-            "智能体可测试工作流、对应用做缺陷排查并诊断失败原因",
-            "基于 GPT-6.2 Sol 与 GPT-6 Luna 两款模型构建",
-            "目标是释放工程师精力，使其专注构建而非重复测试"
-          ],
-          "why_it_matters": "对合成生物学研发同样有启发：实验流程验证、数据管线排错可借鉴自适应智能体思路，降低湿实验与生信运维负担。",
-          "priority": 1
-        },
-        {
-          "item": {
-            "id": "rss:53ab39a537ade319",
-            "source": "rss",
-            "source_label": "NVIDIA Newsroom",
-            "tier": "official",
-            "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-            "abstract": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department of War. Huang walked onstage to cheers. “It’s so nice […]",
-            "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-            "journal": "NVIDIA Newsroom",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 65,
-          "score_reason": "黄仁勋谈代理安全，行业风向",
-          "title_cn": "黄仁勋出席GTC华盛顿站智能体安全专题讨论",
-          "one_liner": "黄仁勋在GTC华盛顿站参加智能体安全专题讨论，主张安全与能力并非取舍关系。",
-          "key_findings": [
-            "黄仁勋与Hugging Face、CrowdStrike、Palantir及美国国防部代表同台讨论智能体安全。",
-            "他强调安全与能力并不矛盾，二者可以并行推进。",
-            "该讨论聚焦智能体时代的安全与保障议题。"
-          ],
-          "why_it_matters": "智能体安全正成为AI产业与政策交汇点；对合成生物学读者而言，这关系到未来实验室自动化与生物设计智能体的合规与部署边界。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:02d82fd4f8c05e48",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "Joint statement on transition to post-quantum cryptography",
-            "abstract": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-            "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-            "journal": "OpenAI News",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 62,
-          "score_reason": "后量子密码联合声明，安全相关",
-          "title_cn": "科技巨头联合声明：加速向后量子密码迁移",
-          "one_liner": "亚马逊、苹果、谷歌、微软、OpenAI等八家科技巨头支持美国加快采用NIST后量子密码标准。",
-          "key_findings": [
-            "签署方包括Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle。",
-            "声明支持美国政府呼吁，加快部署NIST后量子密码标准。",
-            "覆盖云计算、AI与基础设施厂商，指向全行业密码迁移。"
-          ],
-          "why_it_matters": "后量子迁移将重塑数据安全与合规基线；合成生物学涉及大量基因组与知识产权数据，需关注加密标准切换对存储、传输与云平台的影响。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:93689718e36227a2",
-            "source": "rss",
-            "source_label": "NVIDIA Newsroom",
-            "tier": "official",
-            "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-            "abstract": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
-            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-            "journal": "NVIDIA Newsroom",
-            "authors": "",
-            "published": "2026-12-03",
-            "doi": null
-          },
-          "score": 60,
-          "score_reason": "英伟达医疗AI代理，相关但非核心",
-          "title_cn": "NVIDIA高管Rory Kelleher：医疗AI智能体走向临床与实验室",
-          "one_liner": "NVIDIA在GTC华盛顿场指出，AI智能体将进入临床与实验室，以缓解2030年预计1100万医护人员缺口。",
-          "key_findings": [
-            "NVIDIA高管Rory Kelleher在GTC华盛顿医疗专场提出，超级智能可提升每位患者的护理与突破产出。",
-            "全球预计2030年医护人员缺口达1100万，AI智能体被定位为补足临床与科研人力的路径。",
-            "Kelleher为NVIDIA高级总监兼全球业务负责人，该场次聚焦医疗AI落地。"
-          ],
-          "why_it_matters": "合成生物学研发同样受限于实验人力与数据通量；AI智能体若进入实验室执行与设计环节，可加速菌株构建、实验排程与数据分析，值得关注其平台生态与可对接工具。",
-          "priority": 2
-        },
-        {
-          "item": {
-            "id": "rss:a0f109730caad378",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-            "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-            "url": "https://openai.com/business/customer-stories/intuit",
-            "journal": "OpenAI News",
             "authors": "",
             "published": "2026-12-03",
             "doi": null
           },
           "score": 58,
-          "score_reason": "企业安全应用合作，常规产品发布",
-          "title_cn": "Intuit 与 OpenAI 联合打造 NightFalcon，保障复杂工作流安全",
-          "one_liner": "Intuit 与 OpenAI 合作推出 NightFalcon，结合业务上下文与网络安全能力，自动调查并指导修复。",
+          "score_reason": "数据中心电网协同，相关但非核心",
+          "title_cn": "从开关到调光器：NVIDIA 谈数据中心与电网协同",
+          "one_liner": "NVIDIA 高管提出下一代数据中心应像调光器一样随电网负荷灵活调节算力与用电。",
           "key_findings": [
-            "NightFalcon 融合 Intuit 的业务上下文与 OpenAI 的网络安全能力",
-            "可自动执行安全调查并给出修复指导，面向复杂工作流",
-            "由 OpenAI News 发布，属企业级安全自动化合作"
+            "传统数据中心用电如开关，只能全开或全关，难以配合电网。",
+            "下一代数据中心可像调光器，电网紧张时降载、电力充裕时提升算力。",
+            "由 NVIDIA 超智能工厂副总裁 Warren Barkley 等提出，属其官方观点。"
           ],
-          "why_it_matters": "合成生物学研发高度依赖数字化工作流与数据系统，此类 AI 安全自动化方案可为实验室信息与自动化平台的风险调查和修复提供参考。",
-          "priority": 1
-        },
-        {
-          "item": {
-            "id": "rss:395ef68e91e7b389",
-            "source": "rss",
-            "source_label": "OpenAI News",
-            "tier": "official",
-            "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-            "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-            "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-            "journal": "OpenAI News",
-            "authors": "",
-            "published": "2026-12-02",
-            "doi": null
-          },
-          "score": 55,
-          "score_reason": "OpenAI生态扩展，常规合作",
-          "title_cn": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 与 dots",
-          "one_liner": "OpenAI 与 Salesforce 扩大合作，通过更新插件把销售、营销与营收运营工作流接入 ChatGPT 和 dots。",
-          "key_findings": [
-            "合作覆盖销售、营销与营收运营三类工作流",
-            "接入方式为更新后的插件，落地 ChatGPT 与 dots",
-            "消息由 OpenAI 官方发布，属双方合作扩展"
-          ],
-          "why_it_matters": "与合成生物学研发无直接关系，但反映 AI 智能体接入企业业务系统的趋势，可关注科研数据与 LIMS 工作流能否类似集成。",
-          "priority": 1
+          "why_it_matters": "算力扩张受电力约束，数据中心与电网柔性协同将影响 AI 基础设施选址与能耗策略，对合成生物学计算与自动化平台亦有参考。",
+          "priority": 2
         }
       ]
     }
