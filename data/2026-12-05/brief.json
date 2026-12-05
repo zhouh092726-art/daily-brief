@@ -1,0 +1,1044 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:56:02.006270+08:00",
+  "fetched_ids": [
+    "pubmed:43135327",
+    "pubmed:43121947",
+    "pubmed:43113881",
+    "pubmed:43113880",
+    "pubmed:43116452",
+    "pubmed:43117822",
+    "pubmed:43115545",
+    "pubmed:43138511",
+    "pubmed:43136126",
+    "pubmed:43134062",
+    "pubmed:43133944",
+    "pubmed:43124186",
+    "pubmed:43122572",
+    "pubmed:43135301",
+    "pubmed:43133448",
+    "pubmed:43132912",
+    "pubmed:43132518",
+    "pubmed:43132515",
+    "pubmed:43132268",
+    "pubmed:43132176",
+    "pubmed:43132174",
+    "pubmed:43132173",
+    "pubmed:43132153",
+    "pubmed:43132036",
+    "pubmed:43131462",
+    "pubmed:43130891",
+    "pubmed:43130744",
+    "pubmed:43130640",
+    "pubmed:43130072",
+    "pubmed:43129978",
+    "pubmed:43128293",
+    "pubmed:43128245",
+    "pubmed:43128200",
+    "pubmed:43130116",
+    "pubmed:43130103",
+    "pubmed:43127040",
+    "pubmed:43126425",
+    "pubmed:43126329",
+    "pubmed:43126178",
+    "pubmed:43123649",
+    "pubmed:43123346",
+    "pubmed:43122795",
+    "pubmed:43122734",
+    "pubmed:43122655",
+    "pubmed:43122491",
+    "pubmed:43120653",
+    "pubmed:43138530",
+    "pubmed:43137399",
+    "pubmed:43137352",
+    "pubmed:43137294",
+    "pubmed:43137127",
+    "pubmed:43136627",
+    "pubmed:43136514",
+    "pubmed:43134048",
+    "pubmed:43131506",
+    "pubmed:43130530",
+    "pubmed:43129924",
+    "pubmed:43129814",
+    "pubmed:43126997",
+    "pubmed:43122752",
+    "pubmed:43122056",
+    "pubmed:43121279",
+    "pubmed:43119711",
+    "pubmed:43119238",
+    "pubmed:43118661",
+    "pubmed:43118619",
+    "pubmed:43118322",
+    "pubmed:43117843",
+    "pubmed:43117474",
+    "pubmed:43117461",
+    "pubmed:43117433",
+    "pubmed:43117376",
+    "pubmed:43117357",
+    "pubmed:43117187",
+    "pubmed:43117117",
+    "pubmed:43117108",
+    "pubmed:43116998",
+    "pubmed:43114048",
+    "pubmed:43124400",
+    "pubmed:43124345",
+    "pubmed:43124326",
+    "pubmed:43115759",
+    "pubmed:43114845",
+    "pubmed:43134722",
+    "pubmed:43125824",
+    "pubmed:43128923",
+    "pubmed:43125000",
+    "pubmed:43122003",
+    "pubmed:43121987",
+    "pubmed:43125940",
+    "pubmed:43125018",
+    "pubmed:43122180",
+    "pubmed:43116729",
+    "pubmed:43134394",
+    "pubmed:43121943",
+    "pubmed:43134222",
+    "pubmed:43114112",
+    "rss:a27c7fb0ab29a768",
+    "rss:2779b703213ab26a",
+    "rss:16d99d7fcd8cebcc",
+    "rss:5f8430f97ea5ac9a",
+    "rss:d3575fb0114b56aa",
+    "rss:5ae85392ede5e7f0",
+    "rss:735289ec09091a24",
+    "rss:9d98f6c24c7c7ae5",
+    "rss:418405263193d550",
+    "rss:23006b9907432234",
+    "rss:804f45fb0ce896dd",
+    "rss:c5d8457227c5c799",
+    "rss:3f51d4088a12f060",
+    "rss:8b5a33970694c320",
+    "rss:6e11591109b136ed",
+    "rss:7d40bf63b18fbafe",
+    "rss:5f8fd62f6c91bafa",
+    "rss:29fa1253464ccfe9",
+    "rss:8921409f697391f4",
+    "rss:b04de75e74a0cbd0",
+    "rss:796a436e28ee810a",
+    "rss:7c0a99672dadb434",
+    "rss:43a1a9030c404c7c",
+    "rss:4ca68449c87491ef",
+    "rss:834fcc9bf8c6d8a1",
+    "rss:3193506d5b94f50b",
+    "rss:f82c323200e47a07",
+    "rss:f7f3633940c6298d",
+    "rss:9f057b43c22cd75a",
+    "rss:e5bab656c8b17037",
+    "ema:e8475a7cf9f3410c",
+    "ema:85e7e4a9f54ffe3d",
+    "ema:b6dc5023fa1a5038",
+    "ema:681ff8dc55a961ec",
+    "ema:58e14fa92b1d885b",
+    "ema:fda51eba7d0213c2",
+    "ema:5932dfc8f2e46892",
+    "ema:9ac360af1a1ccc60",
+    "ema:69e32d2362a433f0",
+    "ema:c12b505a690a52cb",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "pbc:27585c75bd907191",
+    "pbc:836a3736a95e15a1",
+    "pbc:48521fe439092c06",
+    "pbc:b118f58bb380e374",
+    "pbc:57f099da2140f00d",
+    "pbc:7d4d3700236e4423",
+    "pbc:a793020af84b25cf",
+    "pbc:bc441341540f7cd2",
+    "pbc:b03c4c3e4e5d6e0d",
+    "nhsa:6e56d93ae1df1d92",
+    "nhsa:b4ecb6bd9b49b16f",
+    "nhsa:0809437b667287ff",
+    "nhsa:57308ffa7f12b28a",
+    "nhsa:3b0a9b7ee88d4e43",
+    "nhsa:d795ef3a16a8cd20",
+    "nhsa:5e2bc46bd3e688f4",
+    "nhsa:b0605967c10fe0d2",
+    "nhsa:d689e30d66fd67d0",
+    "nhsa:771a09fb34232774",
+    "rss:36c9e1ec4903dcc8",
+    "rss:cb0c8bb2fd225cee",
+    "rss:76e8e51788c3b3ad",
+    "rss:a0f109730caad378",
+    "rss:34afae1a207510bd",
+    "rss:676fa2e45a4f54ce",
+    "rss:6238cbd6407ed1ee",
+    "rss:395ef68e91e7b389",
+    "rss:02d82fd4f8c05e48",
+    "rss:681a0ed62878c342",
+    "rss:67196461e34d17f1",
+    "rss:957ec146a54a1e6a",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:948e5cbd8be00c0c",
+    "rss:5d2eb708222dfe77",
+    "rss:454af483986caafd",
+    "rss:b0558878cc433ef8",
+    "rss:e38c92a7cefc59fe",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:0d4c870c73bc859a",
+    "rss:57a67f1c4c0a83cb",
+    "rss:379ad7e5864493fd",
+    "rss:e97fccb543cb702c",
+    "rss:be5855273ee8b12a",
+    "rss:05b41f8bb0e080d9",
+    "rss:e4c858d2281b0624",
+    "rss:574c52a36299a3b5",
+    "rss:dec50ae272d437b2",
+    "rss:0438340112a60657",
+    "rss:0038f9361e30a589",
+    "rss:75d888d284df0acb",
+    "rss:23db3342f1e9560a"
+  ],
+  "stats": {
+    "fetched": 201,
+    "new_items": 36,
+    "kept": 31,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43134394",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders.",
+            "abstract": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein design offer a promising route to accelerate degrader development, although computationally designed binders often exhibit variable binding activity and require extensive experimental validation. Here, we developed a rapid screening platform that couples cell-free protein synthesis (CFPS) with enzyme-linked immunosorbent assays (ELISA) to identify functional miniprotein binders directly from computational designs. Using β-catenin as a model target, we screened 93 de novo designed minibinders for expression and binding activity in less than three days, identifying six candidates with half-maximal effective concentrations below 500 nM. Two lead minibinders exhibited binding affinities of 299 and 335 nM and, without further affinity maturation, were fused to an engineered E3 ubiquitin ligase to generate functional protein degraders. These constructs reduced cytosolic β-catenin levels by approximately 80% and 60%, respectively, and suppressed β-catenin-dependent transcriptional activity in mammalian cells. These findings demonstrate that moderate-affinity, computationally designed minibinders can support effective targeted protein degradation without iterative binder optimization. More broadly, our integrated design and screening workflow provides a rapid and accessible approach for converting de novo protein binders into functional intracellular degraders.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43134394/",
+            "journal": "bioRxiv : the preprint server for biology",
+            "authors": "Bandi, Bidstrup, Colina, et al.",
+            "published": "2026-11-25",
+            "doi": "10.64898/2026.11.22.768393"
+          },
+          "score": 85,
+          "score_reason": "无细胞系统+de novo设计降解剂",
+          "title_cn": "无细胞体系鉴定从头设计迷你结合蛋白作为靶向蛋白降解器构建模块",
+          "one_liner": "用CFPS-ELISA平台3天内从93个设计迷你结合蛋白中筛出6个β-catenin结合体，无需亲和成熟即可构建有效降解器。",
+          "key_findings": [
+            "建立CFPS偶联ELISA的快速筛选平台，3天内完成93个从头设计迷你结合蛋白的表达与结合活性检测。",
+            "筛出6个EC50<500 nM的候选，两个先导结合亲和力为299和335 nM。",
+            "无需亲和成熟，直接融合工程化E3泛素连接酶，使胞质β-catenin降低约80%和60%并抑制其转录活性。"
+          ],
+          "why_it_matters": "为合成生物学提供快速将计算设计结合蛋白转化为胞内降解器的无细胞工作流，可加速靶向蛋白降解工具开发，降低筛选与优化成本。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43135301",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design.",
+            "abstract": "Fixed-backbone protein sequence design aims to generate amino acid sequences that can fold into a target conformation, a key task in protein engineering, functional protein design, and drug development. Existing deep learning methods largely rely on natural-sequence supervision and optimize sequence recovery or conditional likelihood, which do not directly ensure structural self-consistency. Because one backbone may correspond to multiple foldable sequences, these objectives can be misaligned with the actual design goal. We propose StructGRPO, a reinforcement learning framework driven by structure-prediction feedback for fixed-backbone protein sequence design. An attention-enhanced hypergraph neural network models backbone geometry through spatial neighborhoods and contact relationships, capturing local structural constraints and long-range interactions. A ProteinMPNN-style policy network generates candidate sequences for refolding with ESMFold. Rewards based on target-structure similarity, spatial deviation, structural confidence, and hydrophobic-core plausibility guide policy fine-tuning through a task-adapted objective inspired by group relative policy optimization. This closed loop integrates sequence generation, structure prediction, and reward optimization, directly optimizing the predicted structural self-consistency of generated sequences with the target backbone. Computational experiments on the CATH 4.2 dataset show that StructGRPO achieves good predicted structural self-consistency while maintaining high candidate-sequence diversity. For proteins with 150 to 300 residues, StructGRPO achieved a self-consistency TM-score of 0.863, a self-consistency root-mean-square deviation of 1.364 Å, and a sequence diversity of 0.443. Ablation studies support the contributions of supervised pretraining, structure-feedback reinforcement learning, and multihead attention. Overall, StructGRPO balances sequence recovery, predicted structural self-consistency, and candidate diversity, offering a new closed-loop strategy for fixed-backbone protein sequence design.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43135301/",
+            "journal": "Computational and structural biotechnology journal",
+            "authors": "Li, Dong, Wang, et al.",
+            "published": "2026-01-01",
+            "doi": "10.34133/csbj.0280"
+          },
+          "score": 82,
+          "score_reason": "蛋白质设计强化学习，高度相关",
+          "title_cn": "StructGRPO：基于结构反馈强化学习的固定骨架蛋白质序列设计",
+          "one_liner": "StructGRPO用ESMFold结构预测反馈做强化学习，直接优化生成序列与目标骨架的结构自洽性。",
+          "key_findings": [
+            "以注意力增强超图网络建模骨架几何，ProteinMPNN式策略网络生成候选序列。",
+            "用目标结构相似度、空间偏差、结构置信度与疏水核合理性构建奖励，闭环微调策略。",
+            "CATH 4.2上150-300残基蛋白自洽TM-score 0.863、RMSD 1.364 Å、多样性0.443。"
+          ],
+          "why_it_matters": "对做蛋白质工程与功能设计的你，它把结构预测反馈直接接入序列生成闭环，可提升固定骨架设计的可折叠性，值得评估能否迁移到自有骨架与靶点。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43136126",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "miRNA-programmed proximity-gated T7 promoter reconstitution enables single-tube cell-free fluorescence sensing.",
+            "abstract": "Sensitive and selective microRNA (miRNA) analysis remains challenging owing to the short target length, low abundance, and high sequence similarity. Here, we report a single-tube, isothermal transcriptional fluorescence assay that couples dual-region recognition of mature miRNA-21 to noncovalent reconstitution of a split T7 promoter. The 22-nucleotide target directs the proximity-dependent assembly of three linear DNA probes, generating a transcriptionally competent promoter that activates T7 RNA polymerase. Repeated transcription produces Mango RNA aptamer reporters, which generate an amplified fluorescence response upon binding TO1-3PEG-Biotin (TO1-Biotin). All recognition, amplification, and reporting components are combined at the outset, with T7 RNA polymerase serving as the sole catalytic signal-generation enzyme. The assay requires no reverse transcription, probe ligation, circular-template preparation, or intermediate reagent addition during the sensing reaction. Under optimized conditions, it yielded a calculated detection limit of 0.24 pM and an experimentally calibrated range of 1 pM-100 nM, with discrimination against the tested single-nucleotide mismatch variant. Analysis of serum-derived RNA extracts afforded spike recoveries of 92.5-109.4%, with relative standard deviations of 2.3-8.8%. Exploratory analysis of seven serum samples indicated approximately 4.4-fold higher apparent miRNA-21 levels in liver cancer samples than in healthy controls. This work establishes an enzyme-minimized, single-tube strategy for transcription-based miRNA sensing, in which target recognition, promoter reconstitution, and fluorescence signal generation are integrated into a simplified single-tube assay, offering a programmable platform for extensible cell-free nucleic acid analysis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43136126/",
+            "journal": "The Analyst",
+            "authors": "Xie, Xie, Chen, et al.",
+            "published": "2026-12-04",
+            "doi": "10.1039/d6an01377e"
+          },
+          "score": 72,
+          "score_reason": "无细胞系统miRNA传感，相关",
+          "title_cn": "miRNA 编程的邻近门控 T7 启动子重建实现单管无细胞荧光传感",
+          "one_liner": "双区域识别 miRNA-21 触发分裂 T7 启动子组装，单管等温转录放大荧光检测，限 0.24 pM。",
+          "key_findings": [
+            "22 nt 靶标引导三条线性 DNA 探针邻近组装，重建可转录的 T7 启动子并激活 T7 RNA 聚合酶。",
+            "转录产生 Mango RNA 适配体，结合 TO1-Biotin 输出放大荧光；无需逆转录、连接、环化模板或中途加样。",
+            "检测限 0.24 pM，线性范围 1 pM–100 nM，可区分单核苷酸错配；血清加标回收 92.5–109.4%。"
+          ],
+          "why_it_matters": "单酶、单管、等温的核酸传感设计，对合成生物学中无细胞检测与 CRISPR 之外的分子诊断路线有参考价值，且血清样本验证增加实用潜力。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43137352",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Although high-throughput DNA/RNA sequencing technologies from the NIA-funded Alzheimer's disease sequencing project (ADSP) have generated massive genetic and genomic data, translation of these findings into patient treatment has not materialized by lack of effective approaches, such as Artificial Intelligence (AL) and Machine Learning (ML) tools.\nMETHODS: To address this problem, we have developed and utilized AI/ML approaches, Mendelian randomization (MR), and large patient's genetic and functional genomic data to evaluate druggable targets for Alzheimer's disease (AD). We utilized the genomic instruments from 9 expression quantitative trait loci (eQTL) and 3 protein quantitative trait loci (pQTL) datasets across five human brain regions from three biobanks. We tested the outcome of Mendelian randomization across genome-wide association studies (GWAS) datasets of European-American and African-American ancestries, with 275,540 AD cases and 1.55 million controls. We test functional role of prioritize variants and genes using CRISPRi and Prime Editing in human and patient induced Pluripotent Stem Cells (iPSC)-derived neurons and brain organoids.\nRESULTS: We identified 19 potential drug targets, including the inflammatory target of epoxide hydrolase 2 (EPHX2) as a potent AD target. We demonstrated that a genome-wide significant and protective variant of p.Arg287Gln on EPHX2 (PGWAS = 1.08 × 10-11) significantly reduced level of phosphorylated-tau (p-tau181) in patient iPSC-derived neurons and brain organoids, mechanistically supporting MR results. CRISPR interference (CRISPRi) and Prime editing in patient iPSC-derived neurons further support EPHX2 is a causal gene involved in AD pathogenesis. We demonstrated that EC5026 (a first-in-class, picomolar EPHX2 inhibitor) improves cognition in a 5xFAD mouse model. LC-MS/MS analysis confirms on-target EPHX2 enzyme inhibition by EC5026, with significant reductions in both cortical and plasma levels of EPHX2 enzymatic products, including DiHETrE and DiHDPE, supporting strong brain target engagement of EC5026 on EPHX2 inhibition. New single-cell RNA-seq analysis of mouse cortex supported significant anti-neuroinflammation and neuroprotective effects by EC5026 in vivo.\nCONCLUSION: Combining genetics and functional genomic data from diverse populations via AI/ML technologies and gene editing validation identifies novel drug targets and a first-in-class molecule (EC5026) for AD. Further functional and clinical validation of EPHX2 and EC5026 are warranted.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43137352/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Cheng, Hou, Li, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_003782"
+          },
+          "score": 68,
+          "score_reason": "CRISPRi与先导编辑验证靶点",
+          "title_cn": "阿尔茨海默病可成药靶点的AI/ML整合与基因编辑验证：EPHX2及抑制剂EC5026",
+          "one_liner": "整合AI/ML、孟德尔随机化与CRISPR验证，鉴定EPHX2为AD新靶点，其抑制剂EC5026改善小鼠认知。",
+          "key_findings": [
+            "基于9个eQTL和3个pQTL数据集及275,540例AD病例的MR分析，鉴定出19个潜在药物靶点。",
+            "EPHX2保护性变异p.Arg287Gln降低患者iPSC神经元和脑类器官的p-tau181，CRISPRi与Prime editing支持其因果作用。",
+            "首创EPHX2抑制剂EC5026在5xFAD小鼠中改善认知，LC-MS/MS证实靶点结合并具抗神经炎症作用。"
+          ],
+          "why_it_matters": "为AD药物开发提供经遗传学与基因编辑双重验证的新靶点及先导分子，合成生物学可借鉴iPSC类器官验证流程与CRISPR筛选策略。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43136627",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Alzheimer's disease (AD) is a progressive neurodegenerative disorder and the leading cause of dementia worldwide, imposing a substantial burden on patients, caregivers, and healthcare systems. Despite extensive research efforts, disease-modifying therapies remain limited, underscoring the need for innovative therapeutic strategies. Extracellular vesicles (EVs) derived from mesenchymal stem cells have emerged as a promising cell-free approach, capable of delivering bioactive cargo while reducing risks associated with cell-based therapies, such as immune rejection and tumorigenicity.\nMETHODS: In this study, we investigated the neuroprotective potential of EVs derived from human adipose tissue mesenchymal stem cells (adMSCs) in two preclinical mouse models of AD. One model was induced by intracerebral administration of amyloid-beta (Aβ) oligomers, while the second employed APP/PS1 transgenic mice. Animals received intravenous injections of adMSC-derived EVs (EVsMSCs) or saline as a control. Cognitive performance was evaluated after treatment using memory-related behavioral assays, including the novel object recognition (NOR) test and the Morris water maze (MWM).\nRESULTS: EVsMSC treatment significantly improved cognitive performance in both AD models compared to controls. Notably, sex-dependent differences were observed, with male mice exhibiting a more pronounced improvement in recognition and spatial memory following EVsMSC administration, whereas female mice showed a comparatively attenuated response. These findings indicate a greater susceptibility of males to the therapeutic effects of EVsMSC treatment across behavioral paradigms.\nCONCLUSION: Our results demonstrate that EVs derived from human adMSCs effectively mitigate cognitive deficits in preclinical models of AD, while revealing sex-dependent differences in treatment responsiveness. This study adds to the growing body of evidence highlighting EV-based therapies as a promising avenue for the development of novel treatments for AD. In addition, these findings reinforce the need for sex-specific analyses in the development and optimization of EV-based therapeutic strategies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43136627/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Da Conceicao, Marinatto, Pinheiro, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_006092"
+          },
+          "score": 45,
+          "score_reason": "MSC外泌体无细胞疗法，边缘相关",
+          "title_cn": "脂肪间充质干细胞来源细胞外囊泡改善阿尔茨海默病小鼠模型的认知缺陷，且疗效存在性别差异",
+          "one_liner": "人脂肪间充质干细胞来源的细胞外囊泡可改善两种AD小鼠模型的认知缺陷，且雄性响应更强。",
+          "key_findings": [
+            "在Aβ寡聚体诱导和APP/PS1两种AD小鼠模型中，静脉注射adMSC来源EV均显著改善认知表现。",
+            "疗效存在性别差异：雄性小鼠在新物体识别和Morris水迷宫中的改善明显强于雌性。",
+            "采用无细胞EV策略，可规避细胞治疗相关的免疫排斥与致瘤风险。"
+          ],
+          "why_it_matters": "为AD无细胞治疗提供临床前证据，并提示性别分层设计；对做EV工程化改造与递送、以及神经退行性疾病模型评价的团队有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43137294",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Genome-wide association studies (GWAS) have identified dozens of Alzheimer's disease (AD) risk loci, the majority of which reside in non-coding regions of the genome. These findings implicate gene regulation as a central driver of AD pathogenesis; however, the mechanisms by which non-coding variants alter gene expression, cell-type-specific pathways, and downstream disease phenotypes remain poorly understood. Additionally, GWAS alone are underpowered to detect rare or context-specific regulatory effects and typically do not identify causal variants or their target genes. These limitations represent a major barrier to translating genetic discoveries into mechanistic insight and therapeutic strategies.\nMETHODS: To overcome these limitations, we will analyze single-nucleus ATAC-seq and RNA-seq datasets from ROSMAP patients showing AD, mild cognitive impairment, and no cognitive impairment, identifying regulatory region-gene pairs that are cell-type- and disease-state-specific. To prioritize pathological relevance, we will evaluate their association with clinical outcomes-amyloid-β plaque burden, neurofibrillary tangle accumulation, and cognition scores-using a multivariate regression model. We will then map non-coding variants to prioritized regions and predict allele-specific effects on chromatin accessibility, histone marks, transcription factor binding, and gene regulation using sequence-to-chromatin deep learning models such as Basenji. Finally, we will validate top non-coding variants by introducing alternate alleles into their native genomic loci using prime editing in APP-mutant hNPC-derived 3D cultures to determine allele-specific effects.\nRESULTS: We have executed this pipeline for GWAS risk genes using a small, preliminary set of single-cell multiomic data. For the CASP7 gene, we identified 12 regulatory regions present across 6 cell types, most prevalently in astrocytes. Of the 22 variants found in these regulatory regions, 6 significantly altered chromatin accessibility and all 22 disrupted TF binding, particularly within the AD-implicated FOX and POU families.\nCONCLUSION: These results will provide key insights into the role non-coding regulatory elements play in AD progression. Our candidate regulatory region-gene pairs will establish a critical foundation for future study, through which we plan to map known GWAS risk loci and rare non-coding variants to understand their allele-specific impact on tau, Aβ, and neuroinflammatory pathologies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43137294/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Robertson, Jones, Sen",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_009214"
+          },
+          "score": 40,
+          "score_reason": "AD基因组调控，弱相关",
+          "title_cn": "非编码调控变异在阿尔茨海默病发病机制中的作用：多组学与prime editing验证流程",
+          "one_liner": "整合单核多组学与深度学习，定位AD非编码调控变异并用prime editing验证其等位基因效应。",
+          "key_findings": [
+            "用ROSMAP单核ATAC/RNA-seq鉴定细胞类型与疾病状态特异的调控区-基因对，并关联Aβ、tau与认知评分。",
+            "以Basenji等序列到染色质模型预测变异对染色质可及性、组蛋白修饰与TF结合的影响。",
+            "在APP突变hNPC 3D培养中用prime editing引入等位基因验证；CASP7初筛得12个调控区、22个变异，6个改变可及性。"
+          ],
+          "why_it_matters": "为AD非编码GWAS位点提供从关联到因果的验证路径；其单核多组学加prime editing加深度学习的组合可直接迁移到合成生物学中非编码元件与细胞类型特异调控的设计与验证。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43135327",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From vascular failure to biological repair: Mesenchymal stem cell strategies in osteonecrosis of the femoral head.",
+            "abstract": "Osteonecrosis of the femoral head (ONFH) is a debilitating orthopedic condition that predominantly affects young adults. Interruption in the normal flow of the terminal vascular supply of the femoral head leads to bone cell death, trabecular collapse, and secondary osteoarthritis. Current therapies, such as total hip arthroplasty (THA), bisphosphonates, and core decompression (CD), provide partial disease change. These do not treat the underlying biological deficiencies that cause progression. Growing evidence suggests that ONFH develops through two closely linked processes. A failure of the local blood supply and loss of mesenchymal stem cells (MSCs) within the bone marrow niche. This review discusses mechanistic, preclinical, and clinical evidence published between 2020 and 2026 on MSC-based therapies for ONFH. MSCs release factors that help form new blood vessels through VEGF and angiopoietins. They also support bone formation through RUNX2-mediated differentiation. At the same time, IGF-1 and HGF help protect cells from apoptosis. Meta-analyses suggest that stem cell-augmented CD may reduce femoral head collapse and, as a result, lower the need for THA. MSC-derived exosomes are also gaining attention as a cell-free option. However, their clinical translation is still hampered by a number of issues, such as donor-related variability, a lack of established protocols, a lack of extended follow-ups, and regulatory restrictions. Larger multicenter trials, GMP-compliant production, and ongoing research on MSCs modified at the genetic level, allogeneic platforms, and mechanotransduction-based strategies will all be necessary for future advancements.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43135327/",
+            "journal": "Regenerative therapy",
+            "authors": "Habiba, Greene, Sarwar, et al.",
+            "published": "2027-03-01",
+            "doi": "10.1016/j.reth.2026.101208"
+          },
+          "score": 35,
+          "score_reason": "骨科MSC综述，非核心方向",
+          "title_cn": "从血管衰竭到生物学修复：间充质干细胞治疗股骨头坏死的研究进展",
+          "one_liner": "综述指出，MSC通过促血管生成、成骨与抗凋亡机制修复股骨头坏死，干细胞增强髓芯减压或可减少塌陷与关节置换。",
+          "key_findings": [
+            "MSC经VEGF、血管生成素促血管新生，经RUNX2促成骨，并由IGF-1、HGF抗凋亡。",
+            "荟萃分析提示，干细胞增强的髓芯减压可降低股骨头塌陷与全髋置换需求。",
+            "MSC外泌体作为无细胞方案受关注，但受供体差异、缺乏标准方案与监管限制。"
+          ],
+          "why_it_matters": "为骨科再生医学提供MSC及外泌体治疗路径，对关注干细胞GMP生产、基因修饰与异体平台的合成生物学转化研究有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43134722",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Manganese Restricts HIV-1 Infection by Suppressing Viral Reverse Transcription in Human Macrophages.",
+            "abstract": "Despite the clinical success of combination antiretroviral therapy, the persistence of latent viral reservoirs, cumulative drug toxicities, and emerging viral resistance necessitate novel host-directed strategies against human immunodeficiency virus type 1 (HIV-1). Manganese (Mn) has recently emerged as an essential regulator of innate antiviral immunity, yet its activity and mechanism of action across primary human HIV-1 target cells remain poorly defined. In this study, we evaluated the antiviral effects of Mn in primary human monocyte-derived macrophages, dendritic cells, and CD4+ T cells following pretreatment or post-treatment relative to HIV-1 challenge. We found that Mn inhibited HIV-1 infection in primary human macrophages in a dose-dependent manner, achieving up to 80% and 90% suppression following pretreatment and post-treatment at 20 µM or 25 µM, respectively, with no apparent changes in cell morphology. Strikingly, this antiviral activity was cell-type-specific, occurring in macrophages but not in primary dendritic cells or CD4+ T cells. Mechanistic mapping of the viral replication cycle revealed that Mn suppressed intracellular HIV-1 reverse transcription; however, cell-free enzymatic assays confirmed that Mn at antiviral concentrations did not directly inhibit viral reverse transcriptase catalytic activity. Furthermore, mRNA profiling of 10 selected transcripts demonstrated that Mn induced sustained expression of multiple host genes associated with innate antiviral defense and immune regulation. Together, these findings identify reverse transcription as a primary checkpoint of Mn-mediated HIV-1 restriction in human macrophages and suggest that Mn promotes a host-directed antiviral state rather than directly blocking viral enzymes, supporting further investigation of metalloimmunological pathways for anti-HIV-1 interventions.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43134722/",
+            "journal": "bioRxiv : the preprint server for biology",
+            "authors": "Sui, Wiscovitch-Russo, Bruchey, et al.",
+            "published": "2026-11-28",
+            "doi": "10.64898/2026.11.27.769786"
+          },
+          "score": 35,
+          "score_reason": "锰抗HIV机制，弱相关",
+          "title_cn": "锰通过抑制病毒逆转录限制人巨噬细胞中的HIV-1感染",
+          "one_liner": "锰在原发性人巨噬细胞中剂量依赖性地抑制HIV-1逆转录，且具细胞类型特异性。",
+          "key_findings": [
+            "20-25 µM锰预处理或后处理使巨噬细胞HIV-1感染抑制达80-90%，细胞形态无明显变化。",
+            "抗病毒作用仅见于巨噬细胞，树突状细胞和CD4+ T细胞中不出现。",
+            "锰抑制胞内逆转录但不直接抑制逆转录酶活性，并上调宿主抗病毒基因表达。"
+          ],
+          "why_it_matters": "提示锰作为宿主导向抗HIV策略的潜力，金属免疫学方向对合成生物学改造免疫细胞或设计抗病毒回路有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43138511",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Submacular Abscess Heralding Disseminated Nocardiosis Diagnosed by Plasma Metagenomic Sequencing.",
+            "abstract": "PURPOSE: To report a case of disseminated nocardiosis with endogenous endophthalmitis in an immunocompetent patient, in which plasma metagenomic sequencing expedited diagnosis and treatment escalation.\nMETHODS: Conventional diagnostic testing, including lung biopsy and fluid sampling, failed to identify a causative organism during initial hospitalization. Plasma microbial cell-free DNA testing (Karius) was obtained and modified treatment plans.\nRESULTS: A 44-year-old previously healthy male presented with sudden painless vision loss and a two-month history of fever, productive cough, and weight loss. Examination revealed severe panuveitis with a large submacular chorioretinal mass, retinal detachment, and dense vitritis in the left eye. Imaging demonstrated pulmonary consolidation with nodules, pleural effusion, and multiple cerebral abscesses. Despite extensive evaluation, all conventional cultures remained negative for 22 days. Therapy was escalated based on Karius results, which identified Nocardia farcinica nine days after presentation. The hospital course was complicated by seizures and progressive intracranial necrosis requiring craniotomy.\nCONCLUSION: The slow-growing nature of Nocardia delayed conventional culture identification, whereas metagenomic sequencing enabled earlier pathogen detection and transition to targeted therapy. This report highlights metagenomic sequencing's emerging role in apparent culture-negative endophthalmitis and underscores the importance of early pathogen identification in optimizing outcomes in this rare masquerade syndrome.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43138511/",
+            "journal": "Retinal cases & brief reports",
+            "authors": "LeRose, Simons, Rios, et al.",
+            "published": "2026-12-04",
+            "doi": "10.1097/ICB.0000000000002020"
+          },
+          "score": 30,
+          "score_reason": "临床病例报告，弱相关",
+          "title_cn": "血浆宏基因组测序诊断以黄斑下脓肿为首发表现的播散性诺卡菌病",
+          "one_liner": "免疫正常患者播散性诺卡菌感染，血浆宏基因组测序早于培养9天检出病原并指导治疗升级。",
+          "key_findings": [
+            "44岁免疫正常男性，表现为黄斑下脉络膜视网膜肿块、视网膜脱离及全葡萄膜炎，伴肺与脑多发脓肿。",
+            "常规培养22天阴性，血浆微生物游离DNA测序于就诊第9天检出Nocardia farcinica，据此升级为靶向治疗。",
+            "病程并发癫痫与进行性颅内坏死，需开颅手术，提示早期病原识别对预后关键。"
+          ],
+          "why_it_matters": "展示血浆mcfDNA测序在培养阴性感染中的早期诊断价值，对合成生物学开发无创病原检测、cfDNA诊断工具具参考意义。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43134222",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Somatic mutation detection from non-malignant liver tissues using cell-free DNA.",
+            "abstract": "Somatic mutations accumulate in the liver during aging, yet their role in chronic liver disease (CLD) remains unclear due to the difficulty of obtaining liver tissue for analysis. Here, we demonstrate that circulating cell-free DNA (cfDNA) can be used as a minimally invasive tool to detect liver-derived somatic mutations in patients with CLD. Using ultra-deep targeted duplex sequencing, we show that CLD patients have a higher mutation burden in CLD-associated somatic mutation (CASM) genes compared to healthy individuals. Recurrent driver mutations, including CHD4 , INSR , and GPAM , were detected in both liver tissue and cfDNA, with distinct mutational patterns linked to disease etiology: INSR mutations were enriched in metabolic-dysfunction associated steatotic liver disease, while GPAM mutations were associated with alcohol-related liver disease. Liver transplantation led to a significant reduction in CASM mutation burden in cfDNA, providing strong evidence for the diseased-liver origin of these mutations. These findings establish cfDNA analysis as a scalable and noninvasive platform for investigating somatic evolution in non-malignant tissues, offering new opportunities for molecular stratification, longitudinal monitoring, and early detection of CLD progression.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43134222/",
+            "journal": "bioRxiv : the preprint server for biology",
+            "authors": "Li, Rajagopalan, Cheng, et al.",
+            "published": "2026-11-24",
+            "doi": "10.64898/2026.11.23.767883"
+          },
+          "score": 30,
+          "score_reason": "cfDNA体细胞突变，弱相关",
+          "title_cn": "利用游离DNA检测非恶性肝组织中的体细胞突变",
+          "one_liner": "超深度双链测序可从cfDNA无创检出慢性肝病相关的肝源体细胞突变。",
+          "key_findings": [
+            "慢性肝病患者的CASM基因突变负荷高于健康人，cfDNA与肝组织突变一致。",
+            "INSR突变富集于代谢相关脂肪性肝病，GPAM突变与酒精相关肝病相关。",
+            "肝移植后cfDNA中CASM突变负荷显著下降，证实突变来源于病肝。"
+          ],
+          "why_it_matters": "为无创监测慢性肝病体细胞演化提供平台，对合成生物学构建cfDNA检测与分子分层工具具参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43138530",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Tumor-Proximal Cell-Free DNA Sequencing Enables Sensitive Detection of Endometrial Cancer.",
+            "abstract": "PURPOSE: Plasma-derived cell-free DNA (cfDNA) analysis is limited in early-stage disease because of low tumor shedding and systemic dilution of tumor-derived cfDNA. Emerging evidence suggests that anatomically localized, tumor-proximal fluids may improve detection sensitivity. We evaluated whether minimally invasive sampling of tumor-proximal endocervical fluid improves tumor mutation detection compared with plasma cfDNA in patients with predominantly surgically localized endometrial cancer.\nMETHODS: We performed paired tumor-normal sequencing in predominantly surgically localized endometrial cancers (n = 16) and compared tumor-informed and de novo mutation detection in plasma and endocervical fluid-derived cfDNA (EC-cfDNA). Samples were collected perioperatively for study standardization and enable paired comparison between plasma and EC-cfDNA. Additional paired plasma-cfDNA and EC-cfDNA samples from three patients with Lynch syndrome undergoing risk-reducing hysterectomy served as cancer-negative controls.\nRESULTS: EC-cfDNA yield was significantly higher than plasma cfDNA (median 103.5 ng v 19.5 ng; P < .001). Tumor-specific mutations were detected in 87% of endocervical cfDNA samples compared with 27% of plasma-cfDNA samples, including early-stage tumors. In microsatellite unstable (MSI) cancers, MSI signatures were detectable exclusively in EC-cfDNA. Ultradeep sequencing of EC-cfDNA identified additional known driver hotspot mutations that were not detected by standard-depth clinical tumor sequencing. No tumor-derived alterations were identified in controls.\nCONCLUSION: Tumor-proximal endocervical cfDNA demonstrated substantially greater mutation detection than paired plasma cfDNA in endometrial cancer. These findings support the feasibility of anatomically targeted cfDNA sampling and provide a generalizable framework for future larger prospective studies evaluating its role in early detection and surveillance in endometrial cancer.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43138530/",
+            "journal": "JCO precision oncology",
+            "authors": "Latham, Mueller, Charalambous, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1200/PO-26-00424"
+          },
+          "score": 28,
+          "score_reason": "cfDNA肿瘤检测，弱相关",
+          "title_cn": "肿瘤邻近宫颈液cfDNA测序可灵敏检测子宫内膜癌",
+          "one_liner": "宫颈液cfDNA较血浆cfDNA显著提高子宫内膜癌突变检出率（87% vs 27%）。",
+          "key_findings": [
+            "宫颈液cfDNA产量显著高于血浆（中位103.5 ng vs 19.5 ng，P<.001）。",
+            "肿瘤特异性突变检出率宫颈液87%、血浆27%，早期肿瘤亦可检出。",
+            "MSI肿瘤中MSI特征仅在宫颈液cfDNA中检出，对照无肿瘤突变。"
+          ],
+          "why_it_matters": "提示解剖定位的近端液体采样可突破早期肿瘤cfDNA低脱落瓶颈，为液体活检采样策略与检测设计提供新思路。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43137399",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Depression is a recognized independent risk factor for Alzheimer's disease (AD), and antidepressants are widely prescribed in patients with AD and related dementias. Matrix metalloproteinases (MMPs), particularly MMP-2 and MMP-9, are implicated in extracellular matrix remodeling and vascular integrity in AD. Dysregulation of these enzymes has been linked to basal lamina degradation and cerebrovascular dysfunction, both being key features of AD pathology. Although antidepressants are known to modulate neuroplasticity and inflammatory signaling, it remains unclear whether they can directly affect MMP enzymatic activity independently of cellular or inflammatory mechanisms. Investigating the direct interaction between antidepressants and MMPs may provide new insights into their potential impact on AD-relevant pathways.\nMETHODS: For each drug, a single concentration corresponding to the maximum value of the therapeutic reference range reported in the Consensus Guidelines for Therapeutic Drug Monitoring in Neuropsychopharmacology (2017) was used. Recombinant human MMP-2 and MMP-9 were incubated with individual antidepressants or selective inhibitors as controls and enzymatic activity was monitored by FRET-based assay with enzyme-specific fluorescence substrates for MMP-2 and MMP-9.\nRESULTS: Most antidepressants did not significantly alter MMP-9 activity under cell-free conditions; however, norfluoxetine selectively reduced MMP-9 activity. In contrast, MMP-2 activity was significantly affected as follows: Agomelatine induced a marked inhibition of MMP-2, comparable to that observed with a selective MMP inhibitor. Additionally, norfluoxetine, nortriptyline and paroxetine significantly reduced MMP-2 activity. These findings reveal an enzyme-specific inhibitory profile among antidepressants when comparing MMP2 and 9.\nCONCLUSION: This result demonstrates that a subset of antidepressants can directly inhibit MMP-2, and to a lesser extent MMP-9, in a cell-free system, independently of cellular or inflammatory pathways. The selective inhibition of MMP-2 suggests a potential mechanism through which antidepressants may modulate MMP activity, which could be relevant for extracellular matrix remodeling in AD. Given the critical role of MMP-2 and MMP-9 in extracellular matrix maintenance and AD pathology, these findings support further investigation in cellular and in vivo models to explore antidepressant-MMP interactions as a complementary strategy for neuroprotection in AD.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43137399/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Grigoli, Hiemke, Endres",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_004884"
+          },
+          "score": 25,
+          "score_reason": "AD药物与MMP，弱相关",
+          "title_cn": "抗抑郁药对MMP-2/MMP-9酶活性的直接抑制作用：无细胞体系研究",
+          "one_liner": "部分抗抑郁药可在无细胞体系中直接抑制MMP-2，对MMP-9作用较弱，提示其神经保护可能不依赖细胞或炎症通路。",
+          "key_findings": [
+            "采用FRET底物法，在无细胞体系中将重组人MMP-2/MMP-9与各抗抑郁药（治疗药物监测上限浓度）共孵育",
+            "阿戈美拉汀显著抑制MMP-2，效果接近选择性MMP抑制剂；去甲氟西汀、去甲替林、帕罗西汀亦降低MMP-2活性",
+            "多数药物不影响MMP-9，仅去甲氟西汀选择性降低MMP-9活性，显示酶特异性抑制谱"
+          ],
+          "why_it_matters": "为抗抑郁药经直接调控MMP、影响细胞外基质与脑血管完整性提供了新机制线索，与AD病理相关；合成生物学可据此构建MMP活性报告或筛选体系验证。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43137127",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Alzheimer's Disease (AD), the leading cause of global dementia, is increasingly linked to the microbial hypothesis, suggesting bacterial infections drive neurodegeneration by disrupting immune and metabolic balance. Microbial signatures found in the CSF and post-mortem brain of AD patients support pathogens' active role. Our study assessed the impact of a pathogenic bacterium (Pseudomonas aeruginosa) and a potentially probiotic one (Enterococcus mundtii) on neuronal viability, specifically evaluating E. mundtii's potential neuroprotective effects against P. aeruginosa-induced neurotoxicity.\nMETHODS: Bacterial strains of Pseudomonas aeruginosa and Enterococcus mundtii were cultured aerobically and standardized to an optical density of 0.150 (620 nm). The bacterial suspensions were mixed (1:1 v/v) in rain Heart Infusion (BHI) at 37 °C for 24 h. After incubation, cultures were centrifuged and filtered through 0.22 µm membranes to obtain cell-free supernatants. HT-22 neuronal cells were treated with the bacterial supernatants for an additional 24 h, and cell viability was evaluated using the MTT assay.\nRESULTS: Exposure of HT-22 neuronal cells to bacterial-derived supernatants led to a slightly reduction in cell viability. Interestingly, P. aeruginosa supernatant exhibited lower neurotoxicity, with an IC₅₀ of approximately 90% of optical density (OD). In contrast, E. mundtii showed higher neurotoxicity, with an IC₅₀ around 73% of OD. Co-exposure to P. aeruginosa and E. mundtii supernatants did not increase cell viability due to the probiotic effect. These findings indicate that E. mundii does not exert a protective effect against neurotoxicity caused by P. aeruginosa. Cellular Viability of P. aeruginosa and E. mundtii in HT-22 CONCLUSION: Despite the hypothesis that probiotics have a neuroprotective effect, E. mundtii, specifically, showed greater neurotoxicity than P. aeruginosa and did not protect the neuronal cell from the effects of reduced cell viability resulting from this bacterium. Based on the observed results, it is suggested that E. mundtii does not play a neuroprotective role against P. aeruginosa, which does not invalidate the potential of beneficial microorganisms or their metabolites as modulators of neurodegeneration in Alzheimer's disease.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43137127/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Giordano, Fuhr, Mello, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_010963"
+          },
+          "score": 20,
+          "score_reason": "微生物与AD，弱相关",
+          "title_cn": "摘要增刊：基础科学与发病机制",
+          "one_liner": "体外实验显示，益生菌候选菌E. mundtii对神经细胞的毒性反而高于铜绿假单胞菌，且无神经保护作用。",
+          "key_findings": [
+            "用HT-22神经元细胞与细菌无细胞上清共孵育，以MTT法检测细胞活力。",
+            "铜绿假单胞菌上清IC₅₀约90% OD，E. mundtii约73% OD，后者毒性更高。",
+            "两者共暴露未提升细胞活力，E. mundtii未拮抗铜绿假单胞菌的神经毒性。"
+          ],
+          "why_it_matters": "提示AD微生物假说中“益生菌即护脑”的推断需谨慎验证；做神经炎症或微生物组干预的合成生物学项目，应先做菌株与代谢物的毒性筛查。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "pubmed:43136514",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "abstract": "BACKGROUND: Alzheimer's disease (AD), the leading cause of dementia worldwide, has been increasingly linked to the microbial hypothesis, which proposes that bacterial infections may contribute to neurodegeneration through modulation of immune and metabolic pathways. The detection of microorganisms in cerebrospinal fluid and post-mortem brain samples from AD patients underscores the relevance of microbial involvement in disease progression. In this context, we exposed neuronal cells to the secretome of a pathogenic (Staphylococcus aureus) and a potentially probiotic bacterium (Enterococcus mundtii) to evaluate their impact on neuronal viability and the potential neuroprotective effects of E. mundtii against S. aureus-induced neurotoxicity.\nMETHODS: Bacterial strains of Staphylococcus aureus and Enterococcus mundtii were cultured aerobically and standardized to an optical density (OD) of 0.150 (620 nm). The bacterial suspensions were mixed (1:1 v/v) in Brain Heart Infusion (BHI) at 37 °C for 24 h. After incubation, cultures were centrifuged and filtered through 0.22 µm membranes to obtain cell-free supernatants. HT-22 neuronal cells were exposed to the bacterial supernatants for 24 h, and cell viability was evaluated using the MTT assay.\nRESULTS: Exposure of HT-22 neuronal cells to bacterial-derived supernatants led to a concentration-dependent reduction in cell viability. The supernatant from S. aureus exhibited the highest cytotoxicity, with an IC₅₀ of approximately 52% OD. In contrast, E. mundtii showed lower neurotoxicity, with an IC₅₀ around 73% OD. Notably, co-exposure to S. aureus and E. mundtii supernatants significantly attenuated the cytotoxic effect of the pathogenic bacteria S. aureus, increasing the IC₅₀ to approximately 82% OD. These findings indicate that E. mundtii may exert a protective effect against S. aureus-induced neuronal toxicity.\nCONCLUSION: These results support the microbial hypothesis of AD by demonstrating that bacterial-derived factors can directly modulate neuronal viability. While the supernatant from S. aureus induced pronounced neurotoxicity, E. mundtii exhibited lower cytotoxic effects and partially counteracted S. aureus-induced neuronal damage. The observed protective effect suggests that E. mundtii may play a neuroprotective role, highlighting the potential of beneficial microorganisms or their metabolites as modulators of neurodegeneration in AD.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43136514/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Deitos, Fuhr, Mello, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71965_010806"
+          },
+          "score": 20,
+          "score_reason": "细菌分泌组与AD，弱相关",
+          "title_cn": "摘要增刊：基础科学与发病机制——金黄色葡萄球菌与蒙氏肠球菌分泌组对神经元存活的影响",
+          "one_liner": "金黄色葡萄球菌分泌组对神经元有强毒性，蒙氏肠球菌分泌组毒性较低，并能部分抵消前者的神经毒性。",
+          "key_findings": [
+            "用 HT-22 神经元细胞与细菌无细胞上清共培养 24 小时，以 MTT 法测细胞活力。",
+            "金黄色葡萄球菌上清 IC₅₀ 约 52% OD，蒙氏肠球菌约 73% OD，毒性呈浓度依赖。",
+            "两者上清共暴露使 IC₅₀ 升至约 82% OD，提示蒙氏肠球菌有部分神经保护作用。"
+          ],
+          "why_it_matters": "为 AD 微生物假说提供体外直接证据，提示益生菌及其代谢物或可调控神经退行；但仅为细胞系上清实验，机制与体内有效性尚待验证。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:16d99d7fcd8cebcc",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Details about gene therapy death raise questions about brain-targeting approach",
+            "abstract": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
+            "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "基因治疗致死事件，脑靶向递送安全性警示",
+          "title_cn": "Capsida脑靶向基因疗法致儿童死亡，技术路线受质疑",
+          "one_liner": "Capsida通过静脉输注递送基因至大脑的疗法致一名幼儿死亡，脑靶向递送技术安全性受质疑。",
+          "key_findings": [
+            "该疗法采用简单血液输注将基因递送入脑，属新一代脑靶向递送技术。",
+            "事件为去年发生的一例儿童死亡，涉事公司为Capsida Biotherapeutics。",
+            "该技术被视为即将到来的同类疗法中的首个，死亡引发对路线安全性的追问。"
+          ],
+          "why_it_matters": "脑靶向递送是CNS基因治疗的关键瓶颈，此次死亡事件提示需重新评估静脉递送载体的安全窗口与临床前模型预测力，对合成生物学改造AAV/递送系统的方向有直接警示。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "rss:a27c7fb0ab29a768",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+            "abstract": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday",
+            "url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "FDA收紧mRNA疫苗监管，直接影响mRNA疗法",
+          "title_cn": "FDA计划重新审视mRNA疫苗的监管与标准",
+          "one_liner": "FDA宣布将加强对mRNA疫苗等新技术的监管与质量控制标准。",
+          "key_findings": [
+            "FDA本周声明将强化对mRNA疫苗的监管力度",
+            "同时计划提升相关新技术的质量控制标准",
+            "具体措施与时间表尚未在摘要中披露"
+          ],
+          "why_it_matters": "mRNA平台是合成生物学重要应用方向，监管标准变化将影响疫苗设计、生产质控及在研管线合规路径，值得关注后续细则。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7c0a99672dadb434",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+            "abstract": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+            "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "罗氏Gazyva获FDA批准治狼疮，重要获批",
+          "title_cn": "罗氏Gazyva获FDA批准，用于治疗最常见类型的狼疮",
+          "one_liner": "罗氏Gazyva获FDA批准，用于治疗最常见类型的狼疮，成为多家药企竞逐该适应症的首个获批药物。",
+          "key_findings": [
+            "FDA批准罗氏Gazyva用于治疗最常见类型的狼疮。",
+            "该适应症正被多家制药巨头布局，Gazyva率先获批。",
+            "摘要未披露具体疗效数据与适应症细节。"
+          ],
+          "why_it_matters": "狼疮是自身免疫疾病的重要赛道，Gazyva率先获批将影响后续同类药物的开发与竞争格局；对关注抗体药物与自免适应症的读者有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:796a436e28ee810a",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: FDA approves first drug for CNS lymphoma",
+            "abstract": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+            "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "FDA首款CNS淋巴瘤药物获批，里程碑",
+          "title_cn": "FDA批准首款原发性中枢神经系统淋巴瘤药物",
+          "one_liner": "FDA批准首个专门治疗原发性中枢神经系统淋巴瘤的药物，该病为罕见侵袭性癌症。",
+          "key_findings": [
+            "这是首个专门获批用于原发性中枢神经系统淋巴瘤的药物",
+            "该适应症为罕见且侵袭性强的癌症",
+            "摘要未披露药物名称、疗效数据及具体适应症细节"
+          ],
+          "why_it_matters": "中枢神经系统药物递送是合成生物学与递送技术的重要应用场景，该首款获批药物可为CNS靶向递送策略提供监管与临床参照。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:3193506d5b94f50b",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Gearing up for the first FDA-approved psychedelics",
+            "abstract": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+            "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "首款迷幻药FDA审批前景，新疗法关注",
+          "title_cn": "首款致幻类药物冲刺FDA批准",
+          "one_liner": "STAT播客讨论FDA何时批准首款致幻类药物及其可及性。",
+          "key_findings": [
+            "聚焦首款致幻类药物获FDA批准的时间表",
+            "探讨这类新药上市后的患者可及性问题",
+            "内容来自STAT旗下播客The Readout LOUD"
+          ],
+          "why_it_matters": "致幻类药物属新机制疗法，若获批将开辟精神疾病治疗新路径；对关注神经与精神领域新药管线的研发人员有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:43a1a9030c404c7c",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+            "abstract": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+            "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "Jazz癫痫药数据积极，8.2亿美元收购",
+          "title_cn": "STAT+：Jazz 8.2亿美元引进的罕见癫痫药物公布积极数据",
+          "one_liner": "Jazz 公布其 8.2 亿美元引进的罕见儿童癫痫药物小型试验数据：全部患者发作频率至少减半。",
+          "key_findings": [
+            "针对一种严重儿童癫痫，小型试验中每位患者癫痫发作频率至少降低 50%。",
+            "该药物为 Jazz 以 8.2 亿美元交易引进，本次为早期小规模试验数据。",
+            "摘要未披露具体药物名称、患者人数及统计细节。"
+          ],
+          "why_it_matters": "罕见癫痫基因治疗与核酸药物是合成生物学转化热点，该早期数据可作立项与竞品参照，但样本小、细节少，需等完整数据再评估。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:2779b703213ab26a",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+            "abstract": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ...",
+            "url": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "癫痫新药早期数据积极，但样本小",
+          "title_cn": "Jazz癫痫药物早期研究显示癫痫发作大幅减少",
+          "one_liner": "Jazz实验性药物JZP6979在罕见遗传性癫痫小样本中使发作频率降低至少50%。",
+          "key_findings": [
+            "首批11例患者中，JZP6979使癫痫发作频率降低至少50%",
+            "适应症为一种罕见遗传性癫痫",
+            "数据来自早期小样本研究，疗效信号积极"
+          ],
+          "why_it_matters": "遗传性癫痫是基因治疗与RNA/小分子干预的热门方向，该早期数据可帮助判断JZP6979机制与临床潜力，对合成生物学疗法开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:5f8430f97ea5ac9a",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+            "abstract": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
+            "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "罗氏网络安全事件及肥胖数据，相关性一般",
+          "title_cn": "罗氏排查潜在网络安全事件；Arrowhead公布肥胖症Ph1/2a数据",
+          "one_liner": "罗氏启动事件响应流程排查潜在网络安全事件；Arrowhead公布肥胖症药物Ph1/2a数据。",
+          "key_findings": [
+            "罗氏已启动事件响应协议，按标准流程处置潜在网络安全事件",
+            "Arrowhead公布其在研肥胖症疗法Ph1/2a期临床数据",
+            "同批简讯另涉强生、Incyte与Heron Therapeutics动态"
+          ],
+          "why_it_matters": "罗氏安全事件或影响药企数据合规与生物安全审查；Arrowhead肥胖症早期数据对代谢病新靶点与RNAi/多肽路线判断有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:6e56d93ae1df1d92",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "ä¸­å½å»ä¿å¦ä½æ¿å±æ°è¯ç å",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ ä¸­å½å»ä¿å¦ä½æ¿å±æ°è¯ç å --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->ä¸­å½å»ä¿å¦ä½æ¿å±æ°è¯ç åend--> æ¥æï¼2026-12-05 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->æ¥æºï¼21ä¸çºªç»æµæ¥éä½è ï¼åæä¸ï¼ä¸­åè´¢ç»æ¿æ³å¤§å­¦ æ¹åçå»çä¿éæ¹é©åå±ç ç©¶é¢ï¼è¿æ¥ï¼2026å¹´çå½å®¶å»ä¿è¯åç®å½æ­£å¼å ¬å¸ï¼æ°å¢107ç§è¯åï¼å ¶ä¸­å æ¬51ç§1ç±»åæ°è¯ï¼CAR-Tç»èæ²»çè¯ç©äº¦é¦æ¬¡çº³å ¥åºæ¬å»çä¿é©ä¿éèå´ãæ¯é¢ç®å½è°æ´ï¼ç¤¾ä¼åççå ³æ³¨ç¦ç¹é½ä¼éä¸­å¨è°å¤éä»·å¹ åº¦ä¹ä¸ãç¶èï¼å¨ç»æµå­¦çè§éä¸­ï¼å»ä¿åå ¥ç»éåçº¯çç­ææ§è´¹é®é¢ãåªäºåæ°è¯ç©è½å¤è·å¾å ¬å ±æ¯ä»ï¼ä»¥ä½ç§æ åè¿å ¥ç®å½ï¼ä¸ä» ç´æ¥å ³ä¹æ£è å½ä¸",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/5/art_14_23601.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-05",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "医保激励新药研发，直接相关",
+          "title_cn": "中国医保如何激励新药研发",
+          "one_liner": "2026年版国家医保药品目录公布，新增107种药品，含51种1类创新药，CAR-T首次纳入基本医保。",
+          "key_findings": [
+            "2026年版目录新增107种药品，其中1类创新药51种。",
+            "CAR-T细胞治疗药物首次纳入基本医疗保险保障范围。",
+            "目录调整关注谈判降价幅度，也涉及创新药公共支付准入标准。"
+          ],
+          "why_it_matters": "医保准入直接决定创新药放量与回报，影响合成生物学企业细胞与基因治疗管线的定价、商业化路径和研发立项方向。",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:be5855273ee8b12a",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+            "abstract": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "英伟达监管动向，产业链相关",
+          "title_cn": "黄仁勋参议院听证会上的重大失误",
+          "one_liner": "黄仁勋在参议院听证会上坚称英伟达无过错，但表现被指失误频出。",
+          "key_findings": [
+            "黄仁勋试图让外界相信英伟达没有做错任何事",
+            "听证会上出现被媒体称为“难以置信”的重大失误",
+            "事件涉及英伟达在华盛顿的游说与合规立场"
+          ],
+          "why_it_matters": "英伟达GPU是合成生物学AI设计与实验室自动化的关键算力来源，其监管与出口政策变化可能影响深圳团队的算力成本与供应链。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:cb0c8bb2fd225cee",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Sierra completes 3 months of work in 2 days with Codex",
+            "abstract": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "Codex企业落地案例，有参考价值",
+          "title_cn": "Sierra 借助 Codex 两天完成三个月工作量",
+          "one_liner": "Sierra 用 OpenAI Codex 搭建并扩展内部 AI 平台，两天完成原本三个月的工作。",
+          "key_findings": [
+            "Sierra 基于 Codex 构建内部 AI 平台，供员工查资料、准备会议和提交代码。",
+            "该平台从搭建到扩展仅用两天，相当于三个月工作量。",
+            "案例来自 OpenAI News，展示 Codex 在企业内部工具开发中的效率。"
+          ],
+          "why_it_matters": "对合成生物学研发团队而言，这意味着可用 AI 编码工具快速自建实验室数据查询、会议准备与代码流水线，显著压缩内部工具开发周期。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:36c9e1ec4903dcc8",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Expanding AI access for California’s public servants",
+            "abstract": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "OpenAI政企合作，常规商业动态",
+          "title_cn": "OpenAI 向加州公务员开放 ChatGPT Enterprise 优惠接入",
+          "one_liner": "加州州与地方机构可免平台月费使用 ChatGPT Enterprise，用量费减半。",
+          "key_findings": [
+            "符合条件的加州州级与地方机构可申请，每用户免收平台月费。",
+            "使用费按 50% 折扣计，需向 OpenAI 申请报价。",
+            "面向公共服务场景，扩大 AI 工具在政府部门的可及性。"
+          ],
+          "why_it_matters": "政府端 AI 采购与定价模式变化，可作为合成生物学团队评估企业级 LLM 成本与合规部署的参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:05b41f8bb0e080d9",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Ars Live: How to make sure AI benefits society",
+            "abstract": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+            "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "AI伦理讨论，弱相关",
+          "title_cn": "Ars Live 对话：如何确保 AI 惠及社会",
+          "one_liner": "Ars Technica 举办线上对话，邀请曾参与制定《AI 权利法案》的 Alondra Nelson 谈 AI 如何惠及社会。",
+          "key_findings": [
+            "活动形式为 Ars Live 线上访谈，嘉宾为 Alondra Nelson",
+            "Nelson 曾参与制定 AI Bill of Rights",
+            "主题聚焦 AI 的社会收益与治理"
+          ],
+          "why_it_matters": "AI 治理与伦理框架正影响生物医药研发的数据合规与算法监管，合成生物学读者可借此了解美国政策讨论走向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:574c52a36299a3b5",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+            "abstract": "How a university team mixed people and tech to decide who needs treatment fast.",
+            "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 35,
+          "score_reason": "DARPA机器人，边缘相关",
+          "title_cn": "机器狗与无人机赢得DARPA灾难分诊挑战赛",
+          "one_liner": "一支大学团队结合人与技术，在DARPA灾难分诊挑战赛中胜出。",
+          "key_findings": [
+            "大学团队将机器狗、无人机与人员协同，完成快速分诊决策",
+            "赛事聚焦灾后快速判断谁最需要救治",
+            "人机混合方案在挑战赛中表现胜出"
+          ],
+          "why_it_matters": "人机协同分诊思路可启发合成生物学在应急检测与现场快速诊断中的自动化布局，但与你当前研究方向关联有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:e4c858d2281b0624",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "The European Space Agency is seeking its own human spaceflight program",
+            "abstract": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+            "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "欧洲航天，与关注领域无关",
+          "title_cn": "欧洲航天局寻求建立自主载人航天计划",
+          "one_liner": "欧空局拟启动自主载人航天计划，以摆脱对现有合作体系的依赖。",
+          "key_findings": [
+            "欧空局正推动建立自己的载人航天项目，而非仅依赖国际合作。",
+            "官员称若继续以现模式探索太空，欧洲将面临巨大不确定性。"
+          ],
+          "why_it_matters": "载人航天自主化将带动欧洲生命支持、生物再生与空间合成生物学研究投入，值得关注相关科研合作与载荷机会。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:dec50ae272d437b2",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+            "abstract": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+            "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 28,
+          "score_reason": "航天发射简报，弱相关",
+          "title_cn": "火箭报告：伊朗寻求外部协助发展洲际弹道导弹；亚马逊加强发射能力",
+          "one_liner": "诺斯罗普·格鲁曼继续依赖 SpaceX 发射天鹅座货运飞船前往国际空间站。",
+          "key_findings": [
+            "诺斯罗普·格鲁曼的天鹅座货运飞船继续由 SpaceX 火箭发射至国际空间站。",
+            "亚马逊正加强其发射能力建设。",
+            "伊朗正寻求外部协助以发展洲际弹道导弹。"
+          ],
+          "why_it_matters": "商业发射格局与地缘航天动态，与合成生物学直接关联有限，但涉及空间站补给与载荷运输的可靠性。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:0438340112a60657",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+            "abstract": "Help yourself to prizes by helping us raise money for good causes.",
+            "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-04",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "慈善抽奖活动，无关",
+          "title_cn": "2026年Ars Technica慈善募捐活动：捐赠可赢取硬件与收藏品",
+          "one_liner": "Ars Technica启动2026年度慈善募捐，捐赠者有机会赢取硬件等奖品。",
+          "key_findings": [
+            "活动为慈善募捐，捐赠者可参与抽奖赢取奖品",
+            "奖品包括硬件设备与收藏品等",
+            "由科技媒体Ars Technica主办"
+          ],
+          "why_it_matters": "与合成生物学研究方向无直接关联，属科技媒体社区公益活动，可略过。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
