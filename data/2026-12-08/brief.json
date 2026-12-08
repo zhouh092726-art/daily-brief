@@ -1,0 +1,1094 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T15:56:24.075087+08:00",
+  "fetched_ids": [
+    "pubmed:43149143",
+    "pubmed:43140907",
+    "pubmed:43147690",
+    "pubmed:43140817",
+    "pubmed:43143668",
+    "pubmed:43149525",
+    "pubmed:43149490",
+    "pubmed:43149478",
+    "pubmed:43148603",
+    "pubmed:43148560",
+    "pubmed:43147296",
+    "pubmed:43147269",
+    "pubmed:43147257",
+    "pubmed:43146849",
+    "pubmed:43146558",
+    "pubmed:43146497",
+    "pubmed:43145236",
+    "pubmed:43145832",
+    "pubmed:43145721",
+    "pubmed:43145113",
+    "pubmed:43144742",
+    "pubmed:43144741",
+    "pubmed:43144598",
+    "pubmed:43144597",
+    "pubmed:43143184",
+    "pubmed:43142738",
+    "pubmed:43142469",
+    "pubmed:43142358",
+    "pubmed:43139828",
+    "pubmed:43142855",
+    "pubmed:43146300",
+    "pubmed:43145868",
+    "pubmed:43141624",
+    "pubmed:43141567",
+    "pubmed:43141332",
+    "pubmed:43140610",
+    "pubmed:43142013",
+    "pubmed:43145115",
+    "pubmed:43141944",
+    "biorxiv:10.64898/2026.11.23.768706",
+    "biorxiv:10.64898/2026.12.04.770914",
+    "rss:cd4de4968aa9246a",
+    "rss:152d51118d13056b",
+    "rss:d2fd280c42fc6ec4",
+    "rss:e93fffaa88e5b5fe",
+    "rss:7f1b19eebac012c3",
+    "rss:4d332e4c6a497128",
+    "rss:d7220cfb894bd84d",
+    "rss:958ee46309f9262d",
+    "rss:6621d97b39e44377",
+    "rss:387623bc4e207e0d",
+    "rss:1ec352eecc916a9f",
+    "rss:a27c7fb0ab29a768",
+    "rss:2779b703213ab26a",
+    "rss:16d99d7fcd8cebcc",
+    "rss:5f8430f97ea5ac9a",
+    "rss:d3575fb0114b56aa",
+    "rss:5ae85392ede5e7f0",
+    "rss:735289ec09091a24",
+    "rss:9d98f6c24c7c7ae5",
+    "rss:418405263193d550",
+    "rss:e819c6f17d44e7fd",
+    "rss:7b138180b1867396",
+    "rss:ffc0360df0b52538",
+    "rss:b05fa57237890456",
+    "rss:31bbe64a93abb245",
+    "rss:796a436e28ee810a",
+    "rss:7c0a99672dadb434",
+    "rss:43a1a9030c404c7c",
+    "rss:4ca68449c87491ef",
+    "rss:834fcc9bf8c6d8a1",
+    "rss:3193506d5b94f50b",
+    "ema:fdcc9b96e3fcd893",
+    "ema:e8475a7cf9f3410c",
+    "ema:85e7e4a9f54ffe3d",
+    "ema:b6dc5023fa1a5038",
+    "ema:681ff8dc55a961ec",
+    "ema:58e14fa92b1d885b",
+    "ema:fda51eba7d0213c2",
+    "ema:5932dfc8f2e46892",
+    "ema:69e32d2362a433f0",
+    "ema:9ac360af1a1ccc60",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "pbc:27585c75bd907191",
+    "pbc:836a3736a95e15a1",
+    "pbc:48521fe439092c06",
+    "pbc:b118f58bb380e374",
+    "pbc:57f099da2140f00d",
+    "pbc:7d4d3700236e4423",
+    "pbc:a793020af84b25cf",
+    "pbc:bc441341540f7cd2",
+    "nhsa:004e3ce0f5522924",
+    "nhsa:efd5ca6204de4a16",
+    "nhsa:947433448d38ac9d",
+    "nhsa:bc04d9c660752ee8",
+    "nhsa:6e56d93ae1df1d92",
+    "nhsa:b4ecb6bd9b49b16f",
+    "nhsa:0809437b667287ff",
+    "nhsa:57308ffa7f12b28a",
+    "nhsa:3b0a9b7ee88d4e43",
+    "nhsa:d795ef3a16a8cd20",
+    "rss:870ba9272c2fa823",
+    "rss:36c9e1ec4903dcc8",
+    "rss:cb0c8bb2fd225cee",
+    "rss:76e8e51788c3b3ad",
+    "rss:a0f109730caad378",
+    "rss:34afae1a207510bd",
+    "rss:676fa2e45a4f54ce",
+    "rss:6238cbd6407ed1ee",
+    "rss:395ef68e91e7b389",
+    "rss:02d82fd4f8c05e48",
+    "rss:67196461e34d17f1",
+    "rss:957ec146a54a1e6a",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:948e5cbd8be00c0c",
+    "rss:5d2eb708222dfe77",
+    "rss:454af483986caafd",
+    "rss:b0558878cc433ef8",
+    "rss:e38c92a7cefc59fe",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:0d4c870c73bc859a",
+    "rss:57a67f1c4c0a83cb",
+    "rss:c98e7f327d4c77ca",
+    "rss:f5c3680a92bd1dfd",
+    "rss:dc7272d1db7cd543",
+    "rss:7875a8a5ee35ee7e",
+    "rss:05b41f8bb0e080d9",
+    "rss:a68a39d9138ed2b1",
+    "rss:e75108192c3c6041",
+    "rss:7fe443efb42b25a7",
+    "rss:5ce0405139e55b96",
+    "rss:7037674ed230d382",
+    "rss:be5855273ee8b12a"
+  ],
+  "stats": {
+    "fetched": 148,
+    "new_items": 52,
+    "kept": 35,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43145113",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Powering next-generation synthetic biology by de novo protein design.",
+            "abstract": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43145113/",
+            "journal": "Nature communications",
+            "authors": "Li, Ma, Ledesma-Amaro, et al.",
+            "published": "2026-12-06",
+            "doi": "10.1038/s41467-026-80023-8"
+          },
+          "score": 88,
+          "score_reason": "从头蛋白设计驱动合成生物学综述",
+          "title_cn": "从头蛋白设计驱动下一代合成生物学",
+          "one_liner": "提出按输入、处理、执行、基础设施四层组织从头设计蛋白的分层框架。",
+          "key_findings": [
+            "将设计蛋白按系统层角色与连接性归类，阐明其在细胞信息处理与结构中的整合方式。",
+            "综述各层设计原理与进展，覆盖分子识别、信号处理、细胞控制与空间组织。",
+            "指出可靠性、验证与系统级集成是当前主要挑战。"
+          ],
+          "why_it_matters": "为合成生物学从改造天然元件转向按需设计蛋白提供系统级组织思路，对设计基因线路与调控元件有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43145721",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "CRISPR-Associated Transposases Enable Programmable DNA Integration in Plants.",
+            "abstract": "Programmable DNA integration is a major challenge in plant genome engineering. CRISPR-associated transposases (CAST) catalyze efficient RNA-guided DNA integration without double-strand breaks, yet their activity has not been established in plants. Here, we reconstituted and optimized a Type I-F system from Pseudoalteromonas (PseCAST) for programmable DNA integration in plant cells. We established targeted episomal integration in Arabidopsis thaliana protoplasts and chromosomal integration at a transgenic locus in Nicotiana benthamiana leaves. The evolved PseCAST, evoCAST, achieved 2.7% integration efficiency, a sixfold improvement over wild-type PseCAST, with 92% of integration events occurring on-target. Compared with Cas9-based approaches, evoCAST yielded a higher proportion of indel-free junction reads. evoCAST also enabled integration at six endogenous genomic loci, demonstrating programmable targeting across multiple chromosomal sites. A cofactor screen identified the plant chromatin-associated factor AtHMGB2 as an enhancer of evoCAST activity, increasing integration efficiency to 3.1% at an endogenous locus. Together, these results establish CAST-mediated DNA integration in plants and provide a foundation for developing programmable insertion tools for plant biotechnology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43145721/",
+            "journal": "Plant biotechnology journal",
+            "authors": "Wang, Muchenje, Papikian, et al.",
+            "published": "2026-12-06",
+            "doi": "10.1111/pbi.70809"
+          },
+          "score": 85,
+          "score_reason": "CAST植物可编程DNA整合突破",
+          "title_cn": "CRISPR相关转座酶实现植物中可编程DNA整合",
+          "one_liner": "首次在植物中重建并优化I-F型CAST系统，实现RNA引导的定点DNA整合，效率最高3.1%。",
+          "key_findings": [
+            "在拟南芥原生质体和本氏烟草叶片中实现游离型与染色体定点整合，进化版evoCAST效率2.7%，较野生型提升6倍。",
+            "92%整合事件为靶向整合，且无indel连接片段比例高于Cas9方法；可在6个内源基因组位点整合。",
+            "筛选发现植物染色质相关因子AtHMGB2可增强活性，使内源位点整合效率提升至3.1%。"
+          ],
+          "why_it_matters": "为植物基因组工程提供不依赖双链断裂的精准插入工具，对作物性状改良与合成生物学底盘改造有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.04.770914",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells",
+            "abstract": "Genome downsizing offers a powerful strategy to decipher genetic redundancy and advance rational cell engineering, yet scaling this approach to the human genome has remained challenging due to its sheer size, vast non-coding landscape, and regulatory complexity. Here we established a systematic framework for megabase-scale genome downsizing to achieve a 360-fold reduction of a 20-megabase (20-Mb) locus containing 109 protein-coding genes on the hemizygous chromosome X in human HCT116 cells. Our newly developed Dynamic Evaluation of Genome Essentiality for Cell Survival (DEGES) assay identified five essential loci and six intervening or flanking dispensable regions, whose dispensability was confirmed by isolating clonal deletion lines for each interval. Systematic streamlining of these five loci revealed that intronic sequences are indispensable for transcription under native promoters, yielding miniaturized essential gene cassettes (miniECs) with ~1-kb mini-introns. Integrating a 55-kb cluster of these five cassettes arranged in tandem at a landing pad rescued deletion of the entire 20-Mb region, eliminating 104 genes and extensive intervening sequence while maintaining cell viability. Together, our work provides an experimental blueprint for genome downsizing to guide large-scale human genome rewriting, accelerating the rational design of next-generation therapeutic and engineered human cells.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1",
+            "journal": "bioRxiv · synthetic biology",
+            "authors": "Akase, T.,  Kurasawa, H.,  Endo, N.,  Ueda, R.,  Hashimoto, H.,  Matsuura, Y.,  ",
+            "published": "NA",
+            "doi": "10.64898/2026.12.04.770914"
+          },
+          "score": 85,
+          "score_reason": "兆碱基基因组精简，最小基因组里程碑",
+          "title_cn": "人类细胞中20-Mb染色体位点的系统性360倍缩减",
+          "one_liner": "在人类细胞中将20-Mb位点缩减360倍，仅保留5个必需基因盒即可维持细胞存活。",
+          "key_findings": [
+            "建立DEGES检测法，在20-Mb、109个基因的位点中鉴定出5个必需位点和6个可弃区域。",
+            "内含子序列对天然启动子转录不可或缺，据此构建约1-kb迷你内含子的迷你必需基因盒（miniEC）。",
+            "将5个miniEC串联成55-kb簇整合至着陆垫，可替代整个20-Mb区域并维持细胞存活。"
+          ],
+          "why_it_matters": "为大规模人类基因组重写与最小化细胞工程提供实验蓝图，对合成生物学底盘细胞理性设计有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.11.23.768706",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
+            "abstract": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function without stringent motif requirements. Although an expanded target space is highly desirable, wild-type TasR enzymes exhibit very low editing activity, which limits their practical use. Here, we engineered ParTasR to enhance its activity for genome editing using functional yeast-based screens on diverse iterative libraries. We identified high-activity variants and evaluated them in planta, where precise editing is critical for quantitative trait engineering. The enhanced variants retained motif-independent targeting, preserving the broad targetable genomic space of the wild-type enzyme. Two engineered variants, TasRe4 and TasRe9, achieved editing efficiencies of up to approximately 23% at select loci in planta, a roughly 50-fold improvement over wild-type TasR. These results establish engineered TasR variants as promising, motif-independent genome-editing tools for plants.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768706v1",
+            "journal": "bioRxiv · molecular biology",
+            "authors": "Terrace, C. I.,  Oltrogge, L. M.,  Georgieva, V.,  Ayala, N. M.,  Jiang, H.,  Li",
+            "published": "NA",
+            "doi": "10.64898/2026.11.23.768706"
+          },
+          "score": 78,
+          "score_reason": "新型TasR编辑工具，无PAM限制",
+          "title_cn": "工程化 TasR 基因组编辑器提升植物中不依赖靶标基序的编辑效率",
+          "one_liner": "通过酵母筛选工程化 TasR，获得在植物中编辑效率约23%、较野生型提升约50倍且不依赖PAM/TAM基序的变体。",
+          "key_findings": [
+            "基于酵母功能筛选多轮迭代文库，鉴定出高活性 ParTasR 变体",
+            "TasRe4 与 TasRe9 在植物特定位点编辑效率最高约23%，较野生型提升约50倍",
+            "工程化变体保留不依赖 PAM/TAM 等基序的广靶向特性"
+          ],
+          "why_it_matters": "TIGR-Tas 体积小且不受 PAM/TAM 限制，可扩展植物基因组可编辑范围；对合成生物学中植物底盘改造与性状工程有潜在价值，但效率仍偏低，需评估实用性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43149525",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.",
+            "abstract": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops is effective but constrained by a limited receptor repertoire, rapid pathogen evolution and incomplete knowledge of required ancillary components. Engineering synthetic receptors with novel recognition specificities offers an alternative, yet progress has been hampered by insufficient structural insight into activation mechanisms. Advances in artificial intelligence (AI), particularly protein structure-prediction tools, are transforming how we understand and manipulate plant immunity. These tools enable rapid in silico modelling of immune receptors, effectors and their complexes, generating structural hypotheses that guide rational protein design. This Tansley review synthesises progress in three interconnected areas: AI-driven structure prediction, protein-protein interaction modelling and computational protein design for plant immunity. We discuss how these approaches enable discovery of cognate receptor-effector pairs, inference of activation mechanisms and rational bioengineering of receptors and their targets. Beyond mutagenesis of existing recognition surfaces, we discuss emerging strategies, including de novo synthetic binders for NLR integrated domains, molecular decoys as effector traps and PROTAC-inspired effector degradation. Finally, we outline community reporting standards and open-source tools to ensure reproducibility.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149525/",
+            "journal": "The New phytologist",
+            "authors": "Kourelis, Bentham, Bozkurt",
+            "published": "2026-12-07",
+            "doi": "10.1111/nph.71772"
+          },
+          "score": 72,
+          "score_reason": "AI蛋白结构预测与合成受体设计",
+          "title_cn": "计算生物学赋能植物免疫：从结构预测、蛋白互作到生物工程抗病性",
+          "one_liner": "AI结构预测与计算蛋白设计正推动植物免疫受体的理性改造与合成抗病工程。",
+          "key_findings": [
+            "AI结构预测可快速建模PRR、NLR、效应子及其复合物，生成结构假设指导理性设计。",
+            "蛋白互作建模有助于发现受体-效应子配对并推断NLR激活机制。",
+            "新兴策略包括NLR整合结构域de novo合成结合体、分子诱饵陷阱及类PROTAC效应子降解。"
+          ],
+          "why_it_matters": "为合成生物学改造植物抗病受体提供计算设计路线，可绕开天然受体库有限与病原快速进化瓶颈，对作物抗病工程有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43146497",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Nonheme Fe Enzyme-Catalyzed Enantioselective and Re-giodivergent C(sp3)─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2- and 1,3-Diamine Derivatives.",
+            "abstract": "Asymmetric, site-selective C─H amidation catalyzed by nonheme Fe enzymes remains underexplored. Here we report the repurposing and directed evolution of the plant-derived nonheme Fe enzyme 1-aminocyclopropane-1-carboxylic acid oxidase (ACCO) for highly regio- and enantioselective C(sp3)─H amidation. Engineered ACCO variants catalyzed the asymmetric synthesis of cyclic ureas from readily accessible N-(benzoyloxy)ureas through the activation of benzylic, allylic, propargylic, and unactivated aliphatic C(sp3)─H bonds, including enantioconvergent amidation of racemic tertiary C(sp3)─H substrates. Directed evolution generated complementary enzymes that selectively promoted either 1,5- or 1,6-hydrogen atom transfer, enabling catalyst-controlled, regiodivergent and enantioselective synthesis of 1,2- and 1,3-diamine derivatives from common precursors. The evolved biocatalysts achieved total turnover numbers of up to 4500 and enabled gram-scale whole-cell bio-transformations. Mechanistic investigations supported a stepwise mechanism involving radical intermediates. Kinetic isotope effect measurements and isotopic labeling studies identified C(sp3)─H bond cleavage as the rate-limiting step, while stereochemical analyses revealed that enantioselectivity is determined by C─N bond-forming radical rebound rather than hydrogen atom transfer. These findings establish nonheme Fe enzymes as a versatile platform for asymmetric and regiodivergent C─H amidation, expanding the catalytic repertoire of nonheme Fe biocatalysis and providing stereoselective access to valuable diamines through new-to-nature enzymatic transformations.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43146497/",
+            "journal": "Angewandte Chemie (International ed. in English)",
+            "authors": "Chen, Li, Liu, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1002/anie.1296422"
+          },
+          "score": 68,
+          "score_reason": "定向进化非血红素铁酶C-H胺化",
+          "title_cn": "非血红素铁酶催化对映选择性与区域发散性 C(sp3)─H 胺化：1,2- 与 1,3-二胺衍生物的生物催化不对称合成",
+          "one_liner": "定向改造植物来源非血红素铁酶 ACCO，实现区域与对映选择性 C(sp3)─H 胺化合成手性二胺。",
+          "key_findings": [
+            "改造 ACCO 变体可活化苄位、烯丙位、炔丙位及未活化脂肪族 C─H 键，构建环状脲。",
+            "定向进化获得互补酶，分别偏好 1,5- 或 1,6-氢原子转移，实现区域发散合成 1,2-/1,3-二胺。",
+            "总转化数达 4500，可克级全细胞转化；C─H 断裂为限速步，对映选择性由 C─N 自由基回弹决定。"
+          ],
+          "why_it_matters": "为非血红素铁酶 C─H 官能化提供可进化平台，区域发散与全细胞克级放大对合成生物学改造酶元件、手性胺绿色制造有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43145868",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "[CAR-T cell therapy for ¬solid tumors: overcoming resistance and current clinical strategies].",
+            "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy has revolutionized the treatment of hematologic malignancies; however, its efficacy against solid tumors remains limited. Major obstacles include the lack of strictly tumor-specific antigens, which creates a risk of on-target, off-tumor toxicity; target expression heterogeneity leading to antigen escape; physical barriers posed by the dense stroma and an immunosuppressive microenvironment that inhibits CAR-T cell infiltration and function; as well as the phenomena of T-cell exhaustion and trogocytosis. The aim of this review is to systematically compile the key mechanisms underlying solid tumor resistance to CAR-T therapy and to analyze current strategies designed to overcome these barriers. This review provides a detailed discussion of innovative approaches, including multi-antigen targeting (tandem CARs, logic gates), arming CAR-T cells with cytokines and enzymes for remodeling the tumor microenvironment, and genome editing (CRISPR/Cas9) to knock out exhaustion-associated genes. The role of memory T cells in ensuring long-term CAR-T cell persistence is discussed, along with the potential of artificial intelligence and synthetic biology to enhance the safety and efficacy of therapy. The integration of genetic engineering, immunology, and bioinformatics is enabling the circumvention of solid tumor resistance, paving the way for personalized cell-based strategies capable of altering the prognosis for the most refractory forms of cancer.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43145868/",
+            "journal": "Problemy endokrinologii",
+            "authors": "Golounina, Minniakhmetov, Khusainova, et al.",
+            "published": "2026-11-27",
+            "doi": "10.14341/probl13779"
+          },
+          "score": 62,
+          "score_reason": "CAR-T实体瘤综述，含CRISPR与合成生物学",
+          "title_cn": "CAR-T 治疗实体瘤：耐药机制与临床策略综述",
+          "one_liner": "系统梳理实体瘤对 CAR-T 的耐药机制，并评述多抗原靶向、基因编辑等破解策略。",
+          "key_findings": [
+            "耐药主因：缺乏严格肿瘤特异抗原、抗原异质性逃逸、致密基质与免疫抑制微环境、T 细胞耗竭与胞啃。",
+            "应对策略：串联 CAR 与逻辑门多抗原靶向、细胞因子/酶武装 CAR-T 重塑微环境、CRISPR 敲除耗竭相关基因。",
+            "记忆 T 细胞维持长期存续，AI 与合成生物学有望提升安全性与疗效。"
+          ],
+          "why_it_matters": "实体瘤是 CAR-T 下一主战场，文中多抗原逻辑门与 CRISPR 敲除耗竭基因思路，对合成生物学改造细胞治疗的设计有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43148603",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Therapeutic Regulation of Biomolecular Phase Separation: From Pathogenic Mechanisms to Drug Targeting and Phase-Separation-Driven Delivery Systems.",
+            "abstract": "Biomolecular liquid-liquid phase separation (LLPS) is a fundamental mechanism by which cells organize dynamic membraneless organelles to regulate essential physiological processes. Increasing evidence links dysregulated LLPS to diverse human diseases. Specifically, the aberrant phase transition of key proteins enriched with intrinsically disordered regions (IDRs) or low-complexity domains (LCDs) can trigger the formation of pathological condensates, which subsequently drive oncogene upregulation, RNA metabolic dysfunction, and signaling imbalances. Given that this process is governed by a complex interplay of intrinsic and extrinsic factors, the targeted modulation of these abnormal LLPS events has emerged as a promising therapeutic frontier. Beyond their pathological implications, the unique physicochemical principles of LLPS offer a robust framework for biomimetic material design. Inspired by natural condensates, various LLPS-driven biomaterials, encompassing peptides, nucleic acids, and quantum dots, have been developed. These systems exploit distinctive physicochemical features of LLPS, including selective molecular enrichment, enhanced cellular internalization, compartmentalized microenvironments, and reversible phase behavior, to facilitate high cargo loading, stimuli-responsive release, receptor clustering, and biomineralization. This Review delineates the molecular mechanisms underpinning biomolecular phase separation and systematically summarizes the contribution of aberrant LLPS to disease progression. Furthermore, we evaluated recent advancements in phase-separation-driven materials for drug delivery and therapeutic intervention. By addressing the current challenges and future trajectories of utilizing phase separation as both a therapeutic target and a material design paradigm, this Review provides an overview of LLPS-based approaches for precision medicine.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43148603/",
+            "journal": "ACS nano",
+            "authors": "Li, Zhu, Wang, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1021/acsnano.6c14198"
+          },
+          "score": 60,
+          "score_reason": "相分离治疗调控，新疗法相关",
+          "title_cn": "生物分子相分离的治疗调控：从致病机制到药物靶向与相分离驱动递送系统",
+          "one_liner": "综述相分离失调致病机制，并总结相分离作为药物靶点与递送材料设计范式的进展。",
+          "key_findings": [
+            "IDR/LCD蛋白异常相变形成病理性凝聚体，驱动致癌基因上调、RNA代谢紊乱与信号失衡。",
+            "相分离材料利用选择性富集、增强内吞、区室化微环境与可逆相变，实现高载药与刺激响应释放。",
+            "肽、核酸与量子点等相分离驱动递送系统已用于受体聚集与生物矿化等治疗干预。"
+          ],
+          "why_it_matters": "为合成生物学提供相分离靶点与递送材料设计思路，可借鉴其分子富集与响应释放原理构建工程化无膜区室与智能递送系统。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43147690",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding.",
+            "abstract": "Drought is one of the most limiting factors to rice (Oryza sativa L.) productivity and yield stability. Root-mediated water uptake and utilization is an important opportunity for drought-resistant rice cultivars. Rice root responses to water limitation are complex and depend on genotype, developmental stage, drought intensity, soil properties, and drought timing, making it difficult to translate the understanding of root biology into breeding outcomes. Functional genomics, single-cell and spatial multi-omics, high-throughput phenomics, and Artificial Intelligence (AI) are complementary approaches that can be used to investigate drought adaptation at the molecular, cellular, architectural, and environmental levels. This review critically evaluates the genetic, anatomical, physiological, and regulatory mechanisms of drought-responsive root architecture, water transport, and root-shoot signaling, and the role of quantitative trait locus mapping, genome-wide association studies, transcriptomics, epigenomics, and regulatory-network analysis in identifying candidate drought-response determinants. A particular focus is placed on single-cell and spatial multi-omics to address cell-type- and tissue-level responses that are hard to discern with traditional bulk profiling approaches. We also assess the use of AI tools, such as root phenomics, computer vision, machine learning, explainable AI, and genotype-environment-phenotype modeling for root-trait characterization and drought-performance prediction. These approaches can complement and enhance prioritization of candidate genes and rational selection of targets for CRISPR/Cas-mediated gene editing, promoter engineering, base editing, and prime editing. New methods, such as graph-based regulatory modeling, multimodal AI, and digital root twins, have been developed for root-ideotype prediction, but need to be further tested in rice drought-breeding programs. To translate these advances into crop improvement, we suggest a Root-to-Genome Design Framework that combines the use of root phenotyping, AI-assisted prediction, ideotype design, precision genome editing, and multi-environment field validation. This framework offers a conceptual approach to shift from description of genes and traits to more predictive and mechanistically based root improvement, ultimately leading to improved water acquisition, resource-use efficiency, and yield stability under varying water regimes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43147690/",
+            "journal": "Plant signaling & behavior",
+            "authors": "Mani, Subramanian",
+            "published": "2026-12-31",
+            "doi": "10.1080/15592324.2026.2772215"
+          },
+          "score": 55,
+          "score_reason": "综述含精准基因编辑与AI表型组",
+          "title_cn": "解码干旱下水稻根系：整合空间多组学、AI根系表型组学与精准基因组编辑培育气候韧性品种",
+          "one_liner": "综述提出“根到基因组设计框架”，整合空间多组学、AI表型与CRISPR编辑改良水稻抗旱根系。",
+          "key_findings": [
+            "单细胞与空间多组学可解析根系细胞型、组织型干旱响应，弥补bulk测序分辨率不足。",
+            "AI根系表型、计算机视觉与G×E×P建模可预测根系性状与干旱表现，辅助候选基因优先级排序。",
+            "提出Root-to-Genome Design Framework，串联表型、AI预测、理想型设计、精准编辑与多环境验证。"
+          ],
+          "why_it_matters": "为合成生物学改造水稻根系抗旱提供从靶点发现到编辑验证的系统路线，空间多组学与AI预测可直接指导基因回路与底盘设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43145236",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Oncolytic viruses in cancer treatment: mechanisms, clinical progress, and future perspectives.",
+            "abstract": "Oncolytic virotherapy has emerged as a promising strategy for cancer treatment by harnessing the natural ability of viruses to selectively infect and lyse tumor cells while sparing normal tissues. Beyond direct oncolysis, oncolytic viruses (OVs) reshape the tumor immune microenvironment to stimulate systemic antitumor immunity. This review outlines the development and current progress of OVs, highlighting major viral platforms such as herpes simplex virus, adenovirus, vaccinia virus, and reovirus. Genetic engineering has enhanced viral selectivity, replication efficiency, and immunogenicity, while preclinical and clinical studies demonstrate that OVs can induce durable tumor regression and synergize with immune checkpoint inhibitors and adoptive cell therapies. Mechanistic insights into OV-host interactions have guided the rational design of combination strategies. Despite challenges in systemic delivery, antiviral immunity, and safety optimization, advances in synthetic biology and immune modulation are expected to accelerate clinical translation and establish oncolytic virotherapy as a key component of next-generation cancer immunotherapy.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43145236/",
+            "journal": "MedScience",
+            "authors": "Xia, Tu, Shen, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1007/s11684-026-1254-7"
+          },
+          "score": 50,
+          "score_reason": "溶瘤病毒综述，新疗法常规",
+          "title_cn": "溶瘤病毒在癌症治疗中的机制、临床进展与未来展望",
+          "one_liner": "综述溶瘤病毒通过直接裂解肿瘤并重塑免疫微环境，与免疫检查点抑制剂等联用展现临床潜力。",
+          "key_findings": [
+            "主要平台包括HSV、腺病毒、痘苗病毒和呼肠孤病毒，基因工程可增强选择性、复制效率与免疫原性。",
+            "临床前与临床研究显示OV可诱导持久肿瘤消退，并与免疫检查点抑制剂及过继细胞疗法协同。",
+            "系统递送、抗病毒免疫与安全性优化仍是挑战，合成生物学与免疫调控有望加速转化。"
+          ],
+          "why_it_matters": "为合成生物学改造病毒载体提供机制与临床视角，指导溶瘤病毒与免疫疗法联用的理性设计，契合深圳生物医药转化方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43147257",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Secondary metabolites of Gordonia: from genome mining to biotechnological applications.",
+            "abstract": "Gordonia is a metabolically versatile genus of actinobacteria with substantial potential for specialized-metabolite biosynthesis and environmental biotechnology. Genome sequencing and comparative genomic analyses have revealed a large and diverse repertoire of biosynthetic gene clusters (BGCs), yet only a limited fraction of this predicted biosynthetic potential has been linked to chemically characterized metabolites. This review summarizes current knowledge of secondary metabolites produced by Gordonia, with emphasis on biosurfactants, carotenoids, steroids, polyketides, and peptide-related bioactive compounds, and examines the genomic basis of this metabolic diversity, including pan-genome resources, major BGC classes, and genome-mining strategies. Particular attention is given to approaches for activating cryptic BGCs, including OSMAC, co-cultivation, elicitation, heterologous expression, and synthetic biology. Finally, current limitations in genetic engineering, metabolite production, biosafety, and process development are discussed, and future directions for developing Gordonia as a platform for natural-product discovery and sustainable biomanufacturing are proposed.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43147257/",
+            "journal": "Archives of microbiology",
+            "authors": "Fan, Lu, Li, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1007/s00203-026-05347-x"
+          },
+          "score": 45,
+          "score_reason": "基因组挖掘与合成生物学应用",
+          "title_cn": "Gordonia 次级代谢产物：从基因组挖掘到生物技术应用",
+          "one_liner": "综述系统梳理 Gordonia 属次级代谢产物及其生物合成基因簇，并总结激活沉默基因簇的策略。",
+          "key_findings": [
+            "Gordonia 基因组含大量多样 BGC，但仅少数对应已鉴定的化合物",
+            "产物涵盖生物表面活性剂、类胡萝卜素、甾体、聚酮及肽类活性物",
+            "OSMAC、共培养、异源表达与合成生物学可用于激活沉默 BGC"
+          ],
+          "why_it_matters": "为天然产物挖掘提供新菌属资源与基因组挖掘路线，其沉默 BGC 激活策略可直接迁移至合成生物学底盘开发与绿色生物制造。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43146300",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Toxoplasma gondii-Derived Nanovesicles Enhance Anti-PD-1 Therapy in Preclinical Models of Oral Squamous Cell Carcinoma.",
+            "abstract": "PURPOSE: Oral squamous cell carcinoma (OSCC) often responds incompletely to programmed cell death protein 1 (PD-1) blockade, partly because of an immunosuppressive tumor microenvironment. We evaluated Toxoplasma gondii-derived nanovesicles (TgNVs) as a cell-free immunomodulatory adjunct to anti-PD-1 therapy in preclinical OSCC models.\nMETHODS: TgNVs were isolated from tachyzoite-conditioned medium and characterized. Short-term tolerability was evaluated in non-malignant cells and mice, while potential parasite replication was assessed in Vero cells. Immunostimulatory effects were investigated in macrophage-like and dendritic cell lines. Therapeutic efficacy was assessed in MOC-2 subcutaneous tumors and 4NQO-induced tongue tumors, including an anti-PD-1 combination regimen.\nRESULTS: TgNVs showed favorable short-term tolerability relative to live tachyzoites, without evidence of productive parasite replication under the tested conditions. TgNVs enhanced inflammatory activation in macrophage-like cells and co-stimulatory molecule expression in dendritic cells. Local TgNVs treatment reduced MOC-2 tumor weight by approximately 67.6% and delayed humane endpoint events. In the 4NQO model, combining TgNVs with anti-PD-1 produced the greatest reduction in tongue tumor burden and was associated with greater intratumoral CD8a-positive infiltration, antigen-presentation-associated signals, increased circulating CD8-positive T-cell frequency, and less regional lymph-node tumor involvement.\nCONCLUSION: These findings support further investigation of locally administered TgNVs as an adjunct to PD-1 blockade in OSCC. The observed immune changes provide mechanistic clues, but their causal roles and long-term safety remain to be established.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43146300/",
+            "journal": "International journal of nanomedicine",
+            "authors": "Zhao, Xuan, Jia, et al.",
+            "published": "2026-01-01",
+            "doi": "10.2147/IJN.S655577"
+          },
+          "score": 40,
+          "score_reason": "纳米囊泡增强免疫治疗，边缘相关",
+          "title_cn": "弓形虫来源纳米囊泡增强口腔鳞癌抗PD-1治疗",
+          "one_liner": "弓形虫来源纳米囊泡局部给药可增强抗PD-1疗效，在口腔鳞癌临床前模型中显著抑制肿瘤。",
+          "key_findings": [
+            "TgNVs短期耐受性优于活体速殖子，未检测到寄生虫复制。",
+            "TgNVs激活巨噬细胞炎症反应并上调树突状细胞共刺激分子。",
+            "联合抗PD-1在4NQO模型中肿瘤负荷降幅最大，瘤内CD8a浸润增加。"
+          ],
+          "why_it_matters": "为合成生物学改造微生物囊泡作为肿瘤免疫佐剂提供概念验证，可关注其工程化与安全性改造空间。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43149490",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Comparative efficacy of first-line panitumumab versus bevacizumab in RAS wild-type metastatic colorectal cancer with or without HER2 amplification: insights from the phase III PARADIGM trial biomarker analysis.",
+            "abstract": "BACKGROUND: In the Panitumumab and RAS, Diagnostically-useful Gene Mutation for mCRC (PARADIGM) trial (NCT02394795), overall survival (OS) was longer with first-line panitumumab than with bevacizumab plus chemotherapy in patients with rat sarcoma virus (RAS) wild-type metastatic colorectal cancer (mCRC). Human epidermal growth factor receptor 2 (HER2) amplification (amp) may predict resistance to anti-epidermal growth factor receptor (EGFR) therapies such as panitumumab. The PARADIGM biomarker study (NCT02394834) assessed the effect of HER2 amp on outcomes and evaluated whether incorporating HER2 amp into existing biomarkers provides additional value.\nPATIENTS AND METHODS: Pretreatment plasma cell-free DNA was analyzed using a custom sequencing panel. Efficacy was compared by HER2 amp status (HER2 amp-positive versus HER2 amp-negative) and in negative-selected patients [RAS/v-raf murine sarcoma viral oncogene homolog B (BRAF) wild-type, microsatellite stability/low microsatellite instability (MSI), and HER2 amp-negative, termed negative-selected] versus patients with ≥1 alteration/instability (RAS/BRAF mutation, high MSI, or HER2 amp-positive) in a panel of biomarkers.\nRESULTS: Among 733 patients, 32 (4%) were HER2 amp-positive. For panitumumab, OS was 23.0 months in the HER2 amp-positive group and 36.3 months in the HER2 amp-negative group [hazard ratio (HR) 1.57, 95% confidence interval (CI) 0.96-2.57]. For bevacizumab, OS was 26.7 months in the HER2 amp-positive group and 31.6 months in the HER2 amp-negative group (HR 1.41, 95% CI 0.79-2.52). In left-sided mCRC, median OS was 41.7 months with panitumumab versus 35.1 months with bevacizumab in negative-selected patients (HR 0.78, 95% CI 0.63-0.96) and 19.5 months versus 25.9 months in patients with genetic alterations/instabilities (HR 1.19, 95% CI 0.74-1.92). Shorter OS was observed in patients with HER2 amp than in those without HER2 amp regardless of treatment (24.6 versus 34.1 months, HR 1.50, 95% CI 1.03-2.19), consistent across the total population.\nCONCLUSIONS: The results suggest that HER2 amp is a negative prognostic factor in mCRC but its predictive value for first-line panitumumab benefit remains uncertain. Adding HER2 amp to a three-marker RAS/BRAF/MSI-negative selection panel did not alter identification of patients likely to benefit from anti-EGFR therapy, suggesting that this four-marker framework may preserve the patient population identified by the current guideline-based three-marker framework.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149490/",
+            "journal": "ESMO open",
+            "authors": "Oki, Kato, Muro, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1016/j.esmoop.2026.108656"
+          },
+          "score": 35,
+          "score_reason": "临床肿瘤生物标志物分析，弱相关",
+          "title_cn": "RAS野生型转移性结直肠癌中一线帕尼单抗与贝伐珠单抗的疗效比较（伴或不伴HER2扩增）：III期PARADIGM试验生物标志物分析",
+          "one_liner": "HER2扩增是mCRC不良预后因素，但不影响一线帕尼单抗的获益预测。",
+          "key_findings": [
+            "733例中HER2扩增仅4%；无论何种治疗，HER2扩增者OS更短（24.6 vs 34.1月，HR 1.50）。",
+            "左侧mCRC阴性筛选人群中，帕尼单抗OS优于贝伐珠单抗（41.7 vs 35.1月，HR 0.78）。",
+            "将HER2扩增加入RAS/BRAF/MSI三联标志物框架，未改变抗EGFR获益人群的识别。"
+          ],
+          "why_it_matters": "为mCRC精准用药标志物panel设计提供依据：HER2扩增目前仅作预后指标，无需纳入一线抗EGFR用药筛选；对液体活检panel开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43145115",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Adjuvanted Leishmania infantum extracellular vesicles induce protective immunity in experimental visceral leishmaniasis.",
+            "abstract": "The lack of an effective vaccine remains a critical barrier to controlling visceral leishmaniasis (VL), a lethal parasitic disease with expanding global incidence. Here, we evaluated extracellular vesicles (EVs) released by stationary-phase Leishmania infantum promastigotes as a biologically derived, cell-free vaccine platform when co-administered with the clinically relevant oil-in-water adjuvant Addavax. Parasite-derived EVs displayed characteristic physicochemical properties and contained a repertoire of immunologically relevant proteins, including GP63, KMP-11, heat shock proteins, and histones. In vitro, EV exposure promoted activation of bone marrow-derived dendritic cells, characterized by increased expression of co-stimulatory and antigen-presenting molecules together with cytokine production. Inhibition of actin-dependent uptake reduced these effects, supporting the contribution of EV internalization to dendritic cell activation. In vivo, immunization of BALB/c mice with adjuvanted EVs elicited antigen-specific humoral and cellular immune responses characterized by enhanced T-cell proliferation and increased frequencies of IFN-γ-producing CD4⁺ T cells, together with detectable IL-4 and IL-10 responses, consistent with a mixed Th1/Th2 profile with dominant Th1-associated cellular features. Following experimental challenge, vaccinated mice exhibited significantly reduced parasite burdens, particularly in the spleen, during acute and chronic infection, accompanied by preservation of tissue architecture. Collectively, these findings support the feasibility of adjuvanted L. infantum-derived EVs as a promising cell-free immunization strategy against VL.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43145115/",
+            "journal": "NPJ vaccines",
+            "authors": "Efstathiou, Agallou, Toubanaki, et al.",
+            "published": "2026-08-25",
+            "doi": "10.1038/s41541-026-01565-y"
+          },
+          "score": 35,
+          "score_reason": "寄生虫疫苗，与核心关注弱相关",
+          "title_cn": "佐剂化婴儿利什曼原虫胞外囊泡诱导实验性内脏利什曼病保护性免疫",
+          "one_liner": "婴儿利什曼原虫胞外囊泡联合Addavax佐剂可诱导小鼠产生Th1主导的混合免疫并显著降低脏器虫负荷。",
+          "key_findings": [
+            "EVs含GP63、KMP-11、热休克蛋白等免疫相关蛋白，可激活树突状细胞，且该激活依赖内吞。",
+            "免疫BALB/c小鼠诱导抗原特异性体液与细胞免疫，IFN-γ⁺CD4⁺T细胞增多，呈Th1主导的混合Th1/Th2应答。",
+            "攻毒后急性和慢性期脾脏虫负荷显著降低，组织架构得以保持。"
+          ],
+          "why_it_matters": "提供无细胞、生物来源的疫苗平台思路，对寄生虫疫苗与胞外囊泡佐剂设计有参考价值；但与合成生物学直接关联有限。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43148560",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.",
+            "abstract": "Immune checkpoint inhibitors have transformed treatment for advanced endometrial cancer (EC) patients with deficient mismatch repair (dMMR), yet responses remain heterogeneous. Here, we perform cell-free DNA (cfDNA) multi-omic profiling of genomic, epigenomic, and transcriptomic features to identify MMR molecular subtypes and immunotherapy response biomarkers in the PHAEDRA trial of single-agent durvalumab. We show that cfDNA analysis resolves MMR subtypes and the etiology of dMMR, with participants harboring hereditary or sporadic MMR mutations achieving 100% response, relative to 39% in those with methylated MLH1 (mMLH1). Baseline circulating tumor DNA detection is associated with inferior progression-free survival, while early on-treatment dynamics reflect long-term benefit. Among mMLH1 tumors, improved outcomes correlate with cfDNA-derived inferred transcriptional immune programs, with IFN-γ activity emerging as a candidate pathway associated with favorable outcomes. These findings highlight how tumor-intrinsic and immune features influence immunotherapy efficacy and the potential of cfDNA profiling to resolve these features. This study was registered at Australian Clinical Trials Registry (ACTRN12617000106336).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43148560/",
+            "journal": "Cell reports. Medicine",
+            "authors": "Matas, Arends, Wang, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1016/j.xcrm.2026.103200"
+          },
+          "score": 30,
+          "score_reason": "cfDNA多组学免疫治疗，弱相关",
+          "title_cn": "多组学 cfDNA 分析揭示 dMMR 晚期子宫内膜癌的分子分型与免疫治疗结局",
+          "one_liner": "cfDNA 多组学可区分 dMMR 分子亚型，并预测 durvalumab 免疫治疗反应。",
+          "key_findings": [
+            "cfDNA 可解析 MMR 亚型及 dMMR 病因：遗传或散发性突变者客观缓解率 100%，MLH1 甲基化者仅 39%。",
+            "基线 ctDNA 检出与更差无进展生存相关，治疗早期动态变化可反映长期获益。",
+            "在 MLH1 甲基化肿瘤中，cfDNA 推断的转录免疫程序（尤其 IFN-γ 活性）与更好结局相关。"
+          ],
+          "why_it_matters": "为 dMMR 子宫内膜癌免疫治疗提供无创分层工具，cfDNA 多组学有望指导患者筛选与疗效监测，与液体活检及免疫治疗方向高度契合。",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:387623bc4e207e0d",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+            "abstract": "Eli Lilly’s triple agonist retatrutide already looked better than its established shot Zepbound on a cross-trial basis. Data released Monday put this on an official footing. While Lilly is the biggest name in obesity and ...",
+            "url": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "减重药头对头胜出，重要",
+          "title_cn": "礼来三重激动剂retatrutide头对头击败Zepbound，肥胖药竞争再升级",
+          "one_liner": "礼来公布retatrutide头对头对比Zepbound的减重数据，官方证实其疗效更优。",
+          "key_findings": [
+            "retatrutide为三重激动剂，此前跨试验比较已显示优于Zepbound",
+            "本次头对头数据将优势从间接比较升级为正式证据",
+            "礼来为肥胖领域最大玩家，此举进一步巩固其管线地位"
+          ],
+          "why_it_matters": "多靶点激动剂正重塑减重药格局，头对头优效数据将影响临床选择与竞品定位，值得关注其机制与后续注册路径。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7b138180b1867396",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+            "abstract": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+            "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "三重激动剂头对头数据",
+          "title_cn": "礼来三激动剂retatrutide头对头试验减重优于Zepbound",
+          "one_liner": "礼来公布retatrutide在头对头试验中减重效果超过已上市的Zepbound。",
+          "key_findings": [
+            "retatrutide为下一代肥胖药物，属三重激动剂机制",
+            "头对头试验显示其减重幅度高于重磅药Zepbound",
+            "具体减重数据与安全性细节未在摘要中披露"
+          ],
+          "why_it_matters": "肥胖代谢药物迭代加速，三靶点激动剂若确证优效，将重塑减重药竞争格局，值得关注其机制与临床数据。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:e819c6f17d44e7fd",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+            "abstract": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+            "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "月度减重药进后期临床",
+          "title_cn": "礼来将每月一次减重药推进至后期临床试验",
+          "one_liner": "礼来把每月一次减重药推进至关键性后期研究，主打长效肥胖治疗。",
+          "key_findings": [
+            "礼来将每月一次减重药推进至关键性后期研究。",
+            "该药属于长效肥胖治疗方向，目标是延长给药间隔。",
+            "摘要未披露具体药物名称、适应症数据与试验设计。"
+          ],
+          "why_it_matters": "长效减重药可降低给药频率、提升依从性，是肥胖治疗竞争的新方向；对关注代谢疾病药物与给药系统的人有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:4d332e4c6a497128",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+            "abstract": "The American Society of Hematology published late-breaking abstracts on Monday ahead of its annual congress later this week in New Orleans. The abstracts included the first numbers from a Phase 3 trial of Lunsumio in ...",
+            "url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "ASH关键临床数据，重要",
+          "title_cn": "ASH26 前瞻：罗氏 Lunsumio 淋巴瘤 III 期获益平平；诺和诺德镰状细胞药物在疲劳终点受挫",
+          "one_liner": "ASH 年会前公布的重磅摘要显示，罗氏 Lunsumio 淋巴瘤 III 期获益有限，诺和诺德镰状细胞药物疲劳终点未达预期。",
+          "key_findings": [
+            "罗氏 Lunsumio 淋巴瘤 III 期首次披露数据，获益被评“不温不火”。",
+            "诺和诺德镰状细胞药物在疲劳相关终点表现不佳。",
+            "两项数据均来自 ASH 年会前发布的 late-breaking 摘要。"
+          ],
+          "why_it_matters": "双抗与基因编辑细胞疗法是血液瘤与遗传病热点；Lunsumio 疗效信号偏弱、诺和诺德疲劳终点受挫，提示需关注疗效与患者报告结局的平衡。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:958ee46309f9262d",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+            "abstract": "An experimental rare disease drug from Denali Therapeutics succeeded in a small open-label trial, the biotech said Monday morning, setting up a likely FDA submission next year. Denali said the program, known as zafinofusp alfa ...",
+            "url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "罕见病药加速审批，有价值",
+          "title_cn": "Denali罕见病药物I/II期试验成功，拟申请加速批准",
+          "one_liner": "Denali的zafinofusp alfa在小型开放标签I/II期试验中成功，计划明年向FDA提交上市申请。",
+          "key_findings": [
+            "zafinofusp alfa在小型开放标签I/II期试验中达到主要结果",
+            "公司计划寻求加速批准途径，预计明年向FDA提交申请",
+            "该药针对罕见病，具体适应症与疗效数据未在摘要中披露"
+          ],
+          "why_it_matters": "罕见病蛋白/酶替代类药物的加速批准路径，对关注递送平台与转化医学的合成生物学研究者有参考价值，可留意其技术平台与监管策略。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:cd4de4968aa9246a",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Lilly outlines big plans to beat pharma's patent cliff curse",
+            "abstract": "Eli Lilly’s weight loss drug windfall has catapulted the once-sleepy Indianapolis-based drugmaker into the ranks of the world’s most valuable companies. And it has no plans to slow down. On Monday, the company made its ...",
+            "url": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "礼来战略布局，药企动态",
+          "title_cn": "礼来公布应对专利悬崖的重大计划",
+          "one_liner": "礼来凭减肥药业绩跃升全球市值前列，并公布计划以避免专利到期冲击。",
+          "key_findings": [
+            "礼来减肥药带来巨额收入，使公司跻身全球市值最高药企之列。",
+            "公司周一公布重大计划，旨在应对专利悬崖风险。",
+            "摘要未披露具体药物、数据或适应症细节。"
+          ],
+          "why_it_matters": "礼来是减重与代谢药物领域的头部企业，其专利到期应对策略会影响GLP-1等靶点的竞争格局与后续管线布局，值得跟踪。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:d7220cfb894bd84d",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+            "abstract": "AbbVie, Halozyme enter immunology deal: AbbVie has signed a collaboration with Halozyme Therapeutics, an $11.3 billion San Diego biotech specializing in drug delivery. The two will work on subcutaneous therapies for ...",
+            "url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "艾伯维合作与罗氏获批",
+          "title_cn": "AbbVie 与 Halozyme 达成免疫学合作；Roche 狼疮项目获推进",
+          "one_liner": "AbbVie 与 Halozyme 合作开发免疫学皮下制剂，Roche 狼疮项目获放行。",
+          "key_findings": [
+            "AbbVie 与 Halozyme 达成合作，聚焦免疫学药物的皮下给药制剂开发。",
+            "Halozyme 为市值 113 亿美元的圣地亚哥给药技术公司。",
+            "Roche 的狼疮项目获监管放行，具体数据未披露。"
+          ],
+          "why_it_matters": "皮下给药与递送技术可提升抗体类药物依从性，对合成生物学改造的蛋白/抗体药物开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:6621d97b39e44377",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+            "abstract": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ...",
+            "url": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "FDA申报延迟，常规动态",
+          "title_cn": "AbbVie与Genmab推迟Epkinly淋巴瘤适应症FDA申报，拟重新审查注册数据",
+          "one_liner": "AbbVie与Genmab因监管反馈推迟Epkinly某血液肿瘤适应症的FDA申报，将重新审查注册数据。",
+          "key_findings": [
+            "两家公司推迟Epkinly在特定血液肿瘤的上市申报，需重新审查注册性数据。",
+            "推迟源于监管机构反馈，具体反馈内容未在摘要中披露。",
+            "Epkinly为CD3/CD20双特异性抗体，此次变动影响该适应症的美国上市时间表。"
+          ],
+          "why_it_matters": "双抗是实体瘤与血液瘤的热门模态，申报推迟提示注册数据或统计审查存在分歧，值得关注其对双抗开发与FDA沟通策略的启示。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:947433448d38ac9d",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿ä¸ªäººè´¦æ·è·¨çå ±æµå ¨é¢æ¯æè·¨çå°±å»è´­è¯ä½¿ç¨",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿ä¸ªäººè´¦æ·è·¨çå ±æµå ¨é¢æ¯æè·¨çå°±å»è´­è¯ä½¿ç¨ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿ä¸ªäººè´¦æ·è·¨çå ±æµå ¨é¢æ¯æè·¨çå°±å»è´­è¯ä½¿ç¨end--> æ¥æï¼2026-12-07 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->2026å¹´11æ28æ¥ï¼å½å®¶å»ä¿å±æ­£å¼å¨å ¨å½ä¸çº¿å»ä¿é±å 2.0è·¨çç»ç®åè½ãèå·¥å»ä¿ä¸ªäººè´¦æ·è·¨çå ±æµèµéå ¨é¢æ¯æè·¨çä½¿ç¨ï¼è¦çææçä»½ãææç»ç­¹å°åºãå»ä¿é±å 2.0å°±å»è´­è¯ä½¿ç¨åºæ¯è¿ä¸æ­¥æ©å¤§ãä¾å¦ï¼å¹¿ä¸çåä¿èå·¥å°å ¶ä¸ªäººè´¦æ·ä½é¢å ±æµç»æ¹åçåä¿è¿äº²å±åï¼è¢«å ±æµäººå»ä¿é±å ä¸­çé¢åº¦æ¢å¯ä»¥å¨æ¹åçä½¿ç¨ï¼ä¹å¯ä»¥å°æ¹åçä»¥å¤ççä»½ä½¿ç¨ï¼å«å ±æµäººæå¨çä»½å¹¿ä¸ï¼ï¼æ¢å¯ä»¥è·¨ççç ",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23608.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "跨省共济购药，民生政策有价值",
+          "title_cn": "医保个人账户跨省共济全面支持跨省就医购药使用",
+          "one_liner": "医保钱包2.0全国上线，职工医保个人账户资金可跨省共济并跨省购药就医。",
+          "key_findings": [
+            "2026年11月28日全国上线医保钱包2.0跨省结算功能，覆盖所有省份和统筹地区。",
+            "职工医保个人账户可共济给跨省近亲属，被共济额度可在全国任一省份使用。",
+            "跨省就医购药使用场景进一步扩大，支持跨省看诊购药。"
+          ],
+          "why_it_matters": "合成生物学产品多经医院或药店渠道触达患者，跨省医保结算打通将影响创新药械与诊断产品的异地可及性和商业化路径。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "nhsa:004e3ce0f5522924",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿èºçæ£è ç¨è¯æ°æ®",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿èºçæ£è ç¨è¯æ°æ® --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿èºçæ£è ç¨è¯æ°æ®end--> æ¥æï¼2026-12-08 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->æ¬æåºäºå½å®¶å»ä¿ä¿¡æ¯å¹³å°ç»ç®æ°æ®ï¼å¯¹2023-2025å¹´å ¨å½å»ä¿èºçæ£è ç¨è¯è´¹ç¨è¾é«çè¯åå¼å±åæãä¸ãæ»ä½ç¨è¯æ åµåä¿äººèºçæ£è ç¨è¯è´¹ç¨è¾é«ç20ä¸ªè¯åå å«19ä¸ªè¥¿è¯ã1ä¸ªä¸­æè¯ï¼è¥¿è¯æ¶µçé¶åè¯8ä¸ªãå ç«æ²»çè¯4ä¸ªãåçè¯2ä¸ªï¼ä¸­æè¯ä¸ºåº·è±ç¹æ³¨å°æ¶²ãè¯¦è§è¡¨1ãäºãä¸­æè¯ä½¿ç¨æ åµåä¿äººèºçæ£è ç¨è¯è´¹ç¨è¾å¤ç10ä¸ªä¸­æè¯è¯¦è§è¡¨2ãæ³¨ï¼è´¹ç¨å æ¯ä¸ºåè¯åè´¹ç¨å åä¿äººèºçæ£è ç¨è¯è´¹ç¨è¾å¤ç20ä¸ªè¯åæ»è´¹ç¨çæ¯ä¾ãè´¹ç¨å æ¯ä¸ºåè¯åè´¹",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/8/art_14_23613.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "医保肺癌用药数据，相关但常规",
+          "title_cn": "国家医保局：2023–2025年全国医保肺癌患者用药数据分析",
+          "one_liner": "国家医保局基于结算数据，分析2023–2025年肺癌患者费用较高的20个药品，其中西药19个、中成药1个。",
+          "key_findings": [
+            "费用较高的20个药品中，西药19个、中成药1个；西药含靶向药8个、免疫治疗药4个、化疗药2个。",
+            "中成药中费用较高的10个药品单独列出，康莱特注射液是唯一进入前20的中成药。",
+            "数据来源为国家医保信息平台结算数据，覆盖2023–2025年全国参保肺癌患者。"
+          ],
+          "why_it_matters": "该数据反映医保肺癌用药结构与靶向、免疫药的费用占比，可辅助判断肿瘤药市场格局与医保支付导向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:efd5ca6204de4a16",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿èºçæ£è å°±å»æ°æ®",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿èºçæ£è å°±å»æ°æ® --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿èºçæ£è å°±å»æ°æ®end--> æ¥æï¼2026-12-07 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->åºäºå½å®¶å»ä¿ä¿¡æ¯å¹³å°ç»ç®æ°æ®ï¼å¯¹2023-2025å¹´åä¿äººèºçæ£è æ°1è¾å¤çå»çæºææ¥è¯ãè·¨çå¼å°å°±å»ç­æ åµå¼å±åæãä¸ãå»çæºææ¥è¯æ åµ2023-2025å¹´ï¼åä¿äººèºçæ£è æ¥è¯äººæ°è¾å¤ç20å®¶å»çæºæï¼æ¥è¯æ»éå åçº§å»çæºæå ¨é¨æ¥è¯äººæ°ç30%ä»¥ä¸ï¼å ¶ä¸­ï¼æµæ±5å®¶ãä¸æµ·3å®¶ãå¹¿ä¸2å®¶ï¼æ²³åãé»é¾æ±ãå±±ä¸ãæ²³åãåäº¬ãåå·ãæ¹åãéè¥¿ãäºåãè¾½å®å1å®¶ãè¯¦è§è¡¨1ã2023-2025å¹´ï¼æ¥æ¶å¼å°å°±å»åä¿äººèºçæ£è æ°è¾å¤ç20å®¶å»çæºæä¸­ï¼ä¸æµ·7å®¶ã",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23610.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 50,
+          "score_reason": "医保肺癌就医数据，弱相关",
+          "title_cn": "国家医保局：2023-2025年参保肺癌患者就医数据分析",
+          "one_liner": "国家医保局基于结算数据发布2023-2025年参保肺癌患者就医分布分析，未涉及政策调整。",
+          "key_findings": [
+            "2023-2025年，肺癌患者接诊量前20家医疗机构占各级机构总接诊量30%以上",
+            "头部机构集中于浙江5家、上海3家、广东2家，多省各1家",
+            "跨省异地就医方面，上海接收异地肺癌患者最多，有7家机构进入前20"
+          ],
+          "why_it_matters": "该数据反映肺癌诊疗资源与跨省就医流向，对肿瘤相关检测、伴随诊断及合成生物学肿瘤产品的市场布局有参考价值，但本身不涉及监管变化。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:c2462eb4ade4bb40",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+            "abstract": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+            "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "英伟达开源模型，AI研究直接相关",
+          "title_cn": "NVIDIA 在 NeurIPS 发布开放模型，邀请各领域研究者二次开发",
+          "one_liner": "NVIDIA 于 NeurIPS 发布可自主拥有并适配的开放模型，供跨领域研究使用。",
+          "key_findings": [
+            "NVIDIA 在 NeurIPS 发布开放模型，研究者可拥有并改造",
+            "面向长期困扰各学科的问题，强调跨领域适配",
+            "会议在悉尼举行，并在亚特兰大设卫星活动"
+          ],
+          "why_it_matters": "开放权重模型可本地部署与微调，合成生物学团队可基于此构建菌株设计、蛋白语言模型等工具，降低对闭源 API 的依赖。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:e75108192c3c6041",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+            "abstract": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+            "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 58,
+          "score_reason": "特斯拉合并动向，智能汽车相关",
+          "title_cn": "SpaceX 与特斯拉放弃合并，双方对特斯拉估值存分歧",
+          "one_liner": "SpaceX 与特斯拉因对特斯拉估值无法达成一致，放弃合并计划。",
+          "key_findings": [
+            "马斯克认为合并“是个好主意”，但特斯拉股东可能不认同。",
+            "双方在特斯拉的估值上存在分歧，导致合并未能推进。"
+          ],
+          "why_it_matters": "与合成生物学研究方向无直接关联，仅反映马斯克旗下企业的资本运作动向，对科研与产业技术判断参考价值有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:c1c842cc283e6099",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+            "abstract": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+            "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "英伟达供应链本土化，间接相关",
+          "title_cn": "NVIDIA 供应商呼吁：美国制造业需要你",
+          "one_liner": "NVIDIA 供应商借其新闻平台发声，呼吁人才与产业界投身美国本土制造业。",
+          "key_findings": [
+            "NVIDIA 新闻室发布供应商观点，强调美国制造业对人才与产业参与的需求。",
+            "文中提及数字孪生仿真建厂、机器人与人工协同生产等先进制造场景。",
+            "内容为倡议性表态，未披露具体产品、投资金额或产能数据。"
+          ],
+          "why_it_matters": "合成生物学产业化高度依赖生物制造与自动化产线；美国制造业回流与数字孪生、机器人趋势，可能影响你在深圳评估中试放大与供应链布局。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:a68a39d9138ed2b1",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+            "abstract": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+            "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 40,
+          "score_reason": "AI音乐清理，弱相关",
+          "title_cn": "Tidal 清理 2900 万首无人问津的 AI 歌曲",
+          "one_liner": "Tidal 将下架 2900 万首 AI 生成歌曲，因其中 96% 从未被播放。",
+          "key_findings": [
+            "Tidal 每天新增约 8.5 万首 AI 歌曲，平台决定集中清理。",
+            "被清理的 2900 万首 AI 歌曲中，96% 从未获得一次播放。",
+            "此举反映流媒体平台开始治理 AI 生成内容泛滥问题。"
+          ],
+          "why_it_matters": "AI 生成内容正快速涌入内容平台，合成生物学研究者若涉及 AI 设计序列或数据，可关注平台治理与内容真实性标准的变化。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:dc7272d1db7cd543",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+            "abstract": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+            "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 35,
+          "score_reason": "游戏AI披露，边缘相关",
+          "title_cn": "Paradox 承认在《十字军之王3》中使用 AI 辅助写作，玩家起疑后披露",
+          "one_liner": "Paradox 承认《十字军之王3》部分文本由 AI 辅助撰写，玩家质疑后曝光。",
+          "key_findings": [
+            "玩家发现文本异常后，Paradox 承认使用 AI 辅助写作。",
+            "事件暴露 Steam 的 AI 披露规则执行不足。",
+            "争议聚焦游戏文本的 AI 参与度与透明度。"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但反映 AI 内容披露与合规趋势，可作 AI 治理与科研诚信的旁证参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:7875a8a5ee35ee7e",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+            "abstract": "The 2026 season delivered some good racing despite flawed technical regulations.",
+            "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 25,
+          "score_reason": "F1赛事，与关注领域无关",
+          "title_cn": "阿布扎比F1：无人驾驶赛车时代或将开启",
+          "one_liner": "2026赛季F1在阿布扎比收官，技术规则虽有缺陷但比赛精彩，无人驾驶赛车或成未来方向。",
+          "key_findings": [
+            "2026赛季F1在阿布扎比落幕，技术规则存在缺陷但比赛质量获认可。",
+            "报道暗示赛车运动正迈向无人驾驶，车手角色可能被技术取代。"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但无人驾驶与自动化技术趋势或可启发实验室自动化与生物设计自动化思路。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:c98e7f327d4c77ca",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "California orders wireless carriers to publish accurate signal strength maps",
+            "abstract": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "加州信号覆盖监管，弱相关",
+          "title_cn": "加州要求无线运营商公开准确的信号强度地图",
+          "one_liner": "加州要求运营商公开真实信号覆盖地图，AT&T、Verizon、T-Mobile 反对披露内部数据。",
+          "key_findings": [
+            "加州下令无线运营商发布准确信号强度地图",
+            "AT&T、Verizon、T-Mobile 希望内部覆盖数据保密",
+            "争议核心是运营商内部覆盖数据的公开"
+          ],
+          "why_it_matters": "与合成生物学研究方向无直接关联，仅反映数据透明与监管趋势，可作一般产业政策参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:f5c3680a92bd1dfd",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+            "abstract": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+            "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "地缘军事事件，无关领域",
+          "title_cn": "伊朗称在霍尔木兹海峡附近俘获一艘曾救援F-16飞行员的美军无人艇",
+          "one_liner": "伊朗称俘获一艘曾参与救援F-16飞行员的美军Saronic Corsair无人艇，并公布照片和视频。",
+          "key_findings": [
+            "伊朗公布搁浅的美军Saronic Corsair无人艇照片和视频",
+            "该无人艇此前曾参与救援一架F-16的飞行员",
+            "事件发生在霍尔木兹海峡附近，美伊双方说法存在分歧"
+          ],
+          "why_it_matters": "该事件涉及美军无人艇技术落入伊朗之手，可能带来军事技术外泄风险；但它与合成生物学研究方向关联较弱，仅可作为地缘科技动态参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:7fe443efb42b25a7",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+            "abstract": "“You always gotta make a choice, Miles, or the choice will make you.”",
+            "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-07",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "动画电影预告，完全无关",
+          "title_cn": "《蜘蛛侠：超越宇宙》首支预告发布",
+          "one_liner": "《蜘蛛侠：超越宇宙》首支预告片发布，延续迈尔斯面临抉择的主题。",
+          "key_findings": [
+            "Ars Technica 报道《蜘蛛侠：超越宇宙》首支预告片发布",
+            "预告片台词强调迈尔斯必须主动做出选择",
+            "该片为《蜘蛛侠：纵横宇宙》续作，影迷等待已久"
+          ],
+          "why_it_matters": "",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
