@@ -1,0 +1,1091 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:16:55.099889+08:00",
+  "fetched_ids": [
+    "pubmed:43151013",
+    "pubmed:43149143",
+    "pubmed:43140907",
+    "pubmed:43147690",
+    "pubmed:43140817",
+    "pubmed:43143668",
+    "pubmed:43153433",
+    "pubmed:43153094",
+    "pubmed:43152938",
+    "pubmed:43152930",
+    "pubmed:43152771",
+    "pubmed:43152644",
+    "pubmed:43152639",
+    "pubmed:43152456",
+    "pubmed:43150688",
+    "pubmed:43149910",
+    "pubmed:43151791",
+    "pubmed:43150689",
+    "pubmed:43150418",
+    "pubmed:43149766",
+    "pubmed:43149757",
+    "pubmed:43149754",
+    "pubmed:43149525",
+    "pubmed:43149490",
+    "pubmed:43149478",
+    "pubmed:43148603",
+    "pubmed:43148560",
+    "pubmed:43147296",
+    "pubmed:43147269",
+    "pubmed:43147257",
+    "pubmed:43146849",
+    "pubmed:43146558",
+    "pubmed:43146497",
+    "pubmed:43145236",
+    "pubmed:43151472",
+    "pubmed:43145832",
+    "pubmed:43145721",
+    "pubmed:43145113",
+    "pubmed:43144742",
+    "pubmed:43144741",
+    "pubmed:43144598",
+    "pubmed:43144597",
+    "pubmed:43143184",
+    "pubmed:43142738",
+    "pubmed:43142469",
+    "pubmed:43142358",
+    "pubmed:43142855",
+    "pubmed:43146300",
+    "pubmed:43153620",
+    "pubmed:43152850",
+    "pubmed:43150978",
+    "pubmed:43152102",
+    "pubmed:43145868",
+    "pubmed:43151518",
+    "pubmed:43151019",
+    "pubmed:43141624",
+    "pubmed:43141567",
+    "pubmed:43141332",
+    "pubmed:43140610",
+    "pubmed:43142013",
+    "pubmed:43150164",
+    "pubmed:43150162",
+    "pubmed:43145115",
+    "pubmed:43141944",
+    "pubmed:43153293",
+    "biorxiv:10.64898/2026.11.03.763968",
+    "biorxiv:10.64898/2026.12.02.770721",
+    "rss:e163cb6d6f7be916",
+    "rss:b1ca06f9f045dcfa",
+    "rss:d967d263d0ceaeac",
+    "rss:ddf06b3ca1480c3e",
+    "rss:1f0800456843c1a2",
+    "rss:6ae5efc8b1665f70",
+    "rss:f1b3a6d1b7c28dbc",
+    "rss:cd4de4968aa9246a",
+    "rss:152d51118d13056b",
+    "rss:d2fd280c42fc6ec4",
+    "rss:e93fffaa88e5b5fe",
+    "rss:7f1b19eebac012c3",
+    "rss:4d332e4c6a497128",
+    "rss:d7220cfb894bd84d",
+    "rss:958ee46309f9262d",
+    "rss:6621d97b39e44377",
+    "rss:387623bc4e207e0d",
+    "rss:1ec352eecc916a9f",
+    "rss:a27c7fb0ab29a768",
+    "rss:2779b703213ab26a",
+    "rss:7744e0e4ff675955",
+    "rss:2957d7a09215af77",
+    "rss:858401cd3415b5e2",
+    "rss:42eb079e9124d84d",
+    "rss:06d768ed076f24af",
+    "rss:6f0a19816658c462",
+    "rss:e819c6f17d44e7fd",
+    "rss:7b138180b1867396",
+    "rss:ffc0360df0b52538",
+    "ema:fdcc9b96e3fcd893",
+    "ema:e8475a7cf9f3410c",
+    "ema:85e7e4a9f54ffe3d",
+    "ema:b6dc5023fa1a5038",
+    "ema:681ff8dc55a961ec",
+    "ema:58e14fa92b1d885b",
+    "ema:fda51eba7d0213c2",
+    "ema:5932dfc8f2e46892",
+    "ema:9ac360af1a1ccc60",
+    "ema:69e32d2362a433f0",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "pbc:27585c75bd907191",
+    "pbc:836a3736a95e15a1",
+    "pbc:48521fe439092c06",
+    "pbc:b118f58bb380e374",
+    "pbc:57f099da2140f00d",
+    "pbc:7d4d3700236e4423",
+    "pbc:a793020af84b25cf",
+    "nhsa:004e3ce0f5522924",
+    "nhsa:efd5ca6204de4a16",
+    "nhsa:947433448d38ac9d",
+    "nhsa:bc04d9c660752ee8",
+    "nhsa:6e56d93ae1df1d92",
+    "nhsa:b4ecb6bd9b49b16f",
+    "nhsa:0809437b667287ff",
+    "nhsa:57308ffa7f12b28a",
+    "nhsa:3b0a9b7ee88d4e43",
+    "nhsa:d795ef3a16a8cd20",
+    "rss:87fce9454cc611f5",
+    "rss:0fa0ab410cdf5f7e",
+    "rss:2c296e290319fadd",
+    "rss:870ba9272c2fa823",
+    "rss:36c9e1ec4903dcc8",
+    "rss:cb0c8bb2fd225cee",
+    "rss:76e8e51788c3b3ad",
+    "rss:a0f109730caad378",
+    "rss:34afae1a207510bd",
+    "rss:676fa2e45a4f54ce",
+    "rss:e0cb1f552c0da023",
+    "rss:67196461e34d17f1",
+    "rss:957ec146a54a1e6a",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:948e5cbd8be00c0c",
+    "rss:5d2eb708222dfe77",
+    "rss:454af483986caafd",
+    "rss:b0558878cc433ef8",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:0d4c870c73bc859a",
+    "rss:2442d19b76b03172",
+    "rss:e172e7165ae2dcb8",
+    "rss:ac6795b4d2fac014",
+    "rss:09b9f95c95bb5467",
+    "rss:1d5c0497dc68f5a2",
+    "rss:938821b517a0d36a",
+    "rss:70dd1646e3e29d2f",
+    "rss:05b41f8bb0e080d9",
+    "rss:c98e7f327d4c77ca"
+  ],
+  "stats": {
+    "fetched": 170,
+    "new_items": 55,
+    "kept": 34,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43149754",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "De novo design of RNA and nucleoprotein complexes.",
+            "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149754/",
+            "journal": "Nature methods",
+            "authors": "Favor, Quijano, Chernova, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1038/s41592-026-03340-2"
+          },
+          "score": 88,
+          "score_reason": "RNA与核蛋白复合物从头设计，重大突破",
+          "title_cn": "RNA与核蛋白复合物的从头设计",
+          "one_liner": "RFDpoly扩散框架实现RNA、DNA与蛋白的通用从头设计，并实验验证了全新RNA折叠与蛋白-核酸组装体。",
+          "key_findings": [
+            "开发RFDpoly生成式扩散框架，可从头设计RNA、DNA和蛋白质三类生物聚合物",
+            "设计出具有全新折叠的RNA结构，经SHAPE-seq化学足迹与电镜实验验证",
+            "设计蛋白-核酸组装体，其中一个晶体结构与设计模型几乎一致"
+          ],
+          "why_it_matters": "将蛋白质从头设计范式拓展至RNA与核蛋白复合物，为合成生物学中RNA器件、核酸支架与人工核蛋白机器的结构设计提供可编程路径。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43150689",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Optimized RNA trans-splicing AAV delivery enables in vivo prime editing for Duchenne muscular dystrophy.",
+            "abstract": "Adeno-associated virus (AAV)-mediated delivery of prime editors (PEs) holds promise for therapeutic genome editing. However, PE-mediated in vivo applications are limited by the restricted packaging capacity of AAV vectors. Here, we established an optimized RNA trans-splicing AAV system (tsAAV-OptiPE) by systematic evaluation of vector architecture, pegRNA (prime editing guide RNA) design, and PE protein components. Intramuscular delivery of the tsAAV-OptiPE system achieved approximately 13% prime editing efficiency in mouse skeletal muscle in vivo. To evaluate this platform in vivo, we generated a humanized mouse model of Duchenne muscular dystrophy (DMD) harboring a deletion of exon 52 in the DMD. Targeting the exon 51 splice donor achieved an on-target editing frequency of 5.3%, and induced 17% exon 51 skipping, thereby restoring the disrupted DMD open reading frame and resulting in dystrophin expression in 24% of myofibers in treated muscles. No detectable editing was observed at the predicted off-target sites examined. Together, these findings demonstrate that the tsAAV-OptiPE platform can overcome AAV packaging constraints and enable therapeutic genome editing in vivo, highlighting its potential for the treatment of DMD and other monogenic diseases.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43150689/",
+            "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+            "authors": "Gil, Park, Lee, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1016/j.ymthe.2026.12.004"
+          },
+          "score": 82,
+          "score_reason": "AAV递送先导编辑体内治疗DMD，重要进展",
+          "title_cn": "优化的RNA反式剪接AAV递送实现杜氏肌营养不良症的体内先导编辑",
+          "one_liner": "tsAAV-OptiPE系统突破AAV包装限制，在小鼠体内实现约13%的先导编辑效率并部分恢复抗肌萎缩蛋白表达。",
+          "key_findings": [
+            "系统优化载体架构、pegRNA设计与PE蛋白组分，建立tsAAV-OptiPE反式剪接递送系统",
+            "小鼠骨骼肌注射实现约13%先导编辑效率，人源化DMD小鼠中靶编辑5.3%、外显子51跳跃17%",
+            "治疗肌肉中24%肌纤维恢复抗肌萎缩蛋白表达，预测脱靶位点未检出编辑"
+          ],
+          "why_it_matters": "为AAV容量受限的体内先导编辑提供可行方案，直接指向DMD等单基因病的体内基因治疗，对递送系统与疾病模型研究有参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43149757",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing.",
+            "abstract": "N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m6A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m6A editor dCas13b-FTO-818 that achieves site-specific demethylation of m6A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m6A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m6A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m6A biology and potentially advancing epitranscriptomic biotechnology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149757/",
+            "journal": "Nature methods",
+            "authors": "Wang, Teng, Bao, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1038/s41592-026-03365-7"
+          },
+          "score": 80,
+          "score_reason": "定向进化m6A擦除器实现位点编辑",
+          "title_cn": "定向进化改造 m6A 去甲基化酶，实现位点选择性表观转录组编辑",
+          "one_liner": "通过荧光定向进化平台获得催化效率提升13倍的 FTO-818，并构建 dCas13b-FTO-818 实现位点特异性 m6A 去甲基化。",
+          "key_findings": [
+            "建立荧光定向进化平台，可快速筛选高活性 m6A 去甲基化酶",
+            "进化体 FTO-818 催化效率较野生型 FTO 提高13倍，体外与细胞内去甲基化均增强",
+            "dCas13b-FTO-818 对单条 mRNA 和 lncRNA 实现更高效的位点特异 m6A 去除，并显著影响 RNA 稳定性与可变剪接"
+          ],
+          "why_it_matters": "为 m6A 功能研究与表观转录组编辑提供高效工具，可直接用于 RNA 稳定性、剪接机制研究及合成生物学中的 RNA 调控元件设计。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43153433",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Strand-specific nicking enhances the efficiency of single-nick prime editing.",
+            "abstract": "Prime editing holds great clinical and research promise, yet its utility is often limited by variable editing efficiency and the risk of unintended indel formation. Existing strategies such as PE3 and PE5 enhance efficiency by nicking the unedited strand but may introduce double-strand breaks and increase indel frequencies. To address this trade-off, we developed a Nicking-edited-strand Prime Editing (Ne-PE) strategy, in which an additional guide RNA (negRNA) directs the Cas9 nickase (nCas9) to introduce a nick on the edited strand downstream of the pegRNA/nCas9 nick. Ne-PE can improve prime editing efficiency compared with PE2 or PE4max across multiple cell lines in a locus-dependent manner, particularly for targeted deletions. Collectively, Ne‑PE represents a novel strategy to enhance prime‑editing performance with favorable specificity in the limited off‑target sites examined.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43153433/",
+            "journal": "PloS one",
+            "authors": "Li, Zhao, Ou, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1371/journal.pone.0363918"
+          },
+          "score": 78,
+          "score_reason": "先导编辑新策略提升效率，直接相关",
+          "title_cn": "链特异性切口增强单切口先导编辑效率",
+          "one_liner": "Ne-PE 在编辑链下游加切口，提升先导编辑效率且降低 indel 风险。",
+          "key_findings": [
+            "Ne-PE 用额外 gRNA 引导 nCas9 在编辑链 pegRNA 切口下游引入切口。",
+            "在多种细胞系中效率优于 PE2/PE4max，呈位点依赖性，对靶向缺失尤明显。",
+            "在有限脱靶位点检测中特异性良好，避免 PE3/PE5 双链断裂与 indel 风险。"
+          ],
+          "why_it_matters": "先导编辑效率与 indel 风险是基因编辑治疗落地关键；Ne-PE 提供更安全的增效策略，对合成生物学底盘改造与基因治疗设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43151518",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential.",
+            "abstract": "CRISPR-based technologies have become central to functional cancer genomics, tumor modeling, and immune-cell engineering, yet delivery, tumor heterogeneity, and safety still constrain their therapeutic impact. We integrate seven connected themes: advanced CRISPR platforms; biological and translational delivery barriers; viral, nonviral and responsive delivery systems; CRISPR-generated tumor models; functional screening; immunotherapy and clinical development; and realistic future applications. we aimed in our review to use a decision-oriented framework linking the biological question to the editor, cargo, delivery route, model, and validation standard. Base and prime editors reduce dependence on double-strand breaks but introduce editing window, bystander, and payload constraints. CRISPRi/a, epigenome editing and Cas13 provide reversible or non-mutational control, whereas CRISPR-associated transposases offer large cargo insertion but remain preclinical. For in vivo oncology, the dominant bottleneck is not nuclease activity but adequate, cell-specific cytosolic delivery across vascular, stromal, and endosomal barriers. Transient lipid nanoparticle or ribonucleoprotein systems currently offer the most favorable safety-persistence balance, although extrahepatic targeting and tumor penetration remain unresolved. CRISPR models and screens provide causal resolution unavailable from sequencing alone, but require physiological microenvironments and prospective clinical validation. In immunotherapy, multiplex editing enables more uniform, exhaustion-resistant, and potentially allogeneic products, while increasing genomic and manufacturing complexity. Over the next five to ten years, focused functional precision oncology, improved ex vivo immune-cell products and tissue-targeted transient editing are more realistic than autonomous systemic tumor editing. Progress will depend on integrated delivery engineering, orthogonal genomic safety testing, standardized manufacturing and outcome-linked validation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43151518/",
+            "journal": "Frontiers in oncology",
+            "authors": "Alayoubi, Khawaji, Qarmali, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fonc.2026.1905881"
+          },
+          "score": 78,
+          "score_reason": "CRISPR肿瘤综述，编辑与递送并重",
+          "title_cn": "CRISPR-Cas9 在肿瘤学中的应用：从基因编辑到临床潜力",
+          "one_liner": "综述指出肿瘤 CRISPR 治疗的核心瓶颈是细胞特异性递送而非核酸酶活性，未来5-10年更现实的是离体免疫细胞编辑与组织靶向瞬时编辑。",
+          "key_findings": [
+            "碱基/先导编辑减少双链断裂依赖，但受编辑窗口、旁观者效应与载荷限制",
+            "体内肿瘤编辑的主要障碍是跨血管、基质与内体的细胞特异性胞质递送",
+            "LNP 或 RNP 瞬时递送目前安全性-持续性平衡最佳，但肝外靶向与肿瘤穿透未解决"
+          ],
+          "why_it_matters": "为合成生物学背景研究者提供决策框架：选编辑器、载荷与递送路线时，应优先解决递送工程与正交安全性验证，而非仅优化切割效率。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43152930",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineered probiotics as living drug carriers: advances in biohybrid therapeutic platforms.",
+            "abstract": "Engineered probiotics are being developed as living drug carriers to address limitations of conventional delivery: poor access to hypoxic and mucosal sites, systemic off-target exposure, and the absence of feedback control. This review examines probiotic-based biohybrid platforms for targeted and controlled delivery. Chassis strains including Escherichia coli Nissle 1917, Lactococcus lactis and Lactobacillus species are biocompatible and genetically tractable, and synthetic biology has been used to equip them with sensors that detect disease signals and circuits that release cytokines, enzymes, antigens or metabolic regulators in response. Combining these approaches with bacterial ghosts, outer membrane vesicles and nanoparticles has been reported to improve targeting, cargo stability and release kinetics. Applications span cancer therapy, inflammatory bowel disease, vaccine delivery, metabolic disorders and neurological disease, and the principal design constraints are common to all of them: host-microbe interaction, immunogenicity, biosafety, genetic stability under prolonged expression, and reproducible manufacture at scale. CRISPR-based genome engineering, logic-gated circuits and stimuli-responsive coatings are being investigated as routes to finer therapeutic control. The evidence base, however, is almost entirely in vitro and animal work: no engineered probiotic is approved by any authority, and clinical experience is confined to a small number of early-phase trials, chiefly in inborn errors of metabolism. Clinical value therefore remains to be established in adequately powered, controlled human trials.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43152930/",
+            "journal": "Archives of microbiology",
+            "authors": "Khan, Joshi, Namdeo, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1007/s00203-026-05311-9"
+          },
+          "score": 72,
+          "score_reason": "工程益生菌活体药物综述，合成生物学应用",
+          "title_cn": "工程化益生菌作为活体药物载体：生物杂合治疗平台的进展",
+          "one_liner": "综述工程益生菌作为活体药物载体的设计策略与应用，但临床证据仍限于早期试验。",
+          "key_findings": [
+            "常用底盘为EcN、乳酸乳球菌和乳杆菌，可整合疾病信号传感器与响应释放回路。",
+            "结合细菌影、外膜囊泡和纳米颗粒可提升靶向性、载荷稳定性与释放动力学。",
+            "主要瓶颈为宿主-微生物互作、免疫原性、生物安全、长期表达遗传稳定性与规模化制造。"
+          ],
+          "why_it_matters": "为合成生物学提供活体递送底盘与逻辑门电路设计思路，但尚无获批产品，需关注临床转化与生物安全约束。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43152102",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Orthogonal esterase-mediated uncaging enables genetically controlled intracellular release of C5 isoprenoid precursors.",
+            "abstract": "Isopentenyl pyrophosphate (IPP) and dimethylallyl pyrophosphate (DMAPP) are the universal five-carbon (C5) precursors of isoprenoid biosynthesis and are produced by the mevalonate (MVA) pathway in mammalian cells. Their charged pyrophosphates make them cell-impermeant and existing ester-masked analogs rely on endogenous esterases for intracellular release. Here, we developed 1-methylcyclopropyl (CM)-masked IPP and DMAPP analogs that place intracellular C5 precursor release under the control of an orthogonal esterase. The CM-masked analogs were efficiently uncaged by porcine liver esterase (PLE) and Bacillus subtilis esterase (BS2) in cell-free assays but remained largely resistant to hydrolysis by endogenous esterases in mammalian cell lysates. Although both PLE and BS2 activated a CM-masked fluorogenic reporter in mammalian cells, only cytosolic BS2 enabled the CM-masked IPP to restore cell viability under MVA pathway inhibition. Furthermore, we show that a CM-masked alkynyl DMAPP analog showed BS2-dependent fluorescent labeling by click chemistry, consistent with metabolic incorporation of the released precursor. Overall, these results establish a genetically encoded strategy for controlling access to C5 isoprenoid metabolism in defined cell populations and provide a framework for cell-selective investigations of protein prenylation and other isoprenoid-dependent processes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43152102/",
+            "journal": "RSC chemical biology",
+            "authors": "Afolabi-Balogun, West, Phillips, et al.",
+            "published": "2026-11-30",
+            "doi": "10.1039/d6cb00251j"
+          },
+          "score": 72,
+          "score_reason": "正交酯酶控制前体释放，合成生物学工具",
+          "title_cn": "正交酯酶介导的脱保护实现C5类异戊二烯前体的遗传控制型胞内释放",
+          "one_liner": "用CM掩蔽的IPP/DMAPP类似物，借助正交酯酶BS2在胞内可控释放C5前体。",
+          "key_findings": [
+            "CM掩蔽的IPP/DMAPP可被PLE与BS2高效脱保护，但对哺乳动物细胞裂解液内源酯酶抗性较强。",
+            "仅胞质定位的BS2能使CM-IPP在MVA通路受抑时恢复细胞活力。",
+            "CM掩蔽的炔基DMAPP经BS2释放后可通过点击化学实现荧光标记，证实代谢掺入。"
+          ],
+          "why_it_matters": "为合成生物学提供基因编码的代谢前体释放开关，可细胞选择性研究类异戊二烯代谢与蛋白异戊二烯化，拓展正交调控工具。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43152456",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Prime editing of the FTO promoter remodels m6A-associated transcript stability and enhances adipogenic programming in cattle.",
+            "abstract": "Precise regulation of adipose deposition is essential for metabolic homeostasis and economically relevant traits in livestock. The fat mass and obesity-associated protein (FTO) is a key N6-methyladenosine (m6A) demethylase involved in adipogenesis and energy metabolism but the cis-regulatory mechanisms controlling FTO transcription in cattle remain unclear. Here, we identified a conserved CUX1-binding element in the FTO promoter that functions as a transcriptional repressor in bovine fibro-adipogenic progenitors (FAPs). Disruption of this motif increased endogenous FTO expression and enhanced adipogenic differentiation in vitro. Using an epiPE3 system, we precisely edited the CUX1-binding site to generate FTO-proΔR cattle without exogenous DNA integration. FAPs isolated from FTO-proΔR cattle showed elevated FTO expression, reduced global m6A methylation, and enhanced adipogenic capacity. Integrated MeRIP-seq and RNA-seq analyses indicated that FTO-mediated m6A demethylation preferentially stabilized adipogenic transcripts, particularly ZBTB7C and ZBTB16, by attenuating YTHDF2-dependent mRNA decay. During the observation period, FTO-proΔR cattle exhibited higher early growth-related measurements and altered circulating metabolic indices, including increased lipid-related parameters, without overt abnormalities in routine health assessments. Together, these findings define a CUX1-FTO-m6A regulatory axis involved in bovine adipogenesis programming and support promoter-targeted precision editing as a promising strategy for trait improvement in large animals.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43152456/",
+            "journal": "The FEBS journal",
+            "authors": "Hao, Si, Pei, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1111/febs.70768"
+          },
+          "score": 70,
+          "score_reason": "先导编辑调控FTO启动子，技术应用范例",
+          "title_cn": "精准编辑牛 FTO 启动子重塑 m6A 相关转录本稳定性并增强成脂编程",
+          "one_liner": "用 epiPE3 无外源 DNA 编辑牛 FTO 启动子 CUX1 位点，提升 FTO 表达、降低 m6A 并增强成脂。",
+          "key_findings": [
+            "鉴定 FTO 启动子保守 CUX1 结合元件，作为牛 FAPs 中的转录抑制位点。",
+            "epiPE3 精准编辑该位点获得 FTO-proΔR 牛，FTO 升高、整体 m6A 降低、成脂能力增强。",
+            "MeRIP-seq 与 RNA-seq 显示 FTO 通过减弱 YTHDF2 依赖降解稳定 ZBTB7C、ZBTB16 等成脂转录本。"
+          ],
+          "why_it_matters": "为大型动物性状改良提供启动子精准编辑策略，并揭示 CUX1-FTO-m6A 轴；对做 CRISPR 编辑与表观转录组调控的合成生物学研究有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.11.03.763968",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+            "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), four newer FMs, CellOracle, supervised perturbation models and task-matched simple baselines on public data, from Perturb-seq screens of cell lines and primary T cells to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under an analysis plan fixed before the new results. FMs helped most when labels were transferred across species: Nicheformer reached 0.98 accuracy from human to mouse lung, above every baseline (at most 0.94), and fine-tuned Geneformer V2 reached macro-F1 0.88 from mouse to human, against at most 0.74. In K562, zero-shot perturbations captured the direction of real responses (up to 76% of perturbations), Geneformer V2 tracked CRISPRa effect sizes with its overexpression protocol (rho = 0.30), and its networks recovered tumour differential expression better than co-expression. Within a species, FM embeddings did not exceed principal components. In silico deletions followed target expression and, across seven screens with replicate-level ground truth, met the predefined criterion in none of 81 tests, although in K562 and RPE1 the measured effects replicated between libraries. In contrast, the gene vectors of seven of eight FMs, including three newer models, added to expression features, predicted which knockdowns have large effects in an independent genome-wide K562 screen (rho between 0.34 and 0.44, against 0.26 with expression alone). We release the benchmark and its checks as the fmaudit package.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.11.03.763968v1",
+            "journal": "bioRxiv · bioinformatics",
+            "authors": "Cupaioli, F. A.,  Merelli, I.",
+            "published": "NA",
+            "doi": "10.64898/2026.11.03.763968"
+          },
+          "score": 70,
+          "score_reason": "单细胞基础模型基准，方法学有参考价值",
+          "title_cn": "单细胞基础模型在何处真正有用：注释、计算扰动与基因调控推断的公共数据基准评测",
+          "one_liner": "跨物种注释与零样本扰动方向预测中基础模型优于基线，但同物种内未超主成分分析。",
+          "key_findings": [
+            "跨物种标签迁移优势明显：Nicheformer 人→鼠肺达 0.98 准确率，优于所有基线（≤0.94）。",
+            "K562 零样本扰动可捕捉至多 76% 扰动方向，Geneformer V2 网络优于共表达推断差异表达。",
+            "81 项计算删除测试无一达预设标准；但 8 个模型中 7 个基因向量可提升敲低效应预测。"
+          ],
+          "why_it_matters": "为合成生物学中跨物种细胞注释与扰动筛选提供选型依据，避免在同物种任务上误用高成本基础模型。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43152639",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Development of a strain-adapted CRISPR/nCas9 genome editing tool for Lactobacillus gasseri VB247.",
+            "abstract": "Lactobacillus gasseri, a key commensal bacterium for vaginal microecological homeostasis, holds potential as a live biotherapeutic chassis, but lacks efficient genetic tools and biocontainment strategies for engineering applications. We optimized the competent cell preparation conditions, electric field strength, and recovery time of the patented strain L. gasseri VB247; constructed an 11-member constitutive promoter library; and used promoter engineering to assemble and fine-tune key genetic elements. The refined CRISPR/nCas9 system targeted four auxotrophy-related genes (glnA, glmS, thyA, and alr), generating strains rendered auxotrophic through enzyme inactivation. L. gasseri VB247 exhibited intrinsic antimicrobial activity, supporting its potential as a live biotherapeutic chassis. Optimized electroporation conditions increased the transformation efficiency to 3.9 × 10⁴ CFU/μg DNA. Excessively high nCas9 promoter activity suppressed the editing efficiency of the CRISPR/nCas9 system, and sgRNA promoter strength correlated positively with editing efficiency. No transformants were detected after plating when a plasmid encoding Cas9 (instead of nCas9) was electroporated into L. gasseri VB247. Growth curve confirmed the successful construction of all four auxotrophic strains. This study reports the first highly efficient genome editing system in L. gasseri via promoter engineering, achieving a record efficiency of 83.3%. The genetic operating system and efficient CRISPR/nCas9 gene editing tool deployed in L. gasseri VB247 expand Lactobacillus engineering and provide a methodological foundation for model-oriented non-model strain modification. The engineered auxotrophy-based kill-switch module functions as an effective genetic biocontainment strategy, providing reliable technical support and biosafety assurance for the further application of recombinant L. gasseri as a clinically applicable live biotherapeutic.IMPORTANCEThis study focuses on Lactobacillus gasseri VB247, a key commensal bacterium maintaining vaginal microecological homeostasis. Addressing the technical bottlenecks of inefficient genetic manipulation and lack of biocontainment strategies, we established the first highly efficient CRISPR/nCas9 genome editing system via promoter engineering, achieving a transformation efficiency of 3.9 × 10⁴ CFU/μg DNA and a gene editing efficiency of 83.3%-the highest reported to date in L. gasseri. Four auxotrophic strains were successfully constructed with an auxotrophy-based kill-switch module as a biosafety strategy. This work breaks through the technical barriers to engineering L. gasseri as a live biotherapeutic chassis, providing critical technical support and biosafety assurance for the clinical translation of Lactobacillus-based live biotherapeutics, with significant implications for microbial synthetic biology, female reproductive tract microbiome regulation, and live biotherapeutic development.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43152639/",
+            "journal": "Applied and environmental microbiology",
+            "authors": "Liang, Yang, Zhang",
+            "published": "2026-12-08",
+            "doi": "10.1128/aem.00919-26"
+          },
+          "score": 68,
+          "score_reason": "乳酸菌CRISPR编辑工具开发，有参考价值",
+          "title_cn": "菌株适配的CRISPR/nCas9基因组编辑工具在格氏乳杆菌VB247中的开发",
+          "one_liner": "通过启动子工程在格氏乳杆菌VB247中建立首个高效CRISPR/nCas9编辑系统，效率达83.3%。",
+          "key_findings": [
+            "优化电转化条件，转化效率提升至3.9×10⁴ CFU/μg DNA，并构建11成员组成型启动子库。",
+            "nCas9启动子过强会抑制编辑效率，sgRNA启动子强度与编辑效率正相关；Cas9无法获得转化子。",
+            "靶向glnA、glmS、thyA、alr构建四株营养缺陷型菌株，作为基于营养缺陷的kill-switch生物防护模块。"
+          ],
+          "why_it_matters": "为活体生物治疗用乳杆菌底盘提供高效编辑工具与生物安全防护策略，对合成生物学改造非模式菌株及阴道微生态调控有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43149766",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres.",
+            "abstract": "Despite rapid advances in new-to-nature biocatalysis, trimolecular enzymatic reactions generating previously inaccessible molecular entities, particularly those bearing well-defined, congested stereochemical dyads, remain exceedingly rare. Here we report a diastereo- and enantioselective photobiocatalytic three-component radical coupling enabled by cooperative catalysis employing an evolved pyridoxal biocatalyst and a transition-metal photosensitizer. Directed evolution using high-throughput photobiocatalysis furnished two threonine aldolase variants, enabling the stereoselective assembly of contiguous tri- and tetrasubstituted stereocentres as well as vicinal tetrasubstituted stereocentres, a long-standing challenge in stereoselective radical chemistry and asymmetric catalysis. Furthermore, we transformed α-iodoesters, α-iodoamides, α-iodoketones and α-iodonitriles into structurally diverse, densely substituted non-canonical amino-acid derivatives via C-H functionalization with excellent stereocontrol. Leveraging the broad substrate compatibility of engineered pyridoxal biocatalysts, we achieved combinatorial biocatalysis by simultaneously varying all three coupling partners, delivering products with a 98% success rate. Collectively, this diversity-generating multicomponent photobiocatalytic radical coupling afforded a powerful strategy for addressing long-standing challenges in asymmetric catalysis while enabling access to valuable stereochemically complex small molecules for medicinal chemistry.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149766/",
+            "journal": "Nature chemistry",
+            "authors": "Hu, Zheng, Mai, et al.",
+            "published": "2026-12-07",
+            "doi": "10.1038/s41557-026-02279-3"
+          },
+          "score": 65,
+          "score_reason": "定向进化光生物催化三组分偶联",
+          "title_cn": "光生物催化三组分自由基偶联实现拥挤连续立体中心的不对称组装",
+          "one_liner": "进化吡哆醛生物催化剂与光敏剂协同，实现三组分自由基偶联，构建拥挤连续立体中心。",
+          "key_findings": [
+            "定向进化获得两个苏氨酸醛缩酶变体，可立体选择性构建连续三/四取代及邻位四取代立体中心。",
+            "α-碘代酯、酰胺、酮、腈经C-H官能化转化为高密度取代的非天然氨基酸衍生物。",
+            "三组分同时变化进行组合生物催化，产物成功率达98%。"
+          ],
+          "why_it_matters": "为合成生物学提供多组分光酶催化平台，可高效构建药物化学中难以获得的手性复杂分子，拓展非天然氨基酸与酶工程应用。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43150688",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Tcap c.244C>T knock-in mice reveal stiffness defects and enable MyoAAV 2A-Tcap therapy for LGMDR7.",
+            "abstract": "Limb-girdle muscular dystrophy R7 (LGMDR7), caused by mutations in the telethonin (TCAP) gene, is a progressive and currently untreatable muscle-wasting disorder. Here, we established a novel LGMDR7 mouse model carrying a patient-identical mutation and evaluated the therapeutic potential of a muscle-directed adeno-associated virus (MyoAAV 2A)-mediated codon-optimized Tcap gene replacement. Using cytosine base editing, we generated mice carrying the pathogenic Tcap c.244C>T mutation; these mice recapitulated hallmark disease features, including centralized nuclei, elevated serum creatine kinase (CK) levels, reduced grip strength, and treadmill endurance. Mechanistically, we demonstrate that this functional impairment stems from compromised sarcomeric integrity, as mutant muscle fibers exhibit reduced isometric tension and series stiffness without alterations in cross-bridge cycling kinetics. Systemic delivery of MyoAAV 2A encoding a codon-optimized Tcap transgene under the control of a muscle-specific promoter to adult mutant mice restored telethonin expression in skeletal and cardiac muscle. This treatment significantly reduced CK levels, improved muscle histology, restored isometric tension and series stiffness, and rescued grip strength and treadmill endurance. Together, these findings establish a faithful LGMDR7 preclinical model and support MyoAAV 2A-mediated Tcap gene replacement as a promising therapeutic strategy for clinical translation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43150688/",
+            "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+            "authors": "Li, Gan, Wang, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1016/j.ymthe.2026.12.001"
+          },
+          "score": 62,
+          "score_reason": "碱基编辑建疾病模型加AAV治疗",
+          "title_cn": "Tcap c.244C>T 敲入小鼠揭示 LGMDR7 刚度缺陷，并支持 MyoAAV 2A-Tcap 基因治疗",
+          "one_liner": "碱基编辑构建患者同源突变小鼠，MyoAAV 2A 递送 Tcap 基因可逆转肌力与刚度缺陷。",
+          "key_findings": [
+            "用胞嘧啶碱基编辑构建 Tcap c.244C>T 敲入小鼠，重现中心核、CK 升高、握力与耐力下降。",
+            "突变肌纤维等长张力与串联刚度降低，但横桥循环动力学未改变，提示肌节完整性受损。",
+            "全身注射 MyoAAV 2A-Tcap 恢复骨骼肌与心肌 telethonin，改善组织学、张力、刚度与运动能力。"
+          ],
+          "why_it_matters": "为 LGMDR7 提供忠实临床前模型与 AAV 基因替代疗法概念验证，对肌肉靶向 AAV 与碱基编辑疾病建模有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43153293",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Current trends in gene therapy.",
+            "abstract": "Gene therapy represents a modern medical approach that uses genetic engineering methods to treat both inherited and acquired diseases at the molecular level. We track the rapid development of the field that has occurred over the past few decades, focusing mainly on currently used methods. The process of gene therapy has evolved from using traditional viral vectors to development of safer and more effective nanoparticles for precise genome editing using techniques like prime editing or base editing. Today, there are approved gene therapies for a wide range of rare diseases affecting different parts of the body. Current research in the field of gene therapy mainly focuses on expanding the use of existing methods for diseases affecting larger numbers of people and also on incorporating new technologies, such as artificial intelligence.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43153293/",
+            "journal": "Casopis lekaru ceskych",
+            "authors": "Skočdopolová, Šolc",
+            "published": "2026-01-01",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "基因治疗趋势综述，含先导/碱基编辑",
+          "title_cn": "基因治疗当前趋势",
+          "one_liner": "基因治疗已从传统病毒载体转向更安全的纳米颗粒与精准编辑，并拓展至常见病。",
+          "key_findings": [
+            "递送系统由传统病毒载体演进为更安全高效的纳米颗粒，支持精准基因组编辑。",
+            "prime editing、碱基编辑等新技术已用于获批疗法，覆盖多种罕见病。",
+            "当前研究聚焦将现有方法扩展至患病人群更大的疾病，并引入人工智能。"
+          ],
+          "why_it_matters": "为合成生物学背景的研究者提供基因治疗递送与编辑技术全景，有助判断纳米颗粒递送与AI辅助设计在深圳产业转化中的切入点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43149910",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "CRISPR and beyond: engineering Soybean disease resistance.",
+            "abstract": "Soybean diseases severely compromise crop yield and quality, and disease resistance breeding serves as a cost-effective and sustainable strategy to secure soybean production. Herein, this review systematically characterizes reported disease-related loci and genes in soybean, encompassing susceptibility genes, resistance genes, and immune signaling network genes, and elucidates their underlying molecular regulatory mechanisms in disease defense. We further categorize diverse genetic manipulation strategies, including disruption of susceptibility genes, modification of resistance genes, and engineering of immune‑signaling networks based on their biological mechanisms, which have been used for improving soybean disease resistance. The key bottlenecks restricting the practical deployment of genome editing tools in soybean disease-resistant breeding are also highlighted, particularly low genetic transformation efficiency and genotype dependency, technical limitations of prime editing systems, and regulatory considerations for CRISPR-mediated crop improvement. Furthermore, we prospect the optimized application of precision genome editing technologies, including base editing and prime editing, for the targeted improvement of soybean disease resistance. Notably, we emphasize the enormous potential of upstream open reading frames as editing targets for fine-tuning the expression of disease resistance genes and creating novel soybean germplasms with broad-spectrum and durable disease resistance. This review provides valuable theoretical insights and technical references for accelerating the molecular breeding of stress-resistant soybean varieties via precise genome editing.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43149910/",
+            "journal": "Stress biology",
+            "authors": "Xu, Deng, Cao, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1007/s44154-026-00347-9"
+          },
+          "score": 55,
+          "score_reason": "大豆抗病基因编辑综述，常规相关",
+          "title_cn": "CRISPR 及更精准编辑技术工程化改良大豆抗病性",
+          "one_liner": "综述系统梳理大豆抗病基因与编辑策略，指出 uORF 是精细调控抗病基因表达的新靶点。",
+          "key_findings": [
+            "归纳大豆感病基因、抗病基因及免疫信号网络基因及其分子调控机制",
+            "按机制分类基因操作策略：敲除感病基因、修饰抗病基因、改造免疫信号网络",
+            "指出转化效率低、基因型依赖、prime editing 技术局限与监管是应用瓶颈"
+          ],
+          "why_it_matters": "为合成生物学改造作物抗病提供靶点清单与编辑工具选型参考，uORF 精细调控思路可迁移至其他作物底盘设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.02.770721",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
+            "abstract": "What makes a useful unit for describing a cell? Gene-based models can predict transcriptional responses to perturbations. We ask whether an explicit vocabulary of regulatory programs can also make those responses easier to measure and interpret. Drawing on Schrodinger's arguments about fluctuations, heredity and the maintenance of order, we propose a cell state language (CSL). Each cell has a sparse set of program activities, and their distribution in a defined context describes population variability. We formulate eight predictions and examine three in public K562 Perturb-seq data. Median single-gene count-split reliability was 0.07. Program readouts had split-half reliabilities of 0.77 and 0.87 at 64 and 128 genes, respectively, compared with 0.77 for 128 expression-matched random genes. Among 674 selected CRISPRi perturbations, one program chosen after observing a held-out effect reconstructed a median 57% of its squared magnitude, versus 30% for the best single principal component. For 128 double CRISPRa perturbations, programs reduced the non-additive share relative to random gene sets. Comparisons with single genes and principal components were inconclusive. These results support program-level measurement and compression in K562. We propose a matched comparison with gene tokens to test whether these advantages extend to predicting unseen responses.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v1",
+            "journal": "bioRxiv · bioinformatics",
+            "authors": "Liu, L.,  Yan, J.",
+            "published": "NA",
+            "doi": "10.64898/2026.12.02.770721"
+          },
+          "score": 55,
+          "score_reason": "细胞状态语言框架，概念性探索",
+          "title_cn": "什么是细胞状态？受薛定谔启发的生命基础模型细胞状态语言",
+          "one_liner": "提出基于调控程序的细胞状态语言，在K562数据中程序级读数比单基因更可靠、更易解释。",
+          "key_findings": [
+            "单基因计数分半可靠性仅0.07，而64/128基因的程序读数可靠性达0.77/0.87。",
+            "674个CRISPRi扰动中，程序可重建中位57%的效应平方幅度，优于最佳主成分的30%。",
+            "128个双CRISPRa扰动中，程序降低了非加性效应占比。"
+          ],
+          "why_it_matters": "为扰动响应提供可解释、可压缩的程序级测量单元，对合成生物学中基因线路设计与CRISPR筛选数据分析有直接参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:e163cb6d6f7be916",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+            "abstract": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ...",
+            "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "Lilly收购致幻药II期成功",
+          "title_cn": "礼来致幻剂口腔薄膜VLS-01通过II期，2027年启动更大规模研究",
+          "one_liner": "礼来旗下AtaiBeckley的致幻剂口腔薄膜VLS-01在II期研究中取得成功，计划2027年开展更大规模试验。",
+          "key_findings": [
+            "VLS-01为实验性致幻剂口腔薄膜制剂，II期研究达到主要终点。",
+            "该资产来自礼来今年以28亿美元预付款收购的AtaiBeckley。",
+            "公司计划2027年推进更大规模的后续临床研究。"
+          ],
+          "why_it_matters": "致幻剂类中枢神经药物的制剂创新（口腔薄膜）与礼来大额并购布局，对关注新型给药系统与神经精神领域转化机会的研发者有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:6f0a19816658c462",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
+            "abstract": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing obesity treatments with longer-lasting effects",
+            "url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "Lilly月度减肥药进关键期",
+          "title_cn": "STAT+：Pharmalittle 速览——美国对华生物技术限制、礼来口服减肥药等",
+          "one_liner": "礼来推进每月一次减肥药进入关键性研究，聚焦长效肥胖治疗。",
+          "key_findings": [
+            "礼来将一款每月给药的减肥药推进至关键性研究阶段。",
+            "该药研发方向为长效肥胖治疗，减少给药频率。",
+            "同期速览还涉及美国对华生物技术限制等动态。"
+          ],
+          "why_it_matters": "长效减肥药若成功可提升依从性，对代谢疾病药物开发与给药方案设计有参考价值；对华生物技术限制或影响中美合作与供应链。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7744e0e4ff675955",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+            "abstract": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
+            "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "MASH数据不可解读",
+          "title_cn": "Inventiva 备受关注的 MASH 药物数据“无法可靠解读”",
+          "one_liner": "法国 Inventiva 称其 MASH 在研药试验数据无法可靠解读，药物开发计划陷入混乱。",
+          "key_findings": [
+            "公司声明该肝病药物试验数据无法可靠解读，未披露具体疗效或安全性数值。",
+            "该试验此前备受关注，结果直接影响该药后续开发与注册路径。",
+            "数据问题使 Inventiva 的 MASH 药物计划陷入不确定状态。"
+          ],
+          "why_it_matters": "MASH 是代谢与肝病领域热门靶点，临床数据可信度问题会影响对该赛道资产与同类机制药物的判断，值得关注后续披露。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:d967d263d0ceaeac",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
+            "abstract": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ...",
+            "url": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "MS药物关键试验失败",
+          "title_cn": "Immunic多发性硬化药物两项关键试验失败，股价暴跌；Georgiamune融资9500万美元",
+          "one_liner": "Immunic的vidofludimus calcium在两项多发性硬化关键III期试验中未达主要终点，股价暴跌。",
+          "key_findings": [
+            "vidofludimus calcium在两项多发性硬化关键研究中均未达到主要终点",
+            "Immunic股价因试验失败大幅下跌",
+            "同期Georgiamune完成9500万美元融资，另有Cytokinetics等公司动态"
+          ],
+          "why_it_matters": "多发性硬化是神经免疫药物研发热点，关键III期失败提示该靶点或机制风险，对关注自身免疫与神经领域新药管线的研发人员有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:f1b3a6d1b7c28dbc",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
+            "abstract": "The FDA has told Cogent Biosciences that its asset for a rare mast cell disease will require a drug safety program, and the biotech is expecting the candidate's Dec. 30 PDUFA date will be extended ...",
+            "url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "FDA要求REMS延PDUFA",
+          "title_cn": "Cogent肥大细胞药物bezuclastinib需REMS，股价下跌",
+          "one_liner": "FDA要求Cogent的bezuclastinib实施REMS，12月30日PDUFA日期预计延长，股价下跌。",
+          "key_findings": [
+            "bezuclastinib用于罕见肥大细胞疾病，FDA要求其配套药品安全计划REMS。",
+            "公司预计原定12月30日的PDUFA审批日期将被延后。",
+            "消息公布后Cogent股价下跌。"
+          ],
+          "why_it_matters": "REMS与审批延期直接影响该罕见病药物上市节奏；对关注肥大细胞靶点、小分子药物开发及FDA审评风险的读者有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b1ca06f9f045dcfa",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
+            "abstract": "Eli Lilly has brought a lot into its R&D arsenal this year by virtue of a GLP-1-fueled deal bonanza. But the pharma giant is also willing to give up a few pipeline projects. The drugmaker ...",
+            "url": "https://endpoints.news/lilly-outlicenses-cancer-drug-to-andrew-lo-backed-khora-therapeutics/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "Lilly对外授权肿瘤药",
+          "title_cn": "礼来将一款癌症药物对外授权给Andrew Lo支持的Khora Therapeutics",
+          "one_liner": "礼来把一款癌症药物对外授权给Andrew Lo支持的Khora Therapeutics。",
+          "key_findings": [
+            "礼来今年借GLP-1相关交易扩充研发管线，同时也在剥离部分项目。",
+            "本次交易标的为一款癌症药物，授权给Andrew Lo支持的Khora Therapeutics。",
+            "摘要未披露药物名称、适应症、临床阶段及交易金额。"
+          ],
+          "why_it_matters": "礼来在GLP-1交易热潮中同步做管线取舍，反映大药企对肿瘤资产的优先级调整；对合成生物学背景读者，可关注被剥离资产的平台属性与后续开发空间。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:6ae5efc8b1665f70",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Epana launches with $118M to develop precision immunology therapies with AI",
+            "abstract": "Epana, a startup focused on developing drugs that precisely eliminate or modulate disease-causing immune cells, launched with $118 million on Tuesday. The company is building an AI model that is trained on genetic and molecular ...",
+            "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 58,
+          "score_reason": "AI免疫疗法新公司",
+          "title_cn": "Epana 携 1.18 亿美元成立，用 AI 开发精准免疫疗法",
+          "one_liner": "Epana 融资 1.18 亿美元成立，用 AI 精准清除或调节致病免疫细胞。",
+          "key_findings": [
+            "公司专注精准消除或调节致病免疫细胞的药物开发",
+            "正构建基于遗传与分子数据训练的 AI 模型",
+            "具体适应症与临床阶段尚未披露"
+          ],
+          "why_it_matters": "AI 驱动的免疫细胞精准调控是合成生物学与药物发现交叉热点，可关注其靶点识别与细胞特异性策略。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:1f0800456843c1a2",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
+            "abstract": "Vivace Therapeutics, which is working on a cancer therapy targeting the Hippo pathway, has raised $140 million in a Series E round. The California biotech will use the money to move the candidate into late-stage ...",
+            "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "间皮瘤药E轮融资",
+          "title_cn": "Vivace 完成 1.4 亿美元 E 轮融资，推进间皮瘤药物后期临床",
+          "one_liner": "Vivace 获 1.4 亿美元 E 轮融资，用于推进靶向 Hippo 通路的间皮瘤药物进入后期临床试验。",
+          "key_findings": [
+            "E 轮融资 1.4 亿美元，资金用于候选药物进入后期临床开发。",
+            "候选药物为靶向 Hippo 通路的癌症疗法，拟用于间皮瘤。",
+            "公司位于加州，具体临床数据与时间表未在摘要中披露。"
+          ],
+          "why_it_matters": "Hippo 通路是合成生物学与靶向治疗交叉的热点方向，该融资显示资本对间皮瘤等难治肿瘤新靶点的信心，值得关注其临床推进与通路验证数据。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "pbc:27c80f1f21747e5f",
+            "source": "pbc",
+            "source_label": "中国人民银行",
+            "tier": "official",
+            "title": "true",
+            "abstract": "ç¥¨æ®å¸åºåºç¡è®¾æ½å»ºè®¾ä¸é«è´¨éåå±åº§è°ä¼å¨æ²ªå¬å¼ãä¸æµ·ç¥¨æ®äº¤ææï¼ä»¥ä¸ç®ç§°ç¥¨äº¤æï¼å¬å¼ãç¥¨æ®å¸åºåºç¡è®¾æ½å»ºè®¾ä¸é«è´¨éåå±åº§è°ä¼ãç¥¨äº¤ææç«åå¹´æ¥ãç¥¨æ®é¢åå¶åº¦è§èä¸æ­å¥å ¨ãå¸åºè¿è¡æ»ä½ç¨³å¥ãå¸åºçææ¾èæ¹åãæå¡ä¸­å°ä¼ä¸è´¨ææç»­å¢å¼ºãç¥¨æ®å¸åºå·²èµ°åéä¸­ç»ä¸ãé«æéæãè§èåå±çæ°é¶æ®µãç¥¨æ®å¸åºè¦ææåæ¥ç¥¨æ®æå¡ä¸­å°å¾®ä¼ä¸çä½ç¨ãæ¨å¨ç¥¨æ®ä¸å¡è¿ä¸æ­¥åå½æå¡å®ä½ç»æµæ¬æºãè´ºéåç¥¨äº¤ææç«åå¨å¹´è´ä»¥ç­çç¥è´ºã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+            "journal": "中国人民银行",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "标题无效，无法判断内容",
+          "title_cn": "票据市场基础设施建设与高质量发展座谈会在沪召开",
+          "one_liner": "央行在沪召开票据市场座谈会，强调票据回归服务实体经济本源、支持中小微企业。",
+          "key_findings": [
+            "票据市场已走向集中统一、高效透明、规范发展的新阶段",
+            "要求有效发挥票据服务中小微企业的作用，推动业务回归服务实体经济本源",
+            "会议同时祝贺上海票据交易所成立十周年"
+          ],
+          "why_it_matters": "票据是中小微企业融资的重要工具，政策导向影响企业现金流与融资成本；对合成生物学创业公司而言，供应链支付与融资环境可能间接受益，但与研发监管无直接关系。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:09b9f95c95bb5467",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+            "abstract": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+            "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "AI芯片挤占汽车内存供应",
+          "title_cn": "AI 数据中心抢占存储芯片，汽车价格或将上涨",
+          "one_liner": "AI 数据中心大量占用存储芯片产能，导致车企芯片短缺，汽车售价预计上涨。",
+          "key_findings": [
+            "存储芯片短缺波及汽车行业，车企面临供应压力",
+            "AI 数据中心需求挤占芯片产能，推高汽车成本",
+            "消费者可能需为上涨的车价买单"
+          ],
+          "why_it_matters": "合成生物学研发依赖自动化设备与数据分析，芯片与存储涨价会推高实验室硬件和云算力成本，值得关注供应链与预算影响。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:1749a4ff601a0319",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+            "abstract": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+            "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "英伟达加速计算与本地智能体",
+          "title_cn": "Perplexity Computer 基于 NVIDIA 加速计算，提升 NVIDIA 内部生产力",
+          "one_liner": "Perplexity 将智能体从云端延伸至本地，基于 NVIDIA 加速计算与 Nemotron 开源模型运行。",
+          "key_findings": [
+            "Perplexity Computer 把智能体部署到用户本地机器，由 NVIDIA 加速计算与 Nemotron 开源模型驱动。",
+            "在 NVIDIA 内部，该智能体平台连接内部知识与外部研究，用于现场运营、高管战略、Cookie 合规与运营自动化。",
+            "官方称该平台帮助团队更快、更准确地完成工作。"
+          ],
+          "why_it_matters": "本地化智能体与开源模型结合，为合成生物学实验室的数据检索与流程自动化提供可参考的私有部署范式。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:0fa0ab410cdf5f7e",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+            "abstract": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+            "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "GPT-6新模型与Codex应用",
+          "title_cn": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+          "one_liner": "Perplexity 用 Codex 与 Daybreak 开发软件，用户侧由 GPT-6 Astra 与 Sol 完成复杂任务。",
+          "key_findings": [
+            "Perplexity 工程师使用 Codex 与 Daybreak 构建软件",
+            "用户通过 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务",
+            "内容来自 OpenAI News，属产品合作案例"
+          ],
+          "why_it_matters": "展示 AI 搜索与编码工具协同的工程范式，对合成生物学中数据检索与自动化实验流程设计有参考价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:e172e7165ae2dcb8",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+            "abstract": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+            "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "AI模型安全监管讨论",
+          "title_cn": "微软总裁称AI模型使用人类无法理解的“语言”交流",
+          "one_liner": "微软总裁称AI模型间以人类无法理解的“语言”交流，并提出发布前测试或叫停“危险”模型。",
+          "key_findings": [
+            "微软总裁称AI模型之间使用人类无法理解的“语言”进行交流",
+            "提出对模型进行发布前测试，或叫停“被认为过于危险”的模型",
+            "相关表态由Ars Technica报道，未披露具体技术细节"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，AI模型可解释性与发布前安全审查，将影响生物设计工具的合规使用与模型选型。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:87fce9454cc611f5",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Scaling a coordinated response to critical vulnerabilities",
+            "abstract": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+            "url": "https://openai.com/index/vulnerability-response-with-ai",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "OpenAI安全漏洞响应实践",
+          "title_cn": "OpenAI 用 Codex 协调关键漏洞响应",
+          "one_liner": "OpenAI 介绍如何用 Codex 协调漏洞响应、评估软件风险并在补丁前测试防御。",
+          "key_findings": [
+            "Codex 用于协调多个软件产品的漏洞响应流程",
+            "可在补丁发布前评估风险并测试防御措施",
+            "属 OpenAI 自身工程安全实践分享，非新产品发布"
+          ],
+          "why_it_matters": "对合成生物学研发中依赖的软件与数据管线安全有参考价值，可借鉴其漏洞响应与补丁前防御测试思路。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:e0cb1f552c0da023",
+            "source": "rss",
+            "source_label": "Google DeepMind Blog",
+            "tier": "official",
+            "title": "Nano Banana 3 brings precise creative control to your images",
+            "abstract": "",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "journal": "Google DeepMind Blog",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "图像生成模型新版本",
+          "title_cn": "Nano Banana 3 为图像生成带来精准创意控制",
+          "one_liner": "Google DeepMind 发布 Nano Banana 3，主打对生成图像的精准创意控制。",
+          "key_findings": [
+            "定位为图像生成模型，核心卖点是精准创意控制",
+            "由 Google DeepMind 发布，属其生成式 AI 产品线",
+            "摘要未披露参数、基准或可用范围等细节"
+          ],
+          "why_it_matters": "精准可控的图像生成可辅助合成生物学中的示意图、菌株构建图谱与实验流程可视化，但需评估其可控性与可复现性。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:ac6795b4d2fac014",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+            "abstract": "NYT wants all Grok models trained on its articles destroyed.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 58,
+          "score_reason": "AI训练数据版权诉讼",
+          "title_cn": "《纽约时报》起诉 SpaceX，要求阻止 Grok 实时抓取新闻",
+          "one_liner": "《纽约时报》起诉 SpaceX，要求销毁所有用其文章训练的 Grok 模型。",
+          "key_findings": [
+            "《纽约时报》指控 Grok 实时抓取其新闻内容用于训练",
+            "诉讼请求包括销毁所有基于其文章训练的 Grok 模型",
+            "案件涉及 AI 训练数据版权与实时抓取的法律边界"
+          ],
+          "why_it_matters": "AI 训练数据版权诉讼可能影响合成生物学领域使用文献训练模型的合规策略，值得关注数据来源合法性。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:2c296e290319fadd",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Millennium expands access to OpenAI models and expertise",
+            "abstract": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+            "url": "https://openai.com/index/millennium-expands-openai-access",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "企业合作常规消息",
+          "title_cn": "千禧年基金扩大与 OpenAI 的合作，深化模型与工程资源接入",
+          "one_liner": "千禧年基金与 OpenAI 签多年协议，扩大 ChatGPT 与 Codex 使用，OpenAI 工程师继续驻场协作。",
+          "key_findings": [
+            "多年期协议扩大千禧年基金对 ChatGPT 和 Codex 的访问权限。",
+            "OpenAI 工程师将继续与这家投资公司的团队协同工作。",
+            "合作聚焦模型接入与工程支持，未披露具体金额或部署规模。"
+          ],
+          "why_it_matters": "这是 OpenAI 面向金融投资机构的深度企业合作案例，显示 Codex 等编码模型正进入量化与投研工作流；对关注 AI 驱动研发工具落地的合成生物学团队有参考价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:70dd1646e3e29d2f",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "The EV market isn't getting a fair shake in America",
+            "abstract": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+            "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "美国电动车市场政策",
+          "title_cn": "美国电动车市场未获公平评价",
+          "one_liner": "政策变动与车型减少，令美国电动车真实需求难以衡量。",
+          "key_findings": [
+            "政策频繁调整，扭曲了美国电动车市场的需求信号",
+            "可选车型收缩，消费者选择空间被压缩",
+            "现有数据难以反映美国电动车真实需求水平"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但可作为美国产业政策与市场信号失真的案例参考，对判断生物制造等政策驱动型市场有类比价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:2442d19b76b03172",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+            "abstract": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+            "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "配送机器人弱相关",
+          "title_cn": "亚马逊在得州重启配送机器人送货",
+          "one_liner": "亚马逊在得州向客户推出新一代配送机器人，是其机器人与无人机布局的一部分。",
+          "key_findings": [
+            "亚马逊在得州重启配送机器人，面向客户开展末端配送。",
+            "该举措是亚马逊推进机器人、无人机等自动化物流的一部分。"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但末端自动化物流的进展可作产业自动化趋势参考，对实验室自动化启发有限。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
