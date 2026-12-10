@@ -1,0 +1,1110 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:55:31.143324+08:00",
+  "fetched_ids": [
+    "pubmed:43154831",
+    "pubmed:43151013",
+    "pubmed:43162415",
+    "pubmed:43156709",
+    "pubmed:43149143",
+    "pubmed:43147690",
+    "pubmed:43159270",
+    "pubmed:43162242",
+    "pubmed:43160511",
+    "pubmed:43160412",
+    "pubmed:43160094",
+    "pubmed:43159018",
+    "pubmed:43158799",
+    "pubmed:43158716",
+    "pubmed:43158695",
+    "pubmed:43158561",
+    "pubmed:43158092",
+    "pubmed:43156126",
+    "pubmed:43159786",
+    "pubmed:43155218",
+    "pubmed:43155180",
+    "pubmed:43155168",
+    "pubmed:43154921",
+    "pubmed:43154688",
+    "pubmed:43154406",
+    "pubmed:43154358",
+    "pubmed:43154310",
+    "pubmed:43154274",
+    "pubmed:43153433",
+    "pubmed:43153094",
+    "pubmed:43152938",
+    "pubmed:43152930",
+    "pubmed:43152771",
+    "pubmed:43152644",
+    "pubmed:43152639",
+    "pubmed:43152456",
+    "pubmed:43150688",
+    "pubmed:43149910",
+    "pubmed:43151791",
+    "pubmed:43150689",
+    "pubmed:43150418",
+    "pubmed:43149766",
+    "pubmed:43149757",
+    "pubmed:43149754",
+    "pubmed:43149525",
+    "pubmed:43149490",
+    "pubmed:43149478",
+    "pubmed:43148603",
+    "pubmed:43148560",
+    "pubmed:43147296",
+    "pubmed:43147269",
+    "pubmed:43147257",
+    "pubmed:43146849",
+    "pubmed:43146558",
+    "pubmed:43146497",
+    "pubmed:43145236",
+    "pubmed:43151472",
+    "pubmed:43145832",
+    "pubmed:43145721",
+    "pubmed:43145113",
+    "pubmed:43144742",
+    "pubmed:43144741",
+    "pubmed:43153899",
+    "pubmed:43146300",
+    "pubmed:43162305",
+    "pubmed:43161430",
+    "pubmed:43159563",
+    "pubmed:43153620",
+    "pubmed:43152850",
+    "pubmed:43150978",
+    "pubmed:43160148",
+    "pubmed:43152102",
+    "pubmed:43145868",
+    "pubmed:43153984",
+    "pubmed:43157197",
+    "pubmed:43156777",
+    "pubmed:43151518",
+    "pubmed:43151019",
+    "pubmed:43155071",
+    "pubmed:43155086",
+    "pubmed:43157056",
+    "pubmed:43161631",
+    "pubmed:43150164",
+    "pubmed:43150162",
+    "pubmed:43145115",
+    "pubmed:43153293",
+    "biorxiv:10.64898/2026.12.01.770703",
+    "rss:5f52b47ce63e93d7",
+    "rss:15084f07c939882d",
+    "rss:7cb06f86e9a81a5f",
+    "rss:c51ecbf635e8ab83",
+    "rss:c0f3054466e8caca",
+    "rss:addd7ff5ce90386e",
+    "rss:a500ca71f5c8ed37",
+    "rss:879a10f6158bd9da",
+    "rss:6c1224f75eaeeec1",
+    "rss:e1f54f72d4139007",
+    "rss:b550810b7f2e4a02",
+    "rss:2ecbc2236d2ee477",
+    "rss:e6296fbd6426c551",
+    "rss:575bbc3275d391fc",
+    "rss:e163cb6d6f7be916",
+    "rss:b1ca06f9f045dcfa",
+    "rss:d967d263d0ceaeac",
+    "rss:ddf06b3ca1480c3e",
+    "rss:1f0800456843c1a2",
+    "rss:6ae5efc8b1665f70",
+    "rss:792f872213fbfc29",
+    "rss:e003a67cabc3c7c4",
+    "rss:4053f6915486829a",
+    "rss:12c465bc487afe79",
+    "rss:75b7a5f736be0926",
+    "rss:3b2562d6c2573645",
+    "rss:f87e36d983314af6",
+    "rss:618a5db054f6fdba",
+    "ema:fdcc9b96e3fcd893",
+    "ema:e8475a7cf9f3410c",
+    "ema:85e7e4a9f54ffe3d",
+    "ema:b6dc5023fa1a5038",
+    "ema:681ff8dc55a961ec",
+    "ema:58e14fa92b1d885b",
+    "ema:fda51eba7d0213c2",
+    "ema:5932dfc8f2e46892",
+    "ema:9ac360af1a1ccc60",
+    "ema:69e32d2362a433f0",
+    "pbc:6b41383a1ea67176",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "pbc:27585c75bd907191",
+    "pbc:836a3736a95e15a1",
+    "pbc:48521fe439092c06",
+    "pbc:b118f58bb380e374",
+    "pbc:57f099da2140f00d",
+    "pbc:7d4d3700236e4423",
+    "nhsa:004e3ce0f5522924",
+    "nhsa:efd5ca6204de4a16",
+    "nhsa:947433448d38ac9d",
+    "nhsa:bc04d9c660752ee8",
+    "nhsa:6e56d93ae1df1d92",
+    "nhsa:b4ecb6bd9b49b16f",
+    "nhsa:0809437b667287ff",
+    "nhsa:57308ffa7f12b28a",
+    "nhsa:3b0a9b7ee88d4e43",
+    "nhsa:d795ef3a16a8cd20",
+    "rss:0eb598ac6516810c",
+    "rss:329092bf245ef17d",
+    "rss:9194c86a087a3e7c",
+    "rss:87fce9454cc611f5",
+    "rss:0fa0ab410cdf5f7e",
+    "rss:2c296e290319fadd",
+    "rss:870ba9272c2fa823",
+    "rss:36c9e1ec4903dcc8",
+    "rss:cb0c8bb2fd225cee",
+    "rss:76e8e51788c3b3ad",
+    "rss:e0cb1f552c0da023",
+    "rss:67196461e34d17f1",
+    "rss:957ec146a54a1e6a",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:948e5cbd8be00c0c",
+    "rss:5d2eb708222dfe77",
+    "rss:454af483986caafd",
+    "rss:b0558878cc433ef8",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:0d4c870c73bc859a",
+    "rss:3aa99fc046692875",
+    "rss:2c9b8bcdec5a0bb0",
+    "rss:7ce26ce5ee013e7a",
+    "rss:8f5c5dc5a2eca4e7",
+    "rss:b424e251acd50131",
+    "rss:e615d10a2a8ef382",
+    "rss:b8d14f3ab0395aa5",
+    "rss:61ca92620f02df39",
+    "rss:2442d19b76b03172",
+    "rss:e172e7165ae2dcb8"
+  ],
+  "stats": {
+    "fetched": 190,
+    "new_items": 72,
+    "kept": 34,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.01.770703",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+            "abstract": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1",
+            "journal": "bioRxiv · bioinformatics",
+            "authors": "Zhang, H.,  Tang, C.,  Wang, A.,  Li, M.,  Zhang, J.,  Kong, L.,  Su, E.,  Wu, J",
+            "published": "NA",
+            "doi": "10.64898/2026.12.01.770703"
+          },
+          "score": 90,
+          "score_reason": "蛋白设计模型递归自我改进，重大突破",
+          "title_cn": "迈向蛋白质设计中的有界递归自我改进",
+          "one_liner": "9B 参数模型 ProtScribe 用自身失败生成新训练任务，两阶段强化学习后 ProTrek 分数超过 Claude Opus 5 与实验室数据参考。",
+          "key_findings": [
+            "构建约 60B token 合成监督数据，源自去重后 9271 万条 TrEMBL 序列。",
+            "用蛋白质知识图谱定位模型未满足的功能需求，将其组合为新提示做第二阶段强化学习。",
+            "两阶段后 ProTrek 验证分 29.18，高于 Claude Opus 5 的 25.24 与实验室参考 28.44；ProteinArena 上 InterPro 平均回收率 78.11%。"
+          ],
+          "why_it_matters": "对做蛋白质设计与酶工程的团队，这种把失败样本转为下一轮训练任务的自改进闭环，可作为构建自有设计模型的训练策略参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43155071",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "In vitro-reconstituted Drosophila Arc capsids deliver gene editors to dystrophic muscle.",
+            "abstract": "The intracellular delivery of therapeutic macromolecules remains a major challenge in biomedicine. Capsid-forming proteins are one promising vehicle, but to date, these have required cellular assembly or rely on fusogens for cell entry, limiting their scalability and utility. Here we reconstitute the Drosophila melanogaster Arc1 (dArc1) retroelement-derived capsid entirely from purified recombinant protein components and in vitro transcribed RNA, creating a fully defined, cell-free assembled protein nanoparticle system. We engineered the dArc1 RNA-binding domain to efficiently encapsulate both mRNA payloads and Cas9 ribonucleoproteins. We show that dArc1 capsids bind mammalian cells through a direct interaction with the surface receptor SORCS2. Leveraging this interaction, we demonstrate that intramuscular injection of dArc1 capsids carrying Cas9 gene editors achieves up to 18% exon skipping and restores dystrophin expression in muscle fibers of mdx mice, a model of Duchenne muscular dystrophy. This work demonstrates the potential of in vitro-assembled protein nanoparticles for delivery of molecular cargoes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43155071/",
+            "journal": "Nature communications",
+            "authors": "Lash, Strebinger, Segel, et al.",
+            "published": "2026-11-04",
+            "doi": "10.1038/s41467-026-79058-8"
+          },
+          "score": 88,
+          "score_reason": "无细胞组装Arc衣壳递送Cas9，里程碑式递送",
+          "title_cn": "体外重构的果蝇Arc衣壳可将基因编辑器递送至营养不良肌肉",
+          "one_liner": "体外纯化组装的dArc1蛋白纳米衣壳经SORCS2受体入胞，递送Cas9至mdx小鼠肌肉实现18%外显子跳跃。",
+          "key_findings": [
+            "仅用纯化重组蛋白与体外转录RNA即可无细胞组装dArc1衣壳，无需细胞内组装或融合素。",
+            "改造RNA结合域后，衣壳可同时封装mRNA与Cas9核糖核蛋白复合物。",
+            "衣壳经SORCS2直接结合哺乳动物细胞；肌内注射后mdx小鼠肌肉外显子跳跃达18%并恢复dystrophin表达。"
+          ],
+          "why_it_matters": "提供全定义、可规模化的无细胞蛋白纳米递送平台，绕开病毒与LNP；对基因编辑递送与DMD等肌肉疾病治疗有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43155168",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.",
+            "abstract": "Precise correction of pathogenic point mutations by DNA base editors is often limited by bystander editing. Here we developed a mismatch-programmed base-editing strategy by repurposing adenosine deaminases acting on RNA (ADARs) to catalyze DNA deamination within CRISPR-induced DNA-RNA hybrids. We identified an ADAR homolog that functioned as a mismatch-programmed adenine base editor (MP-ABE) when fused to Cas9 nickase and guided by a mismatch-programming RNA (mpRNA). MP-ABE selectively deaminated adenines within engineered A-C mismatches while minimizing bystander editing. Structure-guided protein engineering and optimization of the mismatch-programming RNA increased editing efficiencies to up to 32.9% across 73 endogenous loci in HEK293T cells. Rational mutagenesis further enabled cytidine deamination, generating a complementary mismatch-programmed cytosine base editor with editing efficiencies of up to 3% at endogenous sites. Genome-wide and transcriptome-wide analyses revealed minimal off-target activity. MP-ABE-mediated correction of pathogenic variants associated with Hurler syndrome and TP53 splice-site mutations restored functional gene expression, achieving up to 160-fold greater target-to-bystander editing accuracy than TadA-based ABE.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43155168/",
+            "journal": "Nature biotechnology",
+            "authors": "Li, Wei, Dou, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1038/s41587-026-03367-y"
+          },
+          "score": 85,
+          "score_reason": "ADAR碱基编辑新策略，重大基因编辑进展",
+          "title_cn": "错配编程 ADAR 实现精准腺嘌呤与胞嘧啶 DNA 碱基编辑",
+          "one_liner": "改造 ADAR 识别 CRISPR 产生的 DNA-RNA 杂合链错配，实现低旁观的精准碱基编辑。",
+          "key_findings": [
+            "MP-ABE 在工程化 A-C 错配处选择性脱氨腺嘌呤，显著减少旁观编辑。",
+            "经结构引导改造与 mpRNA 优化，73 个内源位点编辑效率最高达 32.9%。",
+            "理性突变获得胞嘧啶编辑器（效率约 3%），全基因组与转录组脱靶极低。"
+          ],
+          "why_it_matters": "为合成生物学与基因治疗提供高精度、低旁观的碱基编辑工具，可精准纠正致病点突变，降低脱靶风险。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43155086",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Chromosomal location reprograms genetic circuit function.",
+            "abstract": "Chromosomal position is known to influence gene expression, yet its impact on the function of genetic circuits remains largely unexplored. Here, we expand the scope of positional effects by showing that circuit function can be reprogrammed solely through spatial positioning. Using bacteria as a living chassis, we engineer 219 spatially distinct genetic circuits of four different types-three regulatory cascade circuits and a toggle switch. We show that spatial positioning can not only modulate circuit performance but also switch circuits between different dynamics, giving rise to new operational modes as circuit complexity increases. A mathematical model parameterized from experimental data predicts three distinct functional regimes for the toggle switch and links chromosomal position to switch stability through noise. This reprogramming is fundamentally mediated by changes in gene expression noise, moving beyond simple Boolean (on/off) or analog (more/less) interpretations of gene regulation and towards stochastic and probabilistic principles for cellular computation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43155086/",
+            "journal": "Nature communications",
+            "authors": "Alejaldre, Miró-Bueno, Hueso-Gil, et al.",
+            "published": "2026-11-03",
+            "doi": "10.1038/s41467-026-78916-9"
+          },
+          "score": 85,
+          "score_reason": "染色体位置重编程基因线路功能，重要发现",
+          "title_cn": "染色体位置可重编程基因线路功能",
+          "one_liner": "染色体空间位置通过改变基因表达噪声，可重编程基因线路的动态与功能。",
+          "key_findings": [
+            "构建219个空间位置不同的四类线路，证明位置可调节性能并切换动态模式。",
+            "基于实验数据的数学模型预测toggle switch三种功能区间，将位置与稳定性经噪声关联。",
+            "重编程由基因表达噪声变化介导，超越布尔与模拟调控解释。"
+          ],
+          "why_it_matters": "为合成生物学线路设计提供新维度：染色体整合位点可作为调控参数，提升线路稳定性与可预测性。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43156777",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Genetic circuit design across species and contexts: progress and future directions.",
+            "abstract": "Synthetic biology enables programmable control of microbial behavior. This has diverse applications across many sectors of the economy. For nearly a quarter century, synthetic biologists have reported ever more powerful and complex genetic systems in the model bacterium Escherichia coli. This has been driven by composable parts that perform as expected in well-defined laboratory conditions, which creates a positive feedback loop of increasing design complexity. While impressive, composability within one host does not by itself enable portability-predictably moving functional designs between host organisms and conditions. Yet, portability is essential for real-world applications. The lack of portability limits current practice - essentially circuits are re-engineered to suit each new host and context. However, a growing body of recent work has hinted that there may be generalizable rules for transferring parts and designs from E. coli to other bacteria. Thus, this review describes recent advances in the design and implementation of genetic circuits in diverse bacterial hosts and environmental conditions, highlighting key considerations for a new era of engineering portable genetic designs.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43156777/",
+            "journal": "Frontiers in bioengineering and biotechnology",
+            "authors": "Adams, Young",
+            "published": "2026-01-01",
+            "doi": "10.3389/fbioe.2026.1920923"
+          },
+          "score": 82,
+          "score_reason": "跨物种基因线路可移植性综述，核心议题",
+          "title_cn": "跨物种与跨情境的基因线路设计：进展与未来方向",
+          "one_liner": "综述指出基因线路从大肠杆菌向其他细菌移植的可移植性正浮现可推广规律。",
+          "key_findings": [
+            "大肠杆菌中可组合元件推动线路复杂度快速提升，但局限于单一宿主与实验室条件。",
+            "可移植性缺失导致每个新宿主与情境都需重新设计线路，制约实际应用。",
+            "近期工作提示存在将元件与设计从大肠杆菌迁移至其他细菌的通用规则。"
+          ],
+          "why_it_matters": "对做底盘细胞与线路工程的合成生物学团队，可移植性规则直接决定跨菌株、跨环境部署的成本与周期，值得跟踪。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43158092",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Polymer-Lipid Hybrid Nanoparticles Improve Transgene Insertion in the Lungs.",
+            "abstract": "Genetic diseases with diverse patient-specific mutations derive limited benefit from mutation-specific genome-editing strategies, such as base and prime editing. While gene insertion offers a \"one-size-fits-all\" alternative, its in vivo translation remains hindered, partly due to a lack of efficient vehicles that can co-deliver large and heterogeneous genetic payloads. To address this, we developed all-in-one polymer-lipid hybrid LNPs (hLNPs) capable of co-encapsulating CRISPR-Cas9 machinery, including Cas9 mRNA, sgRNA, and large DNA donors. hLNPs successfully encapsulated DNA donors up to 5218 bp, with in vitro knock-in efficiencies ranging from 6 to 19%. In immortalized human bronchial epithelial cells, hLNPs pan-corrected multiple Cystic Fibrosis (CF)-related nonsense mutations (G542X, R553X, and W1282X). Despite challenges of homology-directed repair (HDR), A23 hLNP inserted a 3 kb transgene in 0.5% of total mouse lung cells. Overall, this study provides a proof of concept for non-viral delivery of mixed nucleic acid cargoes, including large DNA payloads for mutation-agnostic gene correction.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43158092/",
+            "journal": "Biomacromolecules",
+            "authors": "Bian, Vaidya, Wu, et al.",
+            "published": "2026-12-09",
+            "doi": "10.1021/acs.biomac.6c01803"
+          },
+          "score": 75,
+          "score_reason": "LNP递送基因插入，基因编辑递送突破",
+          "title_cn": "聚合物-脂质杂化纳米颗粒提升肺部转基因插入效率",
+          "one_liner": "一体化聚合物-脂质杂化LNP可共递送Cas9 mRNA、sgRNA与大片段DNA供体，在肺部实现转基因插入。",
+          "key_findings": [
+            "hLNP可封装长达5218 bp的DNA供体，体外敲入效率6–19%。",
+            "在人气道上皮细胞中泛校正G542X、R553X、W1282X等多个CF无义突变。",
+            "小鼠肺内A23 hLNP插入3 kb转基因，占总肺细胞0.5%。"
+          ],
+          "why_it_matters": "为不依赖突变位点的大片段基因插入提供非病毒递送概念验证，对肺靶向基因治疗与LNP载体设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43161430",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "RNA therapeutics expanded: recent advances and emerging platforms.",
+            "abstract": "RNA therapeutics have undergone substantial expansion in recent years, building upon the clinical success of mRNA vaccines. Key advances include antibody-oligonucleotide conjugates (AOCs) for improved extrahepatic delivery, personalized mRNA vaccines for oncology and HIV, in vivo mRNA-based CAR T-cell engineering, and programmable RNA editing platforms that enable precise and reversible transcript correction. These developments highlight the versatility of RNA-based approaches, which combine target specificity with relatively rapid design and manufacturing cycles, offering potential utility across oncology, infectious diseases, genetic disorders, and autoimmune conditions. Integration of artificial intelligence and machine learning is further accelerating progress in delivery optimization and target prediction. This review provides an update on recent technological and clinical developments in RNA therapeutics, with emphasis on emerging platforms and the translational challenges that remain to be addressed.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43161430/",
+            "journal": "Science China. Life sciences",
+            "authors": "Zhang, Zhang",
+            "published": "2026-12-01",
+            "doi": "10.1007/s11427-026-3506-y"
+          },
+          "score": 70,
+          "score_reason": "RNA疗法新平台综述，含体内CAR与RNA编辑",
+          "title_cn": "RNA 疗法的扩展：最新进展与新兴平台",
+          "one_liner": "综述梳理 RNA 疗法新进展：AOC 肝外递送、个体化 mRNA 疫苗、体内 CAR-T 与可编程 RNA 编辑。",
+          "key_findings": [
+            "抗体-寡核苷酸偶联物（AOC）改善肝外递送，突破 RNA 药物递送瓶颈。",
+            "个体化 mRNA 疫苗用于肿瘤与 HIV，体内 mRNA CAR-T 工程化进入视野。",
+            "可编程 RNA 编辑实现精准、可逆的转录本修正，AI/ML 加速递送优化与靶点预测。"
+          ],
+          "why_it_matters": "RNA 疗法正从疫苗扩展到肿瘤、遗传病与自免；递送与编辑平台是合成生物学改造底盘与元件设计的直接机会。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43158799",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Application of Probiotics and Engineered Strains in the Treatment of Tumors.",
+            "abstract": "Probiotics have evolved from their initial empirical application, through scientific definition and mechanism elucidation, to programmable in vivo drugs driven by synthetic biology. Traditional probiotics rely on the inherent characteristics of natural bacterial strains, which makes it difficult to meet the precise, controllable, and multifunctional synergistic treatment needs of complex diseases. Engineered probiotic chassis endows the chassis strain with intelligent functions of targeted recognition, signal integration, and on-demand release by introducing synthetic sensing and effector circuits. Especially in tumor treatment, engineered bacteria have achieved tumor targeted colonization, immune microenvironment remodeling, and programmed drug release, demonstrating systematic anti-tumor immune activation ability in various preclinical models and forming synergistic effects with immune checkpoint inhibitors. Multiple features of the solid tumor microenvironment (TME), including hypoxia and local immunosuppression, may collectively contribute to the preferential accumulation and persistence of engineered bacteria in tumors; At the level of immune regulation, engineered bacteria carrying genes encoding immunomodulatory factors or checkpoint-blocking nanobodies can mediate intratumoral delivery of these agents through various mechanisms, including secretion, synchronized lysis, pulsatile release, or externally controlled expression, thereby activating immune responses. In addition, engineered bacteria can also serve as in situ delivery carriers for tumor neoantigens, driving personalized vaccine. Engineered probiotics are shifting from 'passive supplementation' to 'active therapeutic delivery and immune modulation'. As a frontier in precision medicine and synthetic biology, future development will focus on personalized strain design, optimized dosage forms and administration routes to improve colonization efficiency, and establish a more rigorous biosafety and regulatory system.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43158799/",
+            "journal": "Probiotics and antimicrobial proteins",
+            "authors": "Du, Hou, Lao",
+            "published": "2026-12-09",
+            "doi": "10.1007/s12602-026-11324-z"
+          },
+          "score": 65,
+          "score_reason": "工程益生菌肿瘤治疗，合成生物学应用",
+          "title_cn": "益生菌与工程化菌株在肿瘤治疗中的应用",
+          "one_liner": "工程化益生菌通过合成感应与效应回路，实现肿瘤靶向定植、免疫微环境重塑与程序化释药。",
+          "key_findings": [
+            "工程菌在肿瘤缺氧与局部免疫抑制的微环境中优先富集并持续存在。",
+            "携带免疫调节因子或检查点纳米抗体的工程菌，可经分泌、同步裂解、脉冲释放或外控表达在瘤内递送药物。",
+            "工程菌可作为肿瘤新抗原的原位递送载体，驱动个体化疫苗，并与免疫检查点抑制剂产生协同作用。"
+          ],
+          "why_it_matters": "该综述梳理了工程益生菌从被动补充转向主动递药与免疫调控的路径，对合成生物学改造底盘、设计肿瘤靶向回路与生物安全管控具有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43154406",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From Genome Mining to Generative Design in Reverse Vaccinology.",
+            "abstract": "Reverse vaccinology shifted vaccine discovery from empirical pathogen screening to genome-informed identification of candidate antigens, exemplified by serogroup B meningococcal vaccines. Structural biology, human immunology, immunoinformatics and artificial intelligence (AI) have extended this approach to immunogen engineering. This narrative review critically evaluates genome mining, antibody-guided antigen discovery, structure-based epitope prediction, data-driven immunogenicity models, generative protein design, evolutionary assessment and immune simulation across bacterial, viral, fungal and parasitic pathogens. Its distinctive contribution is an evidence-stage framework separating computational nomination, biochemical and structural characterisation, functional immune responses, preclinical evaluation and human clinical outcomes. Genome-informed and structure-guided vaccines demonstrate the value of this integration, whereas most generative designs and virtual immune models remain investigational. Biological heterogeneity, incomplete immune datasets, benchmark leakage, uncertain evolutionary forecasts and product-development constraints limit translation. Priorities include independent benchmarking, representative human immune datasets, iterative experimental validation, responsible AI governance and early attention to formulation, manufacturing and safety. Predicted antigenicity or immunogenicity cannot substitute for demonstrated protective efficacy.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43154406/",
+            "journal": "Microbial pathogenesis",
+            "authors": "Reddy, Shirisha, Dinesh, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1016/j.micpath.2026.108958"
+          },
+          "score": 62,
+          "score_reason": "反向疫苗学与生成式蛋白设计综述，有参考价值",
+          "title_cn": "从基因组挖掘到生成式设计：反向疫苗学的演进与证据分级框架",
+          "one_liner": "综述提出反向疫苗学的证据分级框架，指出生成式设计与虚拟免疫模型多仍处于研究阶段。",
+          "key_findings": [
+            "系统评述基因组挖掘、抗体引导抗原发现、结构表位预测与生成式蛋白设计等方法。",
+            "提出证据分级框架：计算提名、生化结构表征、功能性免疫应答、临床前与人体临床结局。",
+            "多数生成式设计与虚拟免疫模型仍属研究性，预测免疫原性不能替代实际保护效力。"
+          ],
+          "why_it_matters": "为抗原发现与免疫原设计提供证据分级与验证路径，对合成生物学疫苗研发的判断与实验验证设计有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43160412",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From Synergistic Mechanisms to Rational Design: Advancing Next-Generation Synthetic Microbial Communities for Pesticide Bioremediation.",
+            "abstract": "Pesticide residues pose a serious threat to ecological integrity and public health. Synthetic microbial communities (SynComs) have been proposed as a strategy to improve the degradation of persistent pesticides. However, their application still faces dual challenges regarding mechanistic understanding and engineering strategies. This review first outlines the established synergistic mechanisms by which SynComs drive pesticide degradation (metabolic division of labor, quorum sensing, and spatial organization), along with a proposed mechanism of horizontal gene transfer, and then elucidates how different SynComs designed in various studies achieve degradation of structurally diverse organic pesticides-including organochlorines, organophosphates, carbamates, pyrethroids and neonicotinoids-through functional complementarity among multiple species in controlled conditions. The review further analyzes the ability of SynComs to maintain stable degradation functions under agriculture-related abiotic stresses (such as nutrient imbalance, salinity stress and temperature). Addressing key bottlenecks faced by SynComs-such as the lack of predictive design theories, difficulties in assembling complex metabolic pathways, and the rejection by indigenous microorganisms-this review critically evaluates frontier engineering approaches, including immobilization, synthetic biology and computational tools. Finally, it is proposed that future efforts should focus on advancing the development of standardized pesticide degradation databases, AI-assisted degradation pathway prediction, and the deep integration of multi-omics and computational modelling, to transition next-generation SynComs for pesticide bioremediation from experience-driven to predictive, data-driven, rational design.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43160412/",
+            "journal": "Environmental research",
+            "authors": "Han, Zhao, Huang, et al.",
+            "published": "2026-12-09",
+            "doi": "10.1016/j.envres.2026.126396"
+          },
+          "score": 60,
+          "score_reason": "合成微生物群落设计，合成生物学相关",
+          "title_cn": "从协同机制到理性设计：推进用于农药生物修复的下一代合成微生物群落",
+          "one_liner": "综述提出以标准化数据库、AI通路预测与多组学建模推动农药降解SynComs从经验驱动转向理性设计。",
+          "key_findings": [
+            "归纳SynComs降解农药的协同机制：代谢分工、群体感应、空间组织及水平基因转移。",
+            "SynComs经功能互补可降解有机氯、有机磷、氨基甲酸酯、拟除虫菊酯和烟碱类农药。",
+            "评述固定化、合成生物学与计算工具等工程手段，应对预测设计、通路组装与土著菌排斥瓶颈。"
+          ],
+          "why_it_matters": "为环境合成生物学提供SynComs设计路线图，AI与多组学整合思路可迁移至深圳合成生物平台的环境修复与菌群工程研发。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43158695",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers.",
+            "abstract": "Encoding antibodies (Abs) and nanobodies (Nbs) as mRNA enables in vivo production of therapeutic proteins. However, this approach requires meeting two species-dependent requirements: The mRNA encoding must support efficient expression in the host species, and the encoded protein sequence must resemble the natural Ab repertoire of the recipient species to minimize immunogenicity. These requirements motivate species-conditioned generative models for joint mRNA and protein design. We propose SpeciefAI, a transformer-based model for multispecies Ab and Nb sequence harmonization by generating novel framework regions (FRs) tailored to input complementarity-determining regions (CDRs). Our model works directly in the mRNA space and is trained on data from six species, learning the correspondence between FRs and CDRs across them. Four of these species, human, mouse, dog, and alpaca, have held-out validation and test sets, with the majority of the evaluation being performed on the clinically relevant targets of humans and dogs. For those, the model is capable of generating sequences with a highly similar distribution to natural sequences and a mean absolute difference in codon adaptation index of 0.0148 and 0.0191 for humans and dogs, respectively. We show that the generated human sequences are highly human (0.95 T20 score) and canine sequences are highly canine (0.99 cT20 score). We furthermore demonstrate that we can generate diverse candidate sequences using our method.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43158695/",
+            "journal": "Monoclonal antibodies in immunodiagnosis and immunotherapy",
+            "authors": "Grabarczyk, Kocikowski, Parys, et al.",
+            "published": "2026-12-09",
+            "doi": "10.1177/21679436261502206"
+          },
+          "score": 60,
+          "score_reason": "mRNA抗体生成设计，蛋白质设计相关",
+          "title_cn": "SpeciefAI：基于 Transformer 的多物种 mRNA 水平抗体框架区生成",
+          "one_liner": "SpeciefAI 直接在 mRNA 空间按物种生成抗体框架区，兼顾表达效率与低免疫原性。",
+          "key_findings": [
+            "基于 Transformer，在 mRNA 空间按输入 CDR 生成新框架区，训练覆盖六物种数据。",
+            "人、狗序列分布接近天然，密码子适应指数平均绝对差仅 0.0148 与 0.0191。",
+            "生成人源序列 T20 达 0.95、犬源 cT20 达 0.99，且候选序列具多样性。"
+          ],
+          "why_it_matters": "为 mRNA 编码抗体/纳米抗体提供物种适配的序列设计工具，直接关联体内表达与免疫原性优化，对核酸药物与合成生物学抗体工程有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43159270",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element.",
+            "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5'UTR of a green fluorescence protein (gfp) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43159270/",
+            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+            "authors": "Jiang, Qiu, Xia, et al.",
+            "published": "2026-12-15",
+            "doi": "10.1073/pnas.2627256123"
+          },
+          "score": 55,
+          "score_reason": "质体转基因表达元件，合成生物学相关",
+          "title_cn": "利用稀有自切割核酶作为RNA稳定元件提升质体转基因表达",
+          "one_liner": "HDV核酶可在质体内精准切割转录本，形成5'UTR茎环结构防止外切酶降解，使GFP表达量最高达总可溶蛋白的22.8%。",
+          "key_findings": [
+            "HDVR在质体内高效精准切割转录本，无需PPR等RNA结合蛋白参与",
+            "切割后5'UTR形成茎环结构，保护mRNA免受外切酶降解",
+            "单顺反子与双顺反子构型下GFP分别达TSP的21.9%与22.8%，非光合根中约0.3%"
+          ],
+          "why_it_matters": "提供不依赖蛋白因子的质体表达增强元件，避免与内源基因竞争，对质体合成生物学与高表达底盘工程有直接价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43156126",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "HiCaRI: A Bright and Photostable mStayGold-Based Calcium Ion Indicator.",
+            "abstract": "Genetically encoded calcium ion (Ca2+) indicators (GECIs) enable the visualization of Ca2+ dynamics in living systems but often suffer from limited photostability and brightness during prolonged imaging. To address this limitation, we sought to develop a photostable GECI using the exceptionally bright and photostable monomeric variant of StayGold (mStayGold(J)). Using systematic insertion-site screening and directed evolution, we first generated an insertion-tolerant monomeric StayGold variant, i-mSG v.1.0. We then introduced the Ca2+-binding protein comprising CaM and a peptide and performed iterative protein engineering to optimize chromophore maturation, brightness, Ca2+-dependent fluorescence response, and affinity. The final variant, designated HiCaRI (Highly intensiometric Ca2+ Responsive Indicator), exhibited a large inverse fluorescence response (ΔF/Fmin = -30) with an apparent Ca2+ dissociation constant of 155 nM. HiCaRI retains high brightness and improved photostability relative to previously reported GFP-based GECIs. In cultured neurons, the optimized variant consistently showed transient changes in Ca2+ concentration associated with spontaneous neuronal activity. These results establish mStayGold as a viable scaffold for engineering bright, photostable GECIs and demonstrate the potential of HiCaRI for prolonged monitoring of neuronal Ca2+ dynamics.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43156126/",
+            "journal": "ACS sensors",
+            "authors": "Miyazaki, Iwasaki, Tsao, et al.",
+            "published": "2026-12-09",
+            "doi": "10.1021/acssensors.6c04053"
+          },
+          "score": 55,
+          "score_reason": "定向进化钙指示剂，蛋白质工程相关",
+          "title_cn": "HiCaRI：基于mStayGold的明亮且光稳定的钙离子指示剂",
+          "one_liner": "以mStayGold为骨架经定向进化获得高亮度、抗光漂白的遗传编码钙指示剂HiCaRI。",
+          "key_findings": [
+            "先构建插入耐受的i-mSG v.1.0，再插入CaM与肽段并迭代优化，得到HiCaRI。",
+            "HiCaRI呈反向荧光响应（ΔF/Fmin=-30），表观钙解离常数155 nM。",
+            "亮度与光稳定性优于既往GFP类GECI，在培养神经元中可记录自发钙瞬变。"
+          ],
+          "why_it_matters": "为长时间神经钙成像提供更抗漂白的GECI骨架，对神经环路与合成基因回路中钙信号长期监测有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43154921",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Electrifying biomineralization: engineering synthetic consortia for resilient, self-healing living interfaces.",
+            "abstract": "Metals and their alloys are foundational to modern infrastructure because of their robust mechanical, physical, and electrical properties, yet their susceptibility to corrosion compromises their performance and service life. Since conventional mitigation often relies on toxic coatings, biomineralization has emerged as a sustainable alternative. However, scaling single-strain applications reveals bottlenecks such as metabolic exhaustion and structural instability. This review examines the paradigm shift toward rationally designed synthetic microbial consortia. Engineered microbiomes use modular division of labor to precipitate protective biominerals for distinct metals, an approach increasingly explored in concert with artificial intelligence and machine learning. Integrating predictive computational design will transition the field from empirical trial-and-error to the deployment of resilient, carbon-negative living biomaterials.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43154921/",
+            "journal": "Trends in biotechnology",
+            "authors": "Dorfan, Flatau, Kravchik, et al.",
+            "published": "2026-12-08",
+            "doi": "10.1016/j.tibtech.2026.11.012"
+          },
+          "score": 55,
+          "score_reason": "合成菌群生物矿化，合成生物学相关",
+          "title_cn": "电驱动生物矿化：工程化合成菌群构建韧性自修复活性界面",
+          "one_liner": "综述提出用合成微生物菌群分工协作沉淀生物矿物，替代有毒涂层实现金属防腐。",
+          "key_findings": [
+            "单菌株应用存在代谢耗竭与结构不稳定瓶颈，需转向理性设计的合成菌群。",
+            "工程菌群通过模块化分工，为不同金属沉淀保护性生物矿物。",
+            "结合AI与机器学习预测设计，推动从试错走向理性部署。"
+          ],
+          "why_it_matters": "为合成生物学提供碳负性活体材料方向，菌群分工设计与AI辅助优化思路可迁移至深圳相关防腐与材料工程研究。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43161631",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering chloramphenicol acetyltransferase (CAT) for enhanced retinyl acetate biosynthesis in Escherichia coli.",
+            "abstract": "BACKGROUND: Retinyl acetate, a stable and commercially valuable vitamin A derivative, is in high demand across the pharmaceutical and cosmetic industries. However, microbial production of retinyl acetate remains constrained by inefficient terminal conversion of retinol to retinyl acetate and by the use of wild-type chloramphenicol acetyltransferase (CAT), which can confer a chloramphenicol-resistance phenotype in host cells.\nRESULTS: To overcome these limitations, an Escherichia coli strain was engineered to increase retinyl acetate production by repurposing CAT as a retinol acetyltransferase. Screening of CAT homologs representing major CAT enzyme families identified CAT.ec1 from E. coli as a promising Type A candidate for subsequent structure-guided engineering. Structure-guided site-directed mutagenesis of CAT.ec1 identified candidate substrate-pocket positions associated with improved retinyl acetate formation. The Y133I V170L variant increased retinyl acetate titer by 4.1-fold relative to the wild-type CAT.ec1 control and increased the retinyl acetate fraction from 39.5 ± 1.4% to 87.2 ± 0.5%. Incorporation of Y133I V170L into a simplified two-plasmid production system further increased the retinyl acetate fraction from 62.6 ± 0.3% to 94.4 ± 0.1% relative to the corresponding wild-type CAT.ec1 control. In qualitative plate assays, engineered variants, including Y133I V170L, showed reduced or undetectable growth under the tested chloramphenicol conditions while retaining improved retinyl acetate production.\nCONCLUSIONS: These findings provide a foundation for further biochemical characterization, strain optimization, and evaluation of engineered CAT variants in industrially relevant retinoid production systems.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43161631/",
+            "journal": "Microbial cell factories",
+            "authors": "Nguyen, Wang, Choi, et al.",
+            "published": "2026-09-21",
+            "doi": "10.1186/s12934-026-03124-5"
+          },
+          "score": 55,
+          "score_reason": "CAT酶工程提高视黄醇乙酸酯产量，定向进化应用",
+          "title_cn": "改造氯霉素乙酰转移酶（CAT）提升大肠杆菌中视黄醇乙酸酯的生物合成",
+          "one_liner": "将CAT重定向为视黄醇乙酰转移酶，Y133I V170L突变使视黄醇乙酸酯产量提高4.1倍、占比达94.4%。",
+          "key_findings": [
+            "筛选CAT同源酶，锁定大肠杆菌CAT.ec1为Type A候选，并进行结构导向定点突变。",
+            "Y133I V170L变体使视黄醇乙酸酯滴度较野生型提高4.1倍，产物占比由39.5%升至87.2%。",
+            "将该变体引入简化双质粒系统后，产物占比进一步提升至94.4%，且氯霉素抗性表型减弱。"
+          ],
+          "why_it_matters": "为微生物合成维生素A衍生物提供高效末端乙酰化酶元件，并降低抗生素抗性风险，对合成生物学底盘与工业视黄醇生产有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:879a10f6158bd9da",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+            "abstract": "Otsuka and Ionis fleshed out a Phase 3 dataset on Wednesday for a drug designed to treat a rare genetic form of ALS. After 72 weeks, ALS patients with a mutation of the FUS gene ...",
+            "url": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "FUS-ALS基因药物III期成功",
+          "title_cn": "大冢与Ionis公布FUS突变型ALS药物III期积极数据",
+          "one_liner": "大冢与Ionis公布针对FUS基因突变型ALS药物III期详细数据，治疗72周显示疗效。",
+          "key_findings": [
+            "药物靶向FUS基因突变导致的罕见遗传性ALS",
+            "III期试验治疗72周后公布完整数据集",
+            "具体疗效与安全性数值未在摘要中披露"
+          ],
+          "why_it_matters": "反义寡核苷酸（ASO）在遗传性神经疾病中持续验证，FUS靶点与基因沉默策略对合成生物学递送与核酸药物设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:75b7a5f736be0926",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+            "abstract": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized.",
+            "url": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "诺华CAR-T自免试验死亡回应",
+          "title_cn": "诺华CEO称CAR-T试验死亡事件不太可能源于生产工艺",
+          "one_liner": "诺华认为其自体免疫疾病CAR-T疗法试验中3例死亡与生产工艺无关。",
+          "key_findings": [
+            "3例死亡发生于该CAR-T疗法针对自身免疫疾病的临床试验中。",
+            "此前有推测认为死亡与药物生产工艺有关，诺华CEO对此表示不认同。"
+          ],
+          "why_it_matters": "CAR-T疗法正从肿瘤向自免疾病拓展，安全性归因直接影响工艺与质控策略，对细胞治疗研发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c51ecbf635e8ab83",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+            "abstract": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology. The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ...",
+            "url": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "Sobi重金押注中国siRNA平台",
+          "title_cn": "Sobi 最高 44 亿美元押注中国瑞博生物，布局 siRNA 疗法",
+          "one_liner": "Sobi 首付 1 亿美元、总额最高 44 亿美元，与苏州瑞博生物合作开发心血管代谢、肾病和血液病 siRNA 疗法。",
+          "key_findings": [
+            "首付 1 亿美元，里程碑总额最高 44 亿美元，覆盖心血管代谢、肾病、血液病三大领域。",
+            "瑞博生物为苏州 siRNA 企业，此前已与勃林格殷格翰、Madrigal 达成合作。",
+            "交易为多项目广泛开发合作，具体靶点与临床阶段未在摘要披露。"
+          ],
+          "why_it_matters": "siRNA 正成为中国创新药出海热门模态，大额首付与多适应症布局显示跨国药企对国产 RNAi 平台的认可，值得关注其递送与靶点选择。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b550810b7f2e4a02",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+            "abstract": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
+            "url": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "赛诺菲砍16管线重大重组",
+          "title_cn": "赛诺菲研发大重组：削减16个管线资产，收缩肿瘤与神经领域",
+          "one_liner": "赛诺菲新任CEO推进研发重组，年内从77个管线资产中砍掉16个，收缩肿瘤和神经业务。",
+          "key_findings": [
+            "77个管线资产中削减16个，占比约两成，力度显著",
+            "肿瘤与神经领域被收缩，研发重心转向更少治疗领域",
+            "新任CEO Belén Garijo上任后快速推进研发架构调整"
+          ],
+          "why_it_matters": "大药企管线收缩会改变外部合作与BD格局，合成生物学背景者可关注被砍资产是否寻求外部授权或新平台合作机会。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:2ecbc2236d2ee477",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
+            "abstract": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis. Progentos announced the deal Wednesday morning, about two and a ...",
+            "url": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "罗氏15亿美元收购MS资产",
+          "title_cn": "罗氏最高15亿美元收购Progentos，扩充多发性硬化管线",
+          "one_liner": "罗氏以最高约14.5亿美元收购Progentos，加码多发性硬化治疗布局。",
+          "key_findings": [
+            "交易总额最高约14.5亿美元，罗氏通过收购获得Progentos资产。",
+            "该交易为罗氏多发性硬化管线再添一项疗法，具体机制与临床阶段未披露。",
+            "Progentos于周三上午公布该收购消息。"
+          ],
+          "why_it_matters": "多发性硬化是神经领域大适应症，大额并购反映药企对该赛道持续下注；对关注CNS递送与细胞替代疗法的合成生物学研究者，可留意其技术平台后续披露。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c0f3054466e8caca",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+            "abstract": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
+            "url": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "赛诺菲管线重组要点",
+          "title_cn": "赛诺菲新CEO Garijo管线削减与重组的六大要点",
+          "one_liner": "赛诺菲新CEO Garijo宣布战略调整，退出肿瘤与非罕见神经领域，削减管线并重组。",
+          "key_findings": [
+            "赛诺菲决定退出肿瘤学和非罕见神经病学领域，聚焦核心优势方向。",
+            "此次战略更新伴随管线削减与组织重组，体现新CEO上任后的果断取舍。",
+            "调整旨在优化资源配置，但具体保留管线与裁员规模摘要未详述。"
+          ],
+          "why_it_matters": "大型药企管线收缩反映行业资源向高确定性领域集中，合成生物学背景研究者可关注其保留的罕见病与生物制剂方向，寻找技术合作或靶点机会。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:e6296fbd6426c551",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+            "abstract": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH. Source Bio launched Wednesday with ...",
+            "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "MASH基因治疗新公司融资",
+          "title_cn": "Source Bio 融资 3800 万美元，用基因疗法逆转肝纤维化",
+          "one_liner": "Source Bio 启动并融资 3800 万美元，开发针对 MASH 肝纤维化的基因疗法。",
+          "key_findings": [
+            "公司以工程化病毒为载体，目标适应症为常见肝病 MASH。",
+            "融资额 3800 万美元，定位一次性治愈（one-and-done）基因疗法。",
+            "基因疗法传统用于罕见病，此次转向常见肝病领域。"
+          ],
+          "why_it_matters": "MASH 患者基数大、现有疗法有限，基因疗法切入常见肝病是重要方向转变；对关注 AAV 载体、肝脏靶向递送与纤维化逆转的合成生物学研究者有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:a500ca71f5c8ed37",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
+            "abstract": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health. Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is",
+            "url": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "赛诺菲终止合作及神经数据",
+          "title_cn": "赛诺菲放弃Nurix的STAT6项目；Dianthus神经病变数据推动股价上涨",
+          "one_liner": "赛诺菲终止与Nurix的STAT6合作；Dianthus神经病变数据积极，股价上涨。",
+          "key_findings": [
+            "赛诺菲放弃Nurix的STAT6项目，具体原因未在摘要中说明",
+            "Dianthus公布神经病变积极数据，股价随之上涨",
+            "摘要另提及GSK、MBX Biosciences等公司动态"
+          ],
+          "why_it_matters": "STAT6是Th2炎症通路的关键靶点，赛诺菲退出可能影响该方向的竞争格局；神经病变数据对相关适应症开发有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "pbc:6b41383a1ea67176",
+            "source": "pbc",
+            "source_label": "中国人民银行",
+            "tier": "official",
+            "title": "true",
+            "abstract": "2026å¹´3å­£åº¦æ«éèä¸æºææ»èµäº§567.2ä¸äº¿å ãè¯å¸ä¸æºææ»èµäº§ä¸º19.42ä¸äº¿å ãé¶è¡ä¸æºæè´åºä¸º462.95ä¸äº¿å ãè¯å¸ä¸æºæè´åºä¸º15.29ä¸äº¿å ãåæ¯å¢é¿10.6%ãéè¡¨Â 2026å¹´3å­£åº¦æ«éèä¸æºæèµäº§è´åºé¡¹ç®è¡¨ä½é¢ï¼ä¸äº¿å ï¼åæ¯å¢éï¼%ï¼ããéèä¸æºææ»èµäº§567.176.7ããããå ¶ä¸­ãé¶è¡ä¸40.184.7ãããããããè¯å¸ä¸4.138.7ãããããããä¿é©ä¸4.078.7æ³¨1ã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121015005859742/index.html",
+            "journal": "中国人民银行",
+            "authors": "",
+            "published": "2026-12-10",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "标题无效，无法判断内容",
+          "title_cn": "2026年3季度末金融机构资产负债项目表",
+          "one_liner": "央行公布2026年3季度末金融机构总资产567.2万亿元，同比增长10.6%。",
+          "key_findings": [
+            "金融机构总资产567.2万亿元，同比增长10.6%",
+            "证券业机构总资产19.42万亿元，负债15.29万亿元",
+            "银行业机构负债462.95万亿元"
+          ],
+          "why_it_matters": "该数据为宏观金融统计，与合成生物学研发、监管及产业转化无直接关联，对您的科研方向参考价值有限。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:7ce26ce5ee013e7a",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+            "abstract": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "英伟达芯片走私案，产业链重要",
+          "title_cn": "解封文件显示 Alice Huang 涉嫌参与向中国走私英伟达芯片",
+          "one_liner": "美国首次就英伟达芯片走私提起指控，解封文件指 Alice Huang 涉案。",
+          "key_findings": [
+            "美国首次对英伟达芯片走私者提出刑事指控",
+            "解封文件显示 Alice Huang 涉嫌在其中发挥作用",
+            "报道称指控对黄仁勋的失误有所回避"
+          ],
+          "why_it_matters": "芯片出口管制直接影响在华合成生物学实验室的算力采购与AI建模成本，值得关注合规与供应链风险。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:8f5c5dc5a2eca4e7",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Google will spin up quantum computer at MIT in 2028",
+            "abstract": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+            "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 65,
+          "score_reason": "谷歌量子计算落地MIT，有明确价值",
+          "title_cn": "谷歌将于2028年在MIT部署量子计算机",
+          "one_liner": "谷歌获MIT付费，将在2028年为MIT建造并运营一台量子计算机。",
+          "key_findings": [
+            "谷歌与MIT达成付费合作，金额未披露，由谷歌负责建造和运营。",
+            "量子计算机计划2028年在MIT上线，属高校部署商用量子硬件的案例。"
+          ],
+          "why_it_matters": "量子计算可能加速分子模拟与代谢通路计算，与合成生物学设计循环相关；但2028年落地较远，短期影响有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:329092bf245ef17d",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+            "abstract": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "OpenAI智能体用于汽车设计，契合关注",
+          "title_cn": "马自达与 OpenAI 用 Astra 重塑汽车设计",
+          "one_liner": "马自达与 OpenAI 合作探索 AI 智能体用于汽车设计，通过仿真测试碰撞部件、优化空气动力学。",
+          "key_findings": [
+            "双方探索 AI 智能体参与汽车设计流程",
+            "用仿真测试碰撞部件并改善空气动力学",
+            "成果将用于指导未来研究"
+          ],
+          "why_it_matters": "AI 智能体进入工程仿真环节，对合成生物学读者而言，可借鉴其“智能体+仿真”范式，用于菌株或元件设计的自动化迭代。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:9194c86a087a3e7c",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How much water and electricity does AI use?",
+            "abstract": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+            "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 58,
+          "score_reason": "AI能耗研究，相关但非核心",
+          "title_cn": "AI 查询的水电消耗：ChatGPT 与 Codex 的能耗估算",
+          "one_liner": "新研究估算 ChatGPT 与 Codex 单次查询的能耗、用水与排放，并说明方法与局限。",
+          "key_findings": [
+            "研究给出 ChatGPT 和 Codex 查询的能耗、用水与碳排放估算值。",
+            "公开了测算方法与数据边界，指出结论的适用限制。",
+            "来源为 OpenAI News，属产业侧对 AI 环境成本的回应。"
+          ],
+          "why_it_matters": "合成生物学研究日益依赖 AI 辅助设计与文献分析，了解单次查询的资源成本，有助于评估实验室算力与可持续性预算。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:0eb598ac6516810c",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+            "abstract": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+            "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "OpenAI安全机制更新，相关但常规",
+          "title_cn": "OpenAI 与 Moonshot 合作，在 ChatGPT 中引入更早的干预措施以预防暴力相关伤害",
+          "one_liner": "OpenAI 与 Moonshot 合作，通过聊天内警告和临时暂停账号来加强 ChatGPT 的安全防护。",
+          "key_findings": [
+            "在对话中加入聊天内警告，提前提示潜在暴力风险",
+            "对高风险账号实施临时暂停，以阻断伤害发生",
+            "合作目标是强化 ChatGPT 的安全防护机制"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，AI 平台的安全干预机制会影响科研中敏感信息的获取与合规边界，值得关注平台治理趋势。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:e615d10a2a8ef382",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+            "abstract": "Has the sleeping giant of the US space industry finally awoken?",
+            "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "航天产业动态，弱相关",
+          "title_cn": "新格伦火箭重大失败后，蓝色起源似乎完成蜕变",
+          "one_liner": "新格伦火箭遭遇灾难性失败后，蓝色起源内部出现明显转变。",
+          "key_findings": [
+            "新格伦火箭发生灾难性失败，具体细节原文未披露",
+            "外界认为这次失败促使蓝色起源发生深层转变",
+            "Ars Technica 评论称，美国航天业的沉睡巨人或已苏醒"
+          ],
+          "why_it_matters": "商业航天发射能力与成本直接影响太空生物制造、在轨实验等合成生物学下游场景，值得关注发射服务格局变化。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b8d14f3ab0395aa5",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+            "abstract": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+            "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 25,
+          "score_reason": "柯达微缩胶片，弱相关",
+          "title_cn": "柯达重启缩微胶片生产，以500年寿命提供模拟备份",
+          "one_liner": "柯达恢复缩微胶片生产，以500年保存期应对网络攻击与数字数据丢失风险。",
+          "key_findings": [
+            "缩微胶片作为模拟备份介质，标称保存寿命达500年。",
+            "定位为应对网络攻击和数字数据丢失的离线备份方案。",
+            "柯达重启该产品线，反映长期归档需求回升。"
+          ],
+          "why_it_matters": "对依赖电子实验记录与菌株/质粒数据库的合成生物学团队，提示需评估离线长期归档策略，防范数据损毁或网络攻击导致关键研发数据丢失。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:3aa99fc046692875",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Microsoft finally addresses years of complaints about Windows Search",
+            "abstract": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+            "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "Windows搜索改进，弱相关",
+          "title_cn": "微软终于回应多年投诉，改进 Windows 搜索",
+          "one_liner": "Windows 11 任务栏搜索放弃 WebView2 外壳与预览窗格，回应长期性能抱怨。",
+          "key_findings": [
+            "任务栏搜索不再使用 WebView2 外壳，改用更轻量的实现。",
+            "移除预览窗格，简化搜索界面与交互。",
+            "回应多年来用户对 Windows 搜索缓慢、臃肿的投诉。"
+          ],
+          "why_it_matters": "与合成生物学研究无直接关联，但若你日常依赖 Windows 检索本地文献与数据文件，搜索性能提升可改善工作流效率。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:b424e251acd50131",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+            "abstract": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "隐私法律裁决，弱相关",
+          "title_cn": "美最高法院9-0裁定支持用户对抗隐私侵权，派拉蒙败诉",
+          "one_liner": "美最高法院一致裁定1988年视频隐私法适用于未购买视频的消费者，派拉蒙败诉。",
+          "key_findings": [
+            "最高法院9-0裁定，视频隐私法保护范围不限于实际购买视频的消费者。",
+            "该判决强化了用户就隐私侵权起诉企业的法律依据。",
+            "派拉蒙在本案中败诉，具体赔偿与后续影响未在摘要中披露。"
+          ],
+          "why_it_matters": "隐私判例趋严会影响合成生物学企业的用户基因与健康数据合规，尤其在跨境数据与消费者知情同意设计上需提前评估法律风险。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:61ca92620f02df39",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+            "abstract": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-09",
+            "doi": null
+          },
+          "score": 12,
+          "score_reason": "内幕交易审判，无关",
+          "title_cn": "特种兵押注马杜罗突袭获利40万美元，面临内幕交易审判",
+          "one_liner": "一名特种部队士兵因在Polymarket押注美军行动获利40万美元，被控内幕交易受审。",
+          "key_findings": [
+            "士兵利用军事行动内幕信息在Polymarket下注获利40万美元",
+            "陪审团将裁定其是否违反内幕交易法",
+            "案件涉及预测市场与军事机密信息边界"
+          ],
+          "why_it_matters": "对合成生物学读者关联有限，但涉及预测市场合规与科研人员信息使用边界，可作一般了解。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
