@@ -1,0 +1,1188 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:18:46.255463+08:00",
+  "fetched_ids": [
+    "pubmed:43182573",
+    "pubmed:43179414",
+    "pubmed:43179413",
+    "pubmed:43189102",
+    "pubmed:43189009",
+    "pubmed:43187596",
+    "pubmed:43187458",
+    "pubmed:43187730",
+    "pubmed:43187375",
+    "pubmed:43186988",
+    "pubmed:43186381",
+    "pubmed:43184756",
+    "pubmed:43184539",
+    "pubmed:43183132",
+    "pubmed:43183038",
+    "pubmed:43182811",
+    "pubmed:43180814",
+    "pubmed:43180683",
+    "pubmed:43180086",
+    "pubmed:43180037",
+    "pubmed:43180013",
+    "pubmed:43180012",
+    "pubmed:43179887",
+    "pubmed:43179162",
+    "pubmed:43177858",
+    "pubmed:43186528",
+    "pubmed:43186457",
+    "pubmed:43179705",
+    "pubmed:43178568",
+    "pubmed:43176488",
+    "pubmed:43174175",
+    "pubmed:43176907",
+    "pubmed:43176386",
+    "pubmed:43174490",
+    "pubmed:43186602",
+    "pubmed:43176373",
+    "pubmed:43176358",
+    "pubmed:43176341",
+    "pubmed:43176340",
+    "pubmed:43174475",
+    "pubmed:43189039",
+    "pubmed:43187238",
+    "pubmed:43185344",
+    "pubmed:43185280",
+    "pubmed:43184633",
+    "pubmed:43184130",
+    "pubmed:43183937",
+    "pubmed:43183713",
+    "pubmed:43177417",
+    "pubmed:43176323",
+    "pubmed:43189758",
+    "pubmed:43189733",
+    "pubmed:43189436",
+    "pubmed:43189394",
+    "pubmed:43176291",
+    "pubmed:43176277",
+    "pubmed:43177591",
+    "pubmed:43174976",
+    "pubmed:43175302",
+    "pubmed:43178987",
+    "pubmed:43178850",
+    "pubmed:43178829",
+    "pubmed:43178804",
+    "pubmed:43176781",
+    "pubmed:43175837",
+    "pubmed:43174405",
+    "pubmed:43173853",
+    "pubmed:43177371",
+    "pubmed:43176177",
+    "pubmed:43176176",
+    "pubmed:43176144",
+    "pubmed:43176143",
+    "pubmed:43176087",
+    "pubmed:43176068",
+    "pubmed:43177490",
+    "pubmed:43175988",
+    "pubmed:43187170",
+    "pubmed:43173353",
+    "pubmed:43188046",
+    "pubmed:43181760",
+    "pubmed:43173207",
+    "pubmed:43187562",
+    "pubmed:43178690",
+    "pubmed:43178679",
+    "biorxiv:10.64898/2026.12.09.771051",
+    "biorxiv:10.64898/2026.12.09.772783",
+    "biorxiv:10.64898/2026.12.10.773075",
+    "rss:c5b50c4e3ddd4d3b",
+    "rss:d44bdcd2a3e908d0",
+    "rss:f760e579299665f4",
+    "rss:0df013c11e6eb5d5",
+    "rss:42d644074a159426",
+    "rss:995a7d24424d7bb8",
+    "rss:fde40bcf61009163",
+    "rss:a7a8336a00577c14",
+    "rss:30d44bf4e729dc8b",
+    "rss:73b6336428fd93d4",
+    "rss:1f434abac8b144aa",
+    "rss:ce4726c701749732",
+    "rss:25af3ff6291cf15e",
+    "rss:a9651c08c70856b3",
+    "rss:eb9e8eee149fd9e1",
+    "rss:8de23506b5af7263",
+    "rss:3cb3c046bd1ea313",
+    "rss:380c32529a02a4b8",
+    "rss:8d64ac094bb8c747",
+    "rss:22ce390529059a44",
+    "rss:b48a42380d08477f",
+    "rss:e2832991fea8e66e",
+    "rss:940f8bcc03453b2d",
+    "rss:40d3c66ce099357b",
+    "rss:98f75e6953c290ca",
+    "rss:7a47a536670149d8",
+    "rss:9883b643fc5d364b",
+    "rss:177563dc26f74be1",
+    "rss:702f3ea2947df904",
+    "rss:6ca3c9562667a242",
+    "rss:e6d74696e3a2e8e4",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "ema:e223f155187d07b4",
+    "ema:fdcc9b96e3fcd893",
+    "ema:e8475a7cf9f3410c",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "pbc:38686851caa81df1",
+    "pbc:348b20edafacd721",
+    "pbc:ecf5e6a77bc79c68",
+    "pbc:6b41383a1ea67176",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "pbc:91e35c7d17a825da",
+    "nhsa:916e43eab76844ab",
+    "nhsa:70f7a14af1f6ffed",
+    "nhsa:b99500f986afe2ed",
+    "nhsa:e2eb151e9688b25c",
+    "nhsa:4c7a935b3ee0d2b6",
+    "nhsa:8f819564e94212aa",
+    "nhsa:ae5f7eaa8c2c382e",
+    "nhsa:5d38206f1895358a",
+    "nhsa:004e3ce0f5522924",
+    "nhsa:efd5ca6204de4a16",
+    "rss:59b3a083abc81ee6",
+    "rss:384a148c8c3442b9",
+    "rss:7f95edc1fb2b37c5",
+    "rss:920a014b607fdee1",
+    "rss:6ed95464f4605b40",
+    "rss:cd69c02bcf747a9e",
+    "rss:7acefc725aae4417",
+    "rss:24823641bb557243",
+    "rss:041adb55434aecb5",
+    "rss:0dc76587075585de",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:e0cb1f552c0da023",
+    "rss:67196461e34d17f1",
+    "rss:957ec146a54a1e6a",
+    "rss:26ec2b297914a4c7",
+    "rss:39d193b8654c5d0a",
+    "rss:88e5a492fec09122",
+    "rss:948e5cbd8be00c0c",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:b5ce6e837fee2515",
+    "rss:31643c17485aa5d0",
+    "rss:bdb6f2465294c946",
+    "rss:23d462a0bf5daeaa",
+    "rss:e098f89e13dd39fc",
+    "rss:ff98a2824ac80469"
+  ],
+  "stats": {
+    "fetched": 188,
+    "new_items": 85,
+    "kept": 37,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43182573",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "PRIME: A modular plasmid-based platform for establishing orthogonal replicons across bacteria.",
+            "abstract": "Protein-primed DNA replication (PPDR) has emerged as a promising strategy for establishing orthogonal replicons, offering new opportunities for in vivo mutagenesis and directed evolution. By replicating independently of the host genome, these replicons provide a means of targeting mutagenesis to specific genetic elements while limiting unintended effects on the genetic material of the host. However, the practical implementation of PPDR-based systems for directed evolution remains challenging, limiting their broader application. Here, we introduce PRIME (Protein-primed Replication for In vivoMutagenesis and Evolution), a plasmid-based orthogonal DNA replication system that enables the straightforward establishment of replicons for directed evolution in Escherichia coli. PRIME uses an error-prone DNA polymerase that specifically replicates the orthogonal plasmid, allowing continuous in vivo mutagenesis. Using only standard laboratory equipment, we demonstrate the evolution of a construct expressing msfGFP with an 11.8-fold increase in fluorescence. We further demonstrate its portability across bacterial hosts by establishing PRIME in Pseudomonas putida. By combining orthogonal replication with an accessible and readily implementable workflow, PRIME provides a versatile platform for in vivo evolution, with potential applications in protein engineering and synthetic biology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43182573/",
+            "journal": "Synthetic and systems biotechnology",
+            "authors": "Dechant, Träger, Sikanjic, et al.",
+            "published": "2027-06-01",
+            "doi": "10.1016/j.synbio.2026.11.003"
+          },
+          "score": 88,
+          "score_reason": "正交复制子定向进化平台，核心相关",
+          "title_cn": "PRIME：用于在细菌中建立正交复制子的模块化质粒平台",
+          "one_liner": "PRIME 以质粒为基础，在大肠杆菌中建立蛋白引物正交复制系统，实现体内定向进化。",
+          "key_findings": [
+            "利用易错 DNA 聚合酶特异性复制正交质粒，实现持续体内诱变。",
+            "仅用常规实验室设备，使 msfGFP 荧光提升 11.8 倍。",
+            "系统可移植至恶臭假单胞菌，展示跨宿主适用性。"
+          ],
+          "why_it_matters": "为合成生物学提供低门槛的体内定向进化工具，可靶向特定基因元件诱变，减少对宿主基因组的干扰，适合蛋白工程与代谢通路优化。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43187730",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Massively parallel analysis of coding mutations with CodonPrime.",
+            "abstract": "Most coding mutations are of unknown function, limiting their biological and therapeutic interpretation. While prime editing enables precise genomic alterations, mutations often reside in sequence contexts unfavorable to current prime-editing guide RNA (pegRNA) designs. Here we develop CodonPrime, a prime-editing framework that exploits codon degeneracy surrounding a mutation site to substantially expand its targeting set of pegRNAs. We use CodonPrime to screen ~2,500 amino acid mutations spanning 298 cancer-associated genes, increasing per-mutation editing efficiency 11.4-fold and expanding targetable substitutions by >50% over conventional pegRNA designs. Approximately 10% of these mutations enhance cell growth, validating oncogenic hotspots and uncovering 30 previously uncharacterized mutations with oncogenic potential (for example HNF1AR272C). Our analysis uncovers dominant effects in paralogous genes (for example RHOBTB1/2) and organization of mutant phenotypes in functional pathways (for example PI3K-MTOR signaling). We present a transformer-based toolkit for design of codon-optimized pegRNAs, enabling scalable interrogation of human coding variants.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43187730/",
+            "journal": "Nature methods",
+            "authors": "Zhao, Panagiotou, Collier, et al.",
+            "published": "2026-12-14",
+            "doi": "10.1038/s41592-026-03364-8"
+          },
+          "score": 86,
+          "score_reason": "先导编辑大规模突变筛选，重要工具",
+          "title_cn": "CodonPrime：大规模并行解析编码区突变功能",
+          "one_liner": "CodonPrime利用密码子简并性扩展pegRNA靶向范围，并行筛选约2500个癌症相关氨基酸突变。",
+          "key_findings": [
+            "利用突变位点周围密码子简并性设计pegRNA，单突变编辑效率提升11.4倍，可靶向替换增加超50%。",
+            "筛选298个癌症相关基因的约2500个氨基酸突变，约10%促进细胞生长，发现30个未表征致癌突变。",
+            "揭示旁系同源基因显性效应及PI3K-MTOR等通路中突变表型的组织方式，并提供基于Transformer的pegRNA设计工具。"
+          ],
+          "why_it_matters": "为合成生物学与基因编辑研究者提供高通量功能基因组学工具，可规模化解析人类编码变异，助力癌症靶点发现与精准编辑设计。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43189009",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models.",
+            "abstract": "The ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. Here, synthetic cells (SCs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. Current pharmacological approaches for type 2 diabetes include GLP-1 receptor agonists, such as exenatide, which promote glucose-dependent insulin secretion. Building on this therapeutic paradigm, SCs were engineered to synthesize exenatide-derived proteins, including an Fc-fused variant, and their biological activity was evaluated using human-relevant in vitro and ex vivo models. Results demonstrated that SC-produced proteins retain the ability to activate the GLP-1 receptor, as demonstrated by bioluminescence resonance energy transfer (BRET)-based signaling assays, and maintain functionality after permeation through intestinal epithelial monolayers derived from human intestinal organoids. Importantly, SC-derived antidiabetic proteins induced glucose-dependent insulin secretion in primary human pancreatic islets without compromising islet integrity. These findings demonstrate that SCs can generate bioactive therapeutic proteins and elicit physiologically relevant endocrine responses in human tissue models, establishing a functional link between synthetic biomaterials and complex biological outcomes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43189009/",
+            "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+            "authors": "Siquenique, Ackerman, Liang, et al.",
+            "published": "2026-12-15",
+            "doi": "10.1002/smll.77154"
+          },
+          "score": 78,
+          "score_reason": "合成细胞产GLP-1，无细胞系统应用",
+          "title_cn": "合成细胞作为生产具人体组织模型功能活性的GLP-1类似物的平台",
+          "one_liner": "合成细胞可无细胞合成艾塞那肽衍生蛋白，并在人胰岛中诱导葡萄糖依赖性胰岛素分泌。",
+          "key_findings": [
+            "合成细胞合成艾塞那肽衍生蛋白及Fc融合变体，BRET证实可激活GLP-1受体。",
+            "蛋白经人肠类器官来源上皮单层渗透后仍保持功能活性。",
+            "在人原代胰岛中诱导葡萄糖依赖性胰岛素分泌，且不损害胰岛完整性。"
+          ],
+          "why_it_matters": "为合成生物学提供无细胞自主产药平台，GLP-1类似物是热门代谢治疗方向，可对接深圳合成生物与生物医药产业转化。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43186381",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Towards parallelization in microbial biosynthetic gene cluster editing.",
+            "abstract": "Microbial biosynthetic gene clusters (BGCs) encode a vast but largely unexplored reservoir of natural products. However, systematic exploration of this biosynthetic potential is constrained by the limited throughput of conventional genetic engineering, particularly in slow-growing and genetically recalcitrant microorganisms. Parallelization of BGC editing addresses this challenge by enabling the scalable and multiplexed generation of diverse pathway variants beyond the traditional one-at-a-time editing paradigm. Here, we review recent advances in BGC editing from the perspective of their potential for parallelization, focusing on two complementary dimensions: scalability, which enables multiple independent editing operations to be performed efficiently in parallel, and multiplexability, which enables simultaneous modification of multiple genetic targets. We discuss advances in chromosomal editing, including CRISPR-assisted homologous recombination, recombineering, base editing, and prime editing, as well as vector-based strategies that enable BGC capture, editing, and assembly. Together, these approaches establish parallelization as a complementary approach to BGC engineering beyond improving individual editing efficiency, providing new opportunities for scalable microbial natural-product discovery and pathway engineering.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43186381/",
+            "journal": "Current opinion in microbiology",
+            "authors": "Huang, Jian, Challis",
+            "published": "2026-12-14",
+            "doi": "10.1016/j.mib.2026.102853"
+          },
+          "score": 75,
+          "score_reason": "BGC并行编辑综述，基因编辑相关",
+          "title_cn": "微生物生物合成基因簇编辑的并行化",
+          "one_liner": "综述提出以可扩展性与多重性两个维度实现BGC编辑并行化，突破传统逐一编辑的瓶颈。",
+          "key_findings": [
+            "从可扩展性与多重性两个互补维度梳理BGC编辑的并行化潜力",
+            "涵盖CRISPR辅助同源重组、重组工程、碱基编辑、先导编辑等染色体编辑技术",
+            "总结基于载体的BGC捕获、编辑与组装策略，支撑规模化通路变体构建"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，并行化BGC编辑可加速天然产物挖掘与通路工程，尤其适用于慢生长、难遗传操作的微生物，值得关注其技术路线选择。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43189102",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits.",
+            "abstract": "The establishment of genetic circuits in embryonic stem cells (ESCs) allows to model and manipulate developmental events. However, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. Here, we introduce KELPE: ESCs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow for silencing-resistant constitutive and inducible transgene expression. KELPE cells enable the stable integration of multiple transgenes into the same genomic region, facilitating fair comparisons of genetic circuit components. We demonstrate this by fine-tuning \"synthetic neighbour-labelling\" technologies. We generate optimised PUFFFIN ESCs, which report on cell-cell interactions by fluorescently labelling wild-type neighbours, and new synNotch \"receiver\" ESCs, which can trigger expression of any transgene following interaction with \"sender\" cells of interest. We describe a circuit syntax that abolishes ligand-independent transgene induction in receiver ESCs, and showcase this by synthetically programming cell death in receiver cells engineered to express a toxin following interaction with sender cells. In summary, we describe a new cell line that facilitates silencing-resistant transgene expression and prototyping of synthetic biology tools in a developmentally relevant model.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43189102/",
+            "journal": "Development (Cambridge, England)",
+            "authors": "Fairweather, Gonzalez-Suarez, Slavova, et al.",
+            "published": "2026-12-15",
+            "doi": "10.1242/dev.205757"
+          },
+          "score": 72,
+          "score_reason": "ESC基因线路筛选平台，有参考价值",
+          "title_cn": "KELPE：可交换双着陆垫胚胎干细胞实现合成基因回路高效筛选",
+          "one_liner": "KELPE 在胚胎干细胞安全港位点构建双绝缘着陆垫，实现抗沉默转基因表达与基因回路原型筛选。",
+          "key_findings": [
+            "在基因组安全港位点整合两个绝缘着陆垫，支持组成型与诱导型转基因抗沉默表达。",
+            "同一基因组区域可稳定整合多转基因，便于公平比较基因回路元件。",
+            "优化 PUFFFIN 报告细胞与 synNotch 接收细胞，并设计消除配体非依赖诱导的回路语法。"
+          ],
+          "why_it_matters": "为合成生物学提供可重复、抗沉默的 ESC 回路原型平台，适合发育相关基因回路与细胞互作工具的高通量筛选。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43189758",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Exploring the efficiency of multi-target editing with single base editors in haematopoietic cell lines.",
+            "abstract": "Base editing, an extension of CRISPR-Cas9 gene editing, presents a promising strategy for correcting genetic mutations underlying inherited bone marrow failure syndromes. This approach enables ex vivo editing of haematopoietic stem cells, which can be reintroduced into patients without the risk of immune rejection. We have identified pathogenic single nucleotide mutations associated with bone marrow failure syndromes that have a nearby protospacer adjacent motif site and were amenable to adenine base editing, and designed guideRNAs to target these sites. We performed a pooled CRISPR screen to simultaneously target these mutations in haematopoietic cell lines. This pooled strategy addresses the limitation of focusing solely on more prevalent mutations, thereby enabling the inclusion of rarer variants. Our comprehensive analysis revealed correction at 48 loci, with editing efficiencies of up to 26.22% in Jurkat cells and 19.75% in K562 cells. These findings highlight the potential of adenine base editing to correct a broad range of pathogenic variants and accelerate the development of targeted therapies for bone marrow failure syndromes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43189758/",
+            "journal": "Frontiers in genome editing",
+            "authors": "Simpson, Somasiri, Hung, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fgeed.2026.1967628"
+          },
+          "score": 72,
+          "score_reason": "碱基编辑多靶点筛选，有价值",
+          "title_cn": "造血细胞系中单碱基编辑器多靶点编辑效率的探索",
+          "one_liner": "利用混合CRISPR筛选在造血细胞系中同时靶向多种骨髓衰竭相关突变，48个位点实现纠正，效率最高达26.22%。",
+          "key_findings": [
+            "筛选出邻近PAM位点、适合腺嘌呤碱基编辑的致病单核苷酸突变并设计gRNA。",
+            "采用混合CRISPR筛选同时靶向多个突变，纳入罕见变异而非仅关注高发突变。",
+            "Jurkat细胞编辑效率最高26.22%，K562细胞最高19.75%，共48个位点获纠正。"
+          ],
+          "why_it_matters": "为骨髓衰竭综合征的体外HSC碱基编辑治疗提供多靶点筛选策略，对合成生物学中CRISPR工具优化与基因治疗管线设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43187596",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.",
+            "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43187596/",
+            "journal": "ACS nano",
+            "authors": "Weiß, Heit, Milles, et al.",
+            "published": "2026-12-15",
+            "doi": "10.1021/acsnano.6c14783"
+          },
+          "score": 68,
+          "score_reason": "从头设计蛋白折叠机制，蛋白设计相关",
+          "title_cn": "蛋白内部界面调控从头设计重复蛋白的折叠动力学与机械稳定性",
+          "one_liner": "单分子力谱揭示重复蛋白机械稳定性由折叠路径而非局部结构稳定性决定，交联可重塑折叠景观。",
+          "key_findings": [
+            "DHR14R从最弱的N端边界可逆解折叠，经一系列离散中间态。",
+            "折叠起始于三螺旋种子而非完整双螺旋重复单元，种子形成是限速步骤。",
+            "稳定两端界面可消除低力端部解离路径，使机械稳定性提高2倍以上。"
+          ],
+          "why_it_matters": "对合成生物学中设计模块化蛋白支架与力学响应元件有直接指导：可通过界面交联重路由折叠路径，提升设计蛋白的机械鲁棒性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.09.771051",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Ether lipids control lysosomal lipid storage through V-ATPase-dependent lipid influx",
+            "abstract": "In many lysosomal storage diseases (LSDs), lipids accumulate within lysosomes and disrupt cellular homeostasis, and strategies to reduce these toxic accumulations are urgently required. Using a genome-wide CRISPR knockout screen in Niemann-Pick disease type C (NPC) cells, we identified the ether lipid synthesis pathway as a regulator of lysosomal cholesterol storage. Genetic or pharmacological inhibition of ether lipid synthesis reduced cholesterol storage in NPC cells and patient fibroblasts, and sphingomyelin, globotriaosylceramide and GM2 storage in models of Niemann-Pick disease type A (NPA), Fabry and Tay-Sachs diseases, respectively. Mechanistic studies showed that ether lipid-deficient cells displayed increased lysosomal pH, caused by reduced abundance and activity of the lysosomal V-ATPase, establishing ether lipids as key regulators of lysosomal acidification. Surprisingly, partial inhibition of the V-ATPase was itself sufficient to reduce lysosomal lipid storage in NPC, NPA, Fabry and Tay-Sachs models. In NPC cells, this reflected a restricted influx of cholesterol, rather than enhanced clearance, due to decreased LDL uptake and blunted formation of intraluminal vesicles destined for lysosomal degradation. Our work thus identifies ether lipids as regulators of the lysosomal V-ATPase, with potential implications for peroxisomal disorders, and establishes inhibition of ether lipid synthesis and partial inhibition of the V-ATPase as candidate strategies to limit lipid accumulation in LSDs.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771051v1",
+            "journal": "bioRxiv · cell biology",
+            "authors": "Khazeeva, E.,  Strebel, J.,  Gaudon-Plesse, C.,  Seetharaman, M.,  Yap, W. S.,  ",
+            "published": "NA",
+            "doi": "10.64898/2026.12.09.771051"
+          },
+          "score": 68,
+          "score_reason": "CRISPR筛选揭示溶酶体机制",
+          "title_cn": "醚脂通过V-ATPase依赖性脂质内流调控溶酶体脂质储存",
+          "one_liner": "全基因组CRISPR筛选发现醚脂合成调控溶酶体V-ATPase，抑制其可减少多种溶酶体贮积病脂质蓄积。",
+          "key_findings": [
+            "在NPC细胞中全基因组CRISPR敲除筛选鉴定出醚脂合成通路调控溶酶体胆固醇储存。",
+            "遗传或药物抑制醚脂合成可减少NPC、NPA、Fabry和Tay-Sachs模型的脂质蓄积。",
+            "醚脂缺失升高溶酶体pH，机制为V-ATPase丰度与活性下降；部分抑制V-ATPase即可减少脂质储存。"
+          ],
+          "why_it_matters": "为溶酶体贮积病提供新靶点：醚脂合成与V-ATPase部分抑制可作为减少脂质蓄积的候选策略，并关联过氧化物酶体疾病，值得合成生物学与药物开发关注。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43187375",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Global metabolic rewiring driven by a heterologous methylmalonyl-CoA pathway elevates malonyl-CoA availability in Pseudomonas putida.",
+            "abstract": "Pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. To further tailor P. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-CoA (MM-CoA) biosynthetic operon to supply a key extender unit for polyketide assembly. Expression of this operon led to a marked increase in malonate production, which was further amplified upon co-expression with a polyketide synthase (PKS). Given that malonate is a hydrolysis product of malonyl-CoA (M-CoA), this observation indicates that the MM-CoA operon elevates intracellular M-CoA levels, followed by PKS-mediated hydrolysis. Proteomic and transcriptomic analyses and validation experiments further revealed that MM-CoA operon expression globally rewired metabolic fluxes, enhancing M-CoA availability through upregulated fatty acid degradation. This strategy enabled improved production of M-CoA-derived compounds, including flaviolin and 6-methylsalicylic acid, and established a broadly applicable approach to enhance polyketide biosynthesis in P. putida.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43187375/",
+            "journal": "Trends in biotechnology",
+            "authors": "Hwang, Li, Chen, et al.",
+            "published": "2026-12-14",
+            "doi": "10.1016/j.tibtech.2026.11.014"
+          },
+          "score": 62,
+          "score_reason": "假单胞菌代谢重编程，合成生物学常规",
+          "title_cn": "异源甲基丙二酰-CoA途径驱动的全局代谢重编程提升恶臭假单胞菌中丙二酰-CoA可用性",
+          "one_liner": "异源MM-CoA操纵子通过上调脂肪酸降解全局重编程代谢，提升恶臭假单胞菌丙二酰-CoA供给与聚酮产量。",
+          "key_findings": [
+            "引入异源甲基丙二酰-CoA合成操纵子后，丙二酸产量显著增加，共表达PKS时进一步放大。",
+            "蛋白组与转录组分析及验证实验表明，该操纵子上调脂肪酸降解，全局重编程代谢通量。",
+            "策略提升了flaviolin和6-甲基水杨酸等M-CoA衍生化合物产量，可推广至聚酮生物合成。"
+          ],
+          "why_it_matters": "为以恶臭假单胞菌为底盘合成聚酮类天然产物提供可推广的代谢工程策略，对合成生物学底盘改造与高值化合物生产有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43183713",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Biomarkers.",
+            "abstract": "BACKGROUND: Despite the growing global burden of Alzheimer's disease (AD), disease still cannot be reliably detected before irreversible neurodegeneration occurs. Circulating cell-free DNA (cfDNA) offers a direct readout of tissue-specific injury, but brain-derived signals are rare in plasma and difficult to resolve using single cfDNA features. We sought to develop a sequencing-based assay that integrates multiple properties of cfDNA to enable detection of neuronal injury associated with AD.\nMETHODS: Plasma cfDNA was isolated from individuals with AD and age- and sex-matched cognitively normal controls and sequenced using the Oxford Nanopore Technologies platform. We developed NEON (NEuron-derived cfDNA biomarker of neurodegeneratiON), a computational framework that integrates multiple cfDNA-derived features from a single sequencing experiment to detect neuron-derived cfDNA in plasma. NEON performs reference-based cell type deconvolution to detect neuron-derived cfDNA using two independent epigenetic signals: DNA methylation (5mC) and DNA hydroxymethylation (5hmC), the latter leveraging a unique neuron-associated enrichment of 5hmC. To our knowledge, this represents the first application of 5hmC-based deconvolution for detecting neuron-derived cfDNA. Additionally, NEON analyses nucleosome positioning patterns at brain- and AD-relevant genes, capturing fragmentomic features linked to gene expression that act as an orthogonal indicator of brain-derived cfDNA in plasma.\nRESULTS: In patient plasma samples, neuron-derived cfDNA was detected independently by both 5mC- and 5hmC-based deconvolution more frequently and with greater confidence than in controls, providing convergent evidence of increased neuron-derived cfDNA release in AD. Analysis of nucleosome positioning revealed systematic differences at brain- and AD-associated genes, including altered accessibility and nucleosome phasing features, consistent with increased contribution of brain-derived cfDNA in disease. While lone cfDNA features, including methylation-based deconvolution or nucleosome positioning metrics, showed limited ability to distinguish AD from controls, integrating these features markedly improved discrimination in a small patient cohort when combined within a classifier model.\nCONCLUSION: These results demonstrate that neuron-derived cfDNA can be detected in plasma using complementary epigenomic and fragmentomic signals, and that their integration is critical for robust discrimination of Alzheimer's disease. NEON highlights the value of multi-modal cfDNA analysis for developing blood-based biomarkers of neurodegeneration and provides a framework for future validation in larger and longitudinal cohorts.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43183713/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Frith, Mesnage, Chioza, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71966_004704"
+          },
+          "score": 60,
+          "score_reason": "纳米孔cfDNA多特征检测",
+          "title_cn": "基于多模态cfDNA分析的血浆神经元损伤检测用于阿尔茨海默病",
+          "one_liner": "NEON框架整合cfDNA甲基化、羟甲基化与核小体定位，提升AD血浆检测。",
+          "key_findings": [
+            "首次将5hmC去卷积用于检测血浆神经元来源cfDNA，与5mC结果相互印证。",
+            "AD患者血浆神经元cfDNA检出频率与置信度均高于对照，提示神经元损伤释放增加。",
+            "单特征区分能力有限，多模态整合后在小队列中显著提升AD判别。"
+          ],
+          "why_it_matters": "为神经退行性疾病提供多模态液体活检思路，可启发合成生物学构建高灵敏cfDNA检测与分类器，但样本量小需验证。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43185280",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Abstract Supplement: Biomarkers.",
+            "abstract": "BACKGROUND: Blood-based biomarkers are advancing Alzheimer's disease (AD) diagnosis but provide limited insight into which neuronal populations are affected. Cell-free DNA (cfDNA) retains stable, cell type-specific DNA methylation signatures that enable inference of cellular origin, offering a complementary, biologically grounded measure of neurodegeneration. We previously reported elevated cortical neuron-derived cfDNA in mild cognitive impairment (MCI) and AD, but this approach was constrained by DNA damage, PCR bias, and limited scope. Here, we present a native nanopore sequencing framework for genome-wide, cell type-resolved cfDNA methylation analysis without chemical conversion or amplification for detection of degeneration from selectively vulnerable neuronal populations in AD and other neurodegenerative diseases.\nMETHODS: DNA was extracted from human blood plasma and primary cortical, dopaminergic, and spinal motor neurons. Whole-genome native methylation sequencing was performed using nanopore technology (PromethION, Oxford Nanopore Technologies). Cell-of-origin classifiers were trained on neuron-specific differentially methylated regions (DMRs) identified across the genome. Blood plasma samples from healthy controls and patients with mild cognitive impairment (MCI)/AD (n = 80), Parkinson's disease (PD, n = 64), and amyotrophic lateral sclerosis (ALS, n = 70) were randomly split into training (30%) and independent testing (70%) cohorts for further classifier development and evaluation.\nRESULTS: Genome-wide methylation analysis identified extensive neuron-specific signatures, including 4,152,224 cortical, 130,137 dopaminergic, and 1,427,252 spinal motor neuron DMRs. In silico dilution experiments mixing neuron-derived reads into plasma-derived cfDNA reads demonstrated strong quantitative performance, with a mean R2 of 0.956 between predicted and true neuron fractions. When applied to clinical plasma samples, multivariate classifiers achieved robust disease discrimination: cortical neuron cfDNA for AD (AUC = 1.000, 95% CI: 1.000-1.000), dopaminergic neuron cfDNA for PD (AUC = 0.985, 95% CI: 0.969-1.000), and spinal motor neuron cfDNA for ALS (AUC = 0.991, 95% CI: 0.975-1.000).\nCONCLUSION: Integrating methylation signatures from multiple selectively vulnerable neuronal populations improved discrimination of AD, PD, and ALS from blood. Native cfDNA methylation profiling represents a scalable, minimally invasive approach for cell type-resolved detection and monitoring of neurodegeneration with biological specificity not accessible to existing blood-based biomarkers and potential for addition of other neuronal and glial types.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43185280/",
+            "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+            "authors": "Pollard, Saito, Miller, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1002/alz71966_005841"
+          },
+          "score": 58,
+          "score_reason": "纳米孔cfDNA甲基化，技术相关",
+          "title_cn": "基于天然纳米孔测序的血浆cfDNA甲基化细胞类型溯源用于神经退行性疾病检测",
+          "one_liner": "无需化学转化或扩增的纳米孔cfDNA甲基化测序，可从血浆中分辨AD、PD、ALS受累神经元来源。",
+          "key_findings": [
+            "全基因组鉴定出皮层、多巴胺能、脊髓运动神经元特异性DMR，分别达415万、13万、143万个。",
+            "体外稀释实验预测神经元比例与真实值平均R²=0.956，定量性能强。",
+            "临床血浆分类器区分AD、PD、ALS的AUC分别为1.000、0.985、0.991。"
+          ],
+          "why_it_matters": "为神经退行性疾病提供微创、细胞类型特异的血液检测框架，与现有血浆标志物互补；纳米孔天然甲基化流程无需转化扩增，便于在深圳落地转化与多组学整合。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.10.773075",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Developmental Niche Aligns Expansion of Mouse LTR Retrotransposons",
+            "abstract": "Long terminal repeat (LTR) retrotransposons are activated in successive waves during mammalian preimplantation development, yet why certain lineages achieve extraordinary evolutionary expansion remains poorly studied. Here we show that a small proportion of mouse LTR lineages disproportionately contribute to genomic copy number and insertion polymorphism. To follow their evolutionary trajectories, we organized LTR elements into 173 mesofamilies and resolved 387,879 individual copies into 10,650 phylogenetically sensible cohorts. We integrated this framework with developmental multiomics and genome-wide CRISPR modulation screens of eleven LTR reporters. Chromatin organization genes were preferentially enriched in activation screens of younger cohorts, while several evolutionarily successful lineages exhibited concordance between their expression window and those of their candidate activators. These observations support a model in which developmental niches facilitate transposable element (TE) specialization and potentially their evolutionary expansion, therefore establishing a framework for connecting the evolutionary history of TEs with the developmental regulations that govern their activity.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773075v1",
+            "journal": "bioRxiv · developmental biology",
+            "authors": "Li, T. D.,  Guo, Y.,  Tore, B.,  Diallo, C.,  Leu, N. A.,  Modzelewski, A. J.",
+            "published": "NA",
+            "doi": "10.64898/2026.12.10.773075"
+          },
+          "score": 58,
+          "score_reason": "CRISPR筛选转座子调控",
+          "title_cn": "发育生态位与小鼠LTR逆转录转座子扩张的协同",
+          "one_liner": "少数小鼠LTR谱系贡献了大部分基因组拷贝与插入多态性，其表达窗口与候选激活因子在发育上一致。",
+          "key_findings": [
+            "将LTR分为173个中家族、10,650个系统发育队列，解析387,879个拷贝。",
+            "整合发育多组学与11个LTR报告基因的全基因组CRISPR筛选。",
+            "年轻队列激活筛选富集染色质组织基因，成功谱系表达窗口与激活因子一致。"
+          ],
+          "why_it_matters": "为将转座子进化史与发育调控连接提供框架，可指导合成生物学中利用发育特异性启动子与CRISPR筛选设计可控转座元件。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43183132",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Endogenous Regulatory Elements and Subcellular Markers Expand Genetic Engineering Toolbox for the Centric Diatom Chaetoceros muelleri.",
+            "abstract": "Advancing the centric diatom Chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. Here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity through dual-resistance-gene expression. Four compact promoters (MLRQp_500bp, FCP1p_300bp, EF1Ap_300bp, and ATPCp_800bp) and five native bidirectional promoters (Dp1-Dp5) were identified. Promoter activity was further confirmed using green fluorescent protein (GFP) reporters, which produced robust cytosolic fluorescence and protein accumulation. As a proof of utility, one promoter drove expression of a plastid-targeted Δ12 fatty acid desaturase, increasing the abundance of its corresponding C16 polyunsaturated fatty acid products. In parallel, GFP fusion markers established a fluorescence-based reference framework for major cellular compartments and plastid-associated subcompartments in C. muelleri. Together, these resources provide a foundational genetic expression and localization toolkit for C. muelleri and support future functional-genomics and metabolic engineering in this ecologically and biotechnologically important centric diatom.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43183132/",
+            "journal": "ACS synthetic biology",
+            "authors": "Yin, Pan, Hu, et al.",
+            "published": "2026-12-14",
+            "doi": "10.1021/acssynbio.6c00637"
+          },
+          "score": 55,
+          "score_reason": "硅藻遗传工具箱，常规平台建设",
+          "title_cn": "内源调控元件与亚细胞标记拓展中心硅藻Chaetoceros muelleri的基因工程工具箱",
+          "one_liner": "鉴定4个紧凑启动子和5个双向启动子，并建立GFP亚细胞定位框架，用于C. muelleri基因工程。",
+          "key_findings": [
+            "以抗性标记和GFP报告系统筛选出4个紧凑启动子及5个天然双向启动子。",
+            "一个启动子驱动质体靶向Δ12脂肪酸去饱和酶表达，提升C16多不饱和脂肪酸产物。",
+            "GFP融合标记建立主要细胞区室及质体亚区室的荧光定位参考框架。"
+          ],
+          "why_it_matters": "为硅藻合成生物学提供可用的内源启动子与定位工具，可直接用于代谢工程和功能基因组研究，对深圳藻类生物制造方向有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43187562",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Luvometinib in recurrent/refractory pediatric Langerhans cell histiocytosis: a single-arm, multi-center, phase 2 trial.",
+            "abstract": "Although mitogen-activated protein kinase pathway inhibitors have been approved for adult histiocytic neoplasms, none has been approved for pediatric Langerhans cell histiocytosis (LCH). This single-arm, open-label, phase 2 trial (NCT05997602) evaluated the efficacy and safety of luvometinib, a MEK1/2 inhibitor, in recurrent/refractory pediatric LCH, regardless of genotypes. Primary endpoint was independent review committee-assessed objective response rate (ORR) per positron emission tomography response criteria (PRC). Between September 21, 2023, and February 19, 2025, 46 patients were enrolled. The median follow-up was 15.1 months (range, 6.0-22.7). Among 42 patients in efficacy analysis set, the ORR and disease control rate assessed by IRC per PRC were 90.5% (95% CI, 77.4-97.3) and 95.2% (95% CI, 83.8-99.4), respectively. Based on Histiocyte Society Evaluations and Treatment guidelines, investigator-assessed ORR was 97.8% (95% CI, 88.5-99.9) and 12-month progression-free survival rate was 97.8% (95% CI, 85.6-99.7). Variant allele frequency of MAPK pathway mutations in cell-free DNA became undetectable in 78.9% (15/19) of patients. Grade ≥ 3 treatment-related adverse events (TRAEs) were reported in 4 (8.7%) patients. No TRAE led to treatment discontinuation. In the first prospective genotype-agnostic phase 2 study in pediatric LCH, luvometinib demonstrated profound response in the recurrent/refractory setting across diverse genotypes with an acceptable safety profile. Trial registration: This study was registered with ClinicalTrials.gov on August 8, 2023 (Identifier: NCT05997602).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43187562/",
+            "journal": "Blood cancer journal",
+            "authors": "Zhang, Liu, Yu, et al.",
+            "published": "2026-07-29",
+            "doi": "10.1038/s41408-026-01585-w"
+          },
+          "score": 55,
+          "score_reason": "MEK抑制剂儿科试验",
+          "title_cn": "Luvometinib 治疗复发/难治性儿童朗格汉斯细胞组织细胞增生症：单臂、多中心、2期试验",
+          "one_liner": "MEK1/2抑制剂luvometinib在复发/难治性儿童LCH中ORR达90.5%，安全性可接受。",
+          "key_findings": [
+            "46例入组，42例可评估，IRC按PET标准评估ORR 90.5%、疾病控制率95.2%。",
+            "研究者评估ORR 97.8%，12个月无进展生存率97.8%。",
+            "78.9%患者cfDNA中MAPK通路突变等位基因频率转阴；≥3级TRAE仅8.7%，无因TRAE停药。"
+          ],
+          "why_it_matters": "儿童LCH尚无获批MAPK通路抑制剂，该研究为首个不限基因型的2期前瞻性证据，提示MEK抑制在复发/难治人群疗效显著，对儿科罕见病靶向治疗开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.09.772783",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Mitochondrial tryparedoxin peroxidase promotes stress adaptation and infectivity in Trypanosoma cruzi: insights from CRISPR/Cas9-generated deficient lines",
+            "abstract": "Trypanosoma cruzi, the causative agent of Chagas disease, encounters diverse environmental stresses throughout its complex life cycle, yet the molecular mechanisms underlying its adaptation remain incompletely understood. Mitochondrial tryparedoxin peroxidase (mTXNPx) has been implicated in redox homeostasis and stress responses, but its precise role in parasite fitness and infectivity remains unclear. Here, we generated mTXNPx-deficient T. cruzi lines using CRISPR/Cas9-mediated gene editing and characterized their growth, thermal stress tolerance, and infectivity. Partial loss of mTXNPx affected parasite growth, enhanced susceptibility to nifurtimox, diminished recovery from thermal stress, and diminished intracellular replication and infectivity both in vitro and in vivo. Transcriptomic analyses revealed that mTXNPx modulates mitochondrial proteostasis and stress-responsive pathways. Together, these findings indicate that mTXNPx plays a broader role than its canonical antioxidant function, contributing to mitochondrial homeostasis and promoting parasite fitness, including stress adaptation and infectivity",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772783v1",
+            "journal": "bioRxiv · cell biology",
+            "authors": "Specker, G.,  Diaz-Viraque, F.,  Libisch, G.,  Parodi-Talice, A.,  Estrada, D., ",
+            "published": "NA",
+            "doi": "10.64898/2026.12.09.772783"
+          },
+          "score": 52,
+          "score_reason": "CRISPR敲除寄生虫基因",
+          "title_cn": "线粒体锥虫过氧化物酶mTXNPx促进克氏锥虫应激适应与感染性：CRISPR/Cas9缺陷株研究",
+          "one_liner": "CRISPR/Cas9敲低mTXNPx削弱克氏锥虫生长、热应激恢复、胞内复制与感染性。",
+          "key_findings": [
+            "CRISPR/Cas9构建mTXNPx部分缺失株，生长受损且对硝呋莫司更敏感。",
+            "热应激后恢复能力下降，体外与体内胞内复制及感染性均减弱。",
+            "转录组显示mTXNPx调控线粒体蛋白稳态与应激响应通路。"
+          ],
+          "why_it_matters": "为恰加斯病病原体的氧化还原与线粒体稳态机制提供遗传学证据，提示mTXNPx可作为抗寄生虫靶点；对合成生物学改造寄生虫或构建减毒株有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:fde40bcf61009163",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront",
+            "abstract": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ...",
+            "url": "https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "AZ百亿美元收购罕见肥胖药企",
+          "title_cn": "阿斯利康101亿美元收购Rhythm，押注罕见肥胖症药物",
+          "one_liner": "阿斯利康以101亿美元首付、最高112亿美元收购Rhythm，扩充罕见病管线。",
+          "key_findings": [
+            "交易首付101亿美元，总对价最高112亿美元",
+            "Rhythm核心资产为罕见肥胖症药物，属罕见病领域",
+            "阿斯利康借此扩充罕见病产品组合，服务其800亿美元营收目标"
+          ],
+          "why_it_matters": "罕见肥胖症靶点与代谢通路是合成生物学与基因治疗可切入的方向，大额并购反映该赛道估值与临床价值获认可，值得关注其靶点机制与后续管线整合。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:702f3ea2947df904",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
+            "abstract": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
+            "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "礼来GLP-1口服药获FDA批准",
+          "title_cn": "礼来GLP-1口服药Foundayo获FDA批准用于2型糖尿病",
+          "one_liner": "FDA批准礼来GLP-1口服药Foundayo用于2型糖尿病，为肥胖药打开巨大市场。",
+          "key_findings": [
+            "FDA周五批准礼来GLP-1口服药Foundayo，适应症为2型糖尿病。",
+            "该药原为肥胖药物，此次获批打开巨大市场空间。",
+            "口服GLP-1剂型，区别于现有注射类GLP-1产品。"
+          ],
+          "why_it_matters": "口服GLP-1获批将重塑代谢疾病药物格局，对合成生物学背景研究者而言，口服多肽递送与产能工艺是值得关注的转化方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c5b50c4e3ddd4d3b",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
+            "abstract": "The obesity therapy whose disappointing Phase 3 results were responsible for wiping roughly $100 billion off Novo’s market cap will soon get an approval decision from the FDA. The verdict for CagriSema is expected to ...",
+            "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "CagriSema临近FDA审批，肥胖重磅药",
+          "title_cn": "诺和诺德或借品牌延伸推广 CagriSema，拟以“Wegovy Plus”命名",
+          "one_liner": "诺和诺德考虑以“Wegovy Plus”品牌推广肥胖疗法 CagriSema，FDA 审批决定即将公布。",
+          "key_findings": [
+            "CagriSema 的 FDA 审批决定预计近期公布。",
+            "其 3 期结果令人失望，曾致诺和诺德市值蒸发约 1000 亿美元。",
+            "公司或借 Wegovy 品牌延伸命名，以强化市场认知。"
+          ],
+          "why_it_matters": "肥胖与代谢领域是合成生物学多肽、递送与口服制剂的重要应用场景；该药审批结果与品牌策略将影响同类管线估值与竞争格局。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7a47a536670149d8",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+            "abstract": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
+            "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "AZ百亿美元收购罕见病药企",
+          "title_cn": "阿斯利康以101亿美元收购Rhythm Pharmaceuticals，加码罕见病肥胖管线",
+          "one_liner": "阿斯利康以101亿美元收购Rhythm Pharmaceuticals，扩充罕见病肥胖药物组合。",
+          "key_findings": [
+            "交易对价101亿美元，为预付金额",
+            "Rhythm核心产品为罕见型肥胖治疗药物",
+            "收购旨在扩展阿斯利康罕见病业务版图"
+          ],
+          "why_it_matters": "罕见病肥胖靶点与代谢通路是合成生物学与基因治疗可切入的方向，大药企重金布局提示该领域商业价值与研发热度上升。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b48a42380d08477f",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
+            "abstract": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+            "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 82,
+          "score_reason": "首个干燥综合征靶向药FDA获批",
+          "title_cn": "诺华药物获FDA批准用于严重自身免疫病，成为干燥综合征首个靶向药",
+          "one_liner": "诺华药物Khondaya获FDA批准治疗干燥综合征，成为该病首个靶向药物。",
+          "key_findings": [
+            "FDA批准诺华Khondaya用于干燥综合征",
+            "该药是干燥综合征首个靶向治疗药物",
+            "适应症为严重自身免疫性疾病"
+          ],
+          "why_it_matters": "干燥综合征长期缺乏靶向疗法，首个靶向药获批提示自身免疫病靶点验证路径，对合成生物学抗体与细胞疗法开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:1f434abac8b144aa",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Cabaletta halts its autoimmune CAR-T program following patient death",
+            "abstract": "Cabaletta Bio is pausing clinical trials for its autoimmune CAR-T therapy resecabtagene autoleucel, also known as rese-cel, following a patient’s death in a myositis study. The adult patient developed grade 1 cytokine release syndrome nine ...",
+            "url": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "自免CAR-T患者死亡，安全性警示",
+          "title_cn": "Cabaletta 因患者死亡暂停自身免疫 CAR-T 项目",
+          "one_liner": "Cabaletta 因肌炎研究中一名患者死亡，暂停自身免疫 CAR-T 疗法 rese-cel 的临床试验。",
+          "key_findings": [
+            "患者为成人，出现 1 级细胞因子释放综合征后死亡",
+            "暂停涉及自身免疫 CAR-T 疗法 resecabtagene autoleucel（rese-cel）的临床试验",
+            "事件发生在肌炎研究中，具体死因细节摘要未完整披露"
+          ],
+          "why_it_matters": "自身免疫 CAR-T 是细胞治疗向非肿瘤领域扩展的关键方向；此次死亡事件提示安全性风险，对评估 CAR-T 在自身免疫病中的风险收益比有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:f760e579299665f4",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
+            "abstract": "The centerpiece of Merck’s $10.8 billion Prometheus buyout succeeded in a key pivotal IBD trial, the company said Tuesday morning, while also failing a mid-stage study for rheumatoid arthritis. Patients with ulcerative colitis responded to ...",
+            "url": "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "默沙东TL1A三期成功，IBD重要",
+          "title_cn": "默沙东抗TL1A药物UC三期成功，类风湿关节炎中期试验失败",
+          "one_liner": "默沙东抗TL1A药物在溃疡性结肠炎三期试验成功，但类风湿关节炎中期试验失败。",
+          "key_findings": [
+            "该药是默沙东108亿美元收购Prometheus的核心资产",
+            "溃疡性结肠炎患者对治疗有应答，关键IBD三期试验成功",
+            "类风湿关节炎中期试验未达预期，适应症拓展受挫"
+          ],
+          "why_it_matters": "TL1A是IBD与纤维化领域的热门靶点，该药三期成功验证了靶点价值，对国内同类抗体与合成生物学蛋白药研发有参考意义。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:73b6336428fd93d4",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
+            "abstract": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years. Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ...",
+            "url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "赛诺菲410亿并购内幕，MNC动向",
+          "title_cn": "赛诺菲与Insmed如何谈成410亿美元闪电交易",
+          "one_liner": "赛诺菲新任CEO Garijo仅用六周敲定410亿美元收购Insmed，为三年多来生物制药最大交易。",
+          "key_findings": [
+            "交易规模410亿美元，为三年多来生物制药领域最大并购",
+            "从巴黎一次晚餐到签约仅用六周，谈判节奏极快",
+            "周一披露的财务文件揭示了谈判推进过程"
+          ],
+          "why_it_matters": "大额并购反映赛诺菲新CEO的战略方向与管线补强重点，对判断呼吸/罕见病领域合作与竞争格局有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:b99500f986afe2ed",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å¼é¨å¹¿éä¼æº å¾å¬ä¸´åºä¸çº¿å£°é³ââå½å®¶å»ä¿å±æå®æ¨è¿å½å®¶åºæ¬å»çä¿é©å»çæå¡é¡¹ç®ç®å½ç¼å¶å·¥ä½",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å¼é¨å¹¿éä¼æº å¾å¬ä¸´åºä¸çº¿å£°é³ââå½å®¶å»ä¿å±æå®æ¨è¿å½å®¶åºæ¬å»çä¿é©å»çæå¡é¡¹ç®ç®å½ç¼å¶å·¥ä½ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å¼é¨å¹¿éä¼æº å¾å¬ä¸´åºä¸çº¿å£°é³ââå½å®¶å»ä¿å±æå®æ¨è¿å½å®¶åºæ¬å»çä¿é©å»çæå¡é¡¹ç®ç®å½ç¼å¶å·¥ä½end--> æ¥æï¼2026-12-15 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->2026å¹´ç§ï¼ä»ä¸å°è¥¿ãä»åå°åç3000ä½å®¶å»çæºæï¼éç»­æ¶å°äºä¸ä»½å»ä¿é¨é¨çå¾æ±æè§å½ï¼å½ä¸­è¯¦ç»ååºäº900ä½ä¸ªå»çæå¡é¡¹ç®ï¼è¯·åç§å®¤ä¸ä¸äººåå¯¹æ¯ä¸ªé¡¹ç®æ¯å¦å»ºè®®çº³å ¥å»ä¿ç®å½æåºå»ºè®®ãå»ä¿å»çæå¡é¡¹ç®ç®å½ï¼éä¿è®²å°±æ¯æç¡®ç°æçææ¯ãæ²»çãæ£æ¥ãæ£éªãè¯å¯ç­é¡¹ç®ï¼åªäºå",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/15/art_14_23656.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "医保服务项目目录编制，有参考价值",
+          "title_cn": "国家医保局推进国家基本医疗保险医疗服务项目目录编制工作",
+          "one_liner": "国家医保局向3000余家医疗机构征集900余项医疗服务项目是否纳入医保目录的意见。",
+          "key_findings": [
+            "2026年秋季起向全国3000余家医疗机构发放征求意见函",
+            "涉及900余个手术、治疗、检查、检验、诊察等项目",
+            "由各科室专业人员逐项提出是否纳入医保目录的建议"
+          ],
+          "why_it_matters": "医保目录决定新技术与检测项目的支付准入，合成生物学相关诊断、基因治疗等能否进医保将影响深圳企业商业化路径。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:916e43eab76844ab",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "èåâä¸ç»´èµè½âæºå¶ æ¨è¿å»ä¿ç»åç®¡çæå¡æºè½è·å",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ èåâä¸ç»´èµè½âæºå¶ æ¨è¿å»ä¿ç»åç®¡çæå¡æºè½è·å --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->èåâä¸ç»´èµè½âæºå¶ æ¨è¿å»ä¿ç»åç®¡çæå¡æºè½è·åend--> æ¥æï¼2026-12-15 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->ä¸ºæ·±åå»çä¿éå¶åº¦æ¹é©çå³ç­é¨ç½²ï¼ç¦å»ºçå»ä¿é¨é¨å´ç»âç»ç®é«æãæ¯ä»ä¾¿æ·ãæå¡æºè½âç®æ ï¼ç§¯ææ¢ç´¢ä»¥æ°å­åãæºè½åãç²¾ç»åä¸ºæ ¸å¿çâä¸ç»´èµè½âè·¯å¾ï¼çåæå»ºè¦çå»è¯æºæãå»è¯ä¼ä¸ååä¿ç¾¤ä¼çé«æååå»ä¿ç»åæ°çæãèç¦éæ±èµè½ï¼æé ååé«æçå»ä¿ç»ç®æ°çæï¼ä¸ï¼å³æ¶ç»ç®âå éåº¦âï¼ç ´è§£å«èµé¾é¢ãåæ°æå»ºâæ¥æ¨ä»ãæç»ç®ãå¹´æ¸ ç®âçå»ä¿åº",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/15/art_14_23658.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "医保经办智能化，常规政策",
+          "title_cn": "福建医保部门以“三维赋能”机制推进医保经办管理服务智能化",
+          "one_liner": "福建医保部门以数字化、智能化、精细化为核心，推进医保经办管理服务智能化升级。",
+          "key_findings": [
+            "构建覆盖医药机构、医药企业和参保群众的高效协同医保经办新生态。",
+            "聚焦需求赋能，打造协同高效的医保结算新生态。",
+            "创新“日拨付、月结算、年清算”的医保基金结算模式。"
+          ],
+          "why_it_matters": "医保结算与支付流程数字化升级，可能影响合成生物学相关药品、检测服务的医保准入与回款效率，值得关注。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:70f7a14af1f6ffed",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "è é´å¥åº·ä¸äºï¼æ°çâä¸ªäººå»ä¿äºâä¸çº¿ âå¯ç©¿æ´è®¾å¤æ°æ®æ¥è¯¢âåè½",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ è é´å¥åº·ä¸äºï¼æ°çâä¸ªäººå»ä¿äºâä¸çº¿ âå¯ç©¿æ´è®¾å¤æ°æ®æ¥è¯¢âåè½ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->è é´å¥åº·ä¸äºï¼æ°çâä¸ªäººå»ä¿äºâä¸çº¿ âå¯ç©¿æ´è®¾å¤æ°æ®æ¥è¯¢âåè½end--> æ¥æï¼2026-12-15 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->æ°çç»´å¾å°èªæ²»åºå»çä¿éå±æ¨è¿ä¸ªäººå»ä¿äºæç¥åä½ï¼èç¦å»ä¿æ°å­åè½¬åä¸å¯ç©¿æ´å¥åº·æ°æ®èååºç¨ï¼æéä¸ªäººå»ä¿äºä¸å¯ç©¿æ´å¥åº·æ°æ®æ¥å£ï¼æ¨å¨é¢å¤å¥åº·çæµæ°æ®ä¸ä¸ªäººå»ä¿ä¿¡æ¯äºç«¯äºèäºéï¼ä¸ºåä¿äººæä¾æ´è¿ç»­ãæ´ä¸ªæ§åçå¥åº·ç®¡çæå¡æ¯æãä»ä¹æ¯å¯ç©¿æ´è®¾å¤æ°æ®æ¥å ¥ï¼ç®åæ¥è¯´ï¼å¯ç©¿æ´è®¾å¤æ°æ®æ¥å ¥å°±æ¯ç±åä¿äººæ¬äººä¸»å¨ææï¼å°æº",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/15/art_14_23660.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 40,
+          "score_reason": "新疆地方医保云，弱相关",
+          "title_cn": "新疆“个人医保云”上线，新增可穿戴设备数据查询功能",
+          "one_liner": "新疆医保局打通个人医保云与可穿戴健康数据接口，参保人授权后可查询院外监测数据。",
+          "key_findings": [
+            "个人医保云与可穿戴健康数据接口打通，院外监测数据与医保信息云端互联互通",
+            "可穿戴设备数据接入须由参保人本人主动授权",
+            "为参保人提供更连续、更个性化的健康管理服务支撑"
+          ],
+          "why_it_matters": "可穿戴健康数据接入医保云，为合成生物学健康监测与数字疗法产品提供官方数据通道，值得关注数据合规与接口标准。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pbc:5d8a9d9db02c3daf",
+            "source": "pbc",
+            "source_label": "中国人民银行",
+            "tier": "official",
+            "title": "true",
+            "abstract": "ä¸­å½æ®æ éèææ åææ¥åï¼2025å¹´ï¼ãçåæ¨è¿æ®æ éèé«è´¨éåå±ãä¸ºå ¨é¢åæ 2025å¹´ä¸­å½æ®æ éèåå±æ åµãå¤æªå¹¶ä¸¾æåæ®æ éèåå±è´¨æãæ·±å ¥å¼å±éèæå¡è½åæåå·¥ç¨ãä¸æ­ä¸°å¯äº§ååæå¡ä¾ç»ãä¸ºå½é æ®æ éèåå±è´¡ç®ä¸­å½ç»éªåæºæ §ãä¸æ¯éèæ¯æä¹¡æå ¨é¢æ¯å ´ãæ°è¥åå°å¾®ä¼ä¸ãæ°çé¢åæ´å ç²¾åæåãæ®æ å°å¾®ååæ·ä¿¡ç¨è´·æ¬¾å æ¯æç»­æåãäºæ¯åºç¡éèæå¡éå¢é¢æ©ãè´¨ææåãäºæ¯æ®æ ä¿é©äº§åä¾ç»ä½ç³»è¿ä¸æ­¥å®åã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121514500148849/index.html",
+            "journal": "中国人民银行",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "标题无效，无法判断内容",
+          "title_cn": "中国普惠金融指标分析报告（2025年）",
+          "one_liner": "央行发布2025年普惠金融报告，强调提升服务质效与产品供给。",
+          "key_findings": [
+            "金融支持乡村振兴、民营小微和民生领域更精准有力",
+            "普惠小微和农户信用贷款占比持续提升",
+            "普惠保险产品供给体系进一步完善"
+          ],
+          "why_it_matters": "与合成生物学研发无直接关联，但可了解深圳小微与科创企业融资环境及普惠金融政策走向。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:920a014b607fdee1",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Preserving human understanding in the age of superintelligence",
+            "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+            "url": "https://openai.com/index/preserving-human-understanding",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "OpenAI安全治理方向，值得关注",
+          "title_cn": "OpenAI：超级智能时代如何保留人类对AI研究的掌控",
+          "one_liner": "OpenAI 阐述将AI研究置于人类指导之下的计划，并明确不追求完全递归式自我改进。",
+          "key_findings": [
+            "OpenAI 公布保持AI研究受人类指导的路线安排",
+            "明确表示不会追求完全递归式自我改进",
+            "内容为原则性表态，未披露具体技术或时间表"
+          ],
+          "why_it_matters": "递归自我改进是AI能力跃升的关键变量，OpenAI 的公开立场影响行业安全规范与监管预期，也关系到合成生物学中AI辅助设计工具的可控性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7f95edc1fb2b37c5",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Meet Skydive",
+            "abstract": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+            "url": "https://openai.com/index/meet-skydive",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "ChatGPT操控Mac，Agent能力进展",
+          "title_cn": "OpenAI 推出 Skydive：让 ChatGPT 实时查看并操作 Mac",
+          "one_liner": "OpenAI 发布 Skydive，ChatGPT 可实时查看并操作 Mac，支持文字或语音指令并可在执行中引导。",
+          "key_findings": [
+            "Skydive 让 ChatGPT 实时查看并操作 Mac 桌面",
+            "支持文字或语音下达指令，用户可在其工作时实时引导",
+            "由 OpenAI News 发布，属 OpenAI 官方产品动态"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，桌面级 AI 代理可自动化文献检索、序列分析与实验记录等重复性电脑操作，值得关注其可靠性与数据安全边界。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:5191831283b6d160",
+            "source": "rss",
+            "source_label": "NVIDIA Newsroom",
+            "tier": "official",
+            "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+            "abstract": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+            "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+            "journal": "NVIDIA Newsroom",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "英伟达开源模型投资策略",
+          "title_cn": "AI模型持续迭代，企业该投资什么？",
+          "one_liner": "NVIDIA Nemotron Labs 系列文章探讨：模型不断升级时，企业应如何投资以构建专用AI系统。",
+          "key_findings": [
+            "Nemotron Labs 博客系列聚焦开放模型、数据集与训练技术",
+            "面向企业在 NVIDIA 平台上构建专用 AI 系统与应用",
+            "强调用开放技术栈在生产中交付实际价值"
+          ],
+          "why_it_matters": "合成生物学研发正大量引入AI辅助设计与文献挖掘；了解开放模型与训练技术栈，有助于判断自建专用模型的投入与平台选择。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:59b3a083abc81ee6",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "AI use is accelerating. So is the gap between companies.",
+            "abstract": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-15",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "企业AI采用趋势，相关但常规",
+          "title_cn": "企业AI应用加速普及，企业间差距同步拉大",
+          "one_liner": "2026年企业AI使用量翻倍以上，智能体跨行业扩散，前沿企业与落后者差距扩大。",
+          "key_findings": [
+            "2026年企业AI使用量增长超过一倍，智能体应用已扩散至多个行业。",
+            "前沿企业已形成成熟的AI工作方式，与普通企业的能力差距持续拉大。",
+            "报告提示企业为2027年智能体化企业（agentic enterprise）提前布局。"
+          ],
+          "why_it_matters": "合成生物学研发高度依赖数据与自动化实验，AI智能体可加速菌株设计、文献挖掘与实验闭环；了解前沿企业实践有助于判断深圳团队是否需提前引入智能体工作流。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:cd69c02bcf747a9e",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How teams across MIXI build software with Codex",
+            "abstract": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+            "url": "https://openai.com/business/customer-stories/mixi-codex",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 58,
+          "score_reason": "Codex企业应用案例，常规",
+          "title_cn": "MIXI 各团队如何用 Codex 构建软件",
+          "one_liner": "MIXI 用 Codex 测试手游、开发工具，零编程员工一周内完成机器人接传感器试验。",
+          "key_findings": [
+            "Codex 被用于手游测试与跨团队工具开发",
+            "一名从未写代码的员工约一周完成机器人接传感器试验",
+            "案例来自 OpenAI News，属企业级 AI 编程落地实践"
+          ],
+          "why_it_matters": "对合成生物学研发者而言，这展示了低代码 AI 工具降低自动化与实验设备集成门槛的潜力，可参考用于实验室自动化脚本与仪器对接。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:6ed95464f4605b40",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Is insurance the answer?",
+            "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+            "url": "https://openai.com/index/is-insurance-the-answer",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "AI风险保险讨论，边缘相关",
+          "title_cn": "保险能成为前沿AI失控风险的解法吗？",
+          "one_liner": "OpenAI 刊文探讨保险公司如何借助独立评估，为研究实验室前沿AI智能体失控风险定价。",
+          "key_findings": [
+            "提出由保险公司用独立评估为前沿AI失控风险定价的思路",
+            "聚焦研究实验室内部前沿AI智能体失控这一具体场景",
+            "属观点探讨，未披露具体产品、费率或落地数据"
+          ],
+          "why_it_matters": "合成生物学实验室正引入AI智能体辅助设计与实验，失控风险与生物安全直接相关；保险定价机制或成为外部安全约束与合规成本的新变量。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:24823641bb557243",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+            "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+            "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "AI责任保险层，边缘相关",
+          "title_cn": "Ollive AI 用 Decisions API 与 Codex 为 AI 智能体构建责任保险层",
+          "one_liner": "Ollive AI 以 Decisions API 标记智能体潜在违规，并用 Codex 测试修复方案，构建 AI 责任保险层。",
+          "key_findings": [
+            "Decisions API 用于实时标记 AI 智能体的潜在违规行为",
+            "Codex 用于生成并测试修复方案，形成检测—修复闭环",
+            "定位为 AI 责任保险层，面向智能体合规与风险管控"
+          ],
+          "why_it_matters": "合成生物学研发正引入 AI 智能体做实验设计与流程自动化，违规检测与责任归属是落地瓶颈；该思路可借鉴到实验室智能体的合规审计与风险兜底。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7acefc725aae4417",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+            "abstract": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+            "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 52,
+          "score_reason": "Codex设计案例，弱相关",
+          "title_cn": "CodeRabbit 设计师用 Codex 将设计想法直接变成生产软件",
+          "one_liner": "CodeRabbit 设计师 Isabella Wang 借助 Codex 从首个 PR 到客户喜爱的动画，将设计直接落地生产。",
+          "key_findings": [
+            "设计师用 Codex 完成从设计到生产代码的全流程",
+            "案例覆盖首个 pull request 到客户喜爱的动画效果",
+            "属 OpenAI 官方发布的 Codex 应用案例，非产品更新"
+          ],
+          "why_it_matters": "对合成生物学研发团队而言，这提示 AI 编码工具可让非工程背景成员直接产出可用软件，降低实验数据工具与自动化脚本的开发门槛。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:ff98a2824ac80469",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+            "abstract": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 48,
+          "score_reason": "AI数据交易争议，弱相关",
+          "title_cn": "AI 公司低价收购破产企业资产，员工数据成肥肉",
+          "one_liner": "FTC 被呼吁叫停破产资产甩卖，谷歌拟收购 Spirit 数据。",
+          "key_findings": [
+            "破产企业资产被 AI 公司低价收购，员工数据成为交易标的",
+            "FTC 面临压力，被要求制止可疑的破产资产出售",
+            "谷歌正准备收购 Spirit 的数据资产"
+          ],
+          "why_it_matters": "合成生物学企业常积累大量员工与研发数据，破产清算时数据流向缺乏约束，涉及隐私与生物安全合规风险。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:23d462a0bf5daeaa",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+            "abstract": "Tooling and permissions issues led to a delay in automated recovery.",
+            "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-14",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "微软云服务故障，弱相关",
+          "title_cn": "微软宣布\"红色警报\"一个月后再遇服务中断",
+          "one_liner": "微软宣布\"红色警报\"一个月后再次发生服务中断，自动化恢复因工具与权限问题延迟。",
+          "key_findings": [
+            "微软再次发生服务中断，距其宣布\"红色警报\"仅一个月",
+            "故障源于工具与权限问题，导致自动化恢复流程延迟",
+            "事件由 Ars Technica 报道，具体受影响服务未在摘要中说明"
+          ],
+          "why_it_matters": "合成生物学研发高度依赖云平台与自动化工具链，微软连续故障提示需评估关键数据与流程的冗余备份及供应商风险。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
