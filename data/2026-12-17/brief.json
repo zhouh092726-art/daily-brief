@@ -1,0 +1,1126 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:54:54.009297+08:00",
+  "fetched_ids": [
+    "pubmed:43182573",
+    "pubmed:43195622",
+    "pubmed:43195010",
+    "pubmed:43179414",
+    "pubmed:43179413",
+    "pubmed:43191403",
+    "pubmed:43197619",
+    "pubmed:43197870",
+    "pubmed:43197865",
+    "pubmed:43197764",
+    "pubmed:43197370",
+    "pubmed:43197369",
+    "pubmed:43197311",
+    "pubmed:43196382",
+    "pubmed:43194765",
+    "pubmed:43194588",
+    "pubmed:43195563",
+    "pubmed:43194459",
+    "pubmed:43192893",
+    "pubmed:43192834",
+    "pubmed:43192737",
+    "pubmed:43192735",
+    "pubmed:43192715",
+    "pubmed:43192706",
+    "pubmed:43192617",
+    "pubmed:43191899",
+    "pubmed:43191794",
+    "pubmed:43191690",
+    "pubmed:43191656",
+    "pubmed:43190967",
+    "pubmed:43189102",
+    "pubmed:43189009",
+    "pubmed:43187596",
+    "pubmed:43187458",
+    "pubmed:43187730",
+    "pubmed:43187375",
+    "pubmed:43186988",
+    "pubmed:43186381",
+    "pubmed:43184756",
+    "pubmed:43184539",
+    "pubmed:43183132",
+    "pubmed:43183038",
+    "pubmed:43182811",
+    "pubmed:43195793",
+    "pubmed:43180814",
+    "pubmed:43180683",
+    "pubmed:43180086",
+    "pubmed:43180037",
+    "pubmed:43180013",
+    "pubmed:43180012",
+    "pubmed:43179887",
+    "pubmed:43179162",
+    "pubmed:43195956",
+    "pubmed:43195639",
+    "pubmed:43195168",
+    "pubmed:43186528",
+    "pubmed:43186457",
+    "pubmed:43179705",
+    "pubmed:43178568",
+    "pubmed:43186602",
+    "pubmed:43195508",
+    "pubmed:43195338",
+    "pubmed:43195128",
+    "pubmed:43195106",
+    "pubmed:43195055",
+    "pubmed:43192986",
+    "pubmed:43189039",
+    "pubmed:43187238",
+    "pubmed:43185344",
+    "pubmed:43185280",
+    "pubmed:43184633",
+    "pubmed:43184130",
+    "pubmed:43183937",
+    "pubmed:43183713",
+    "pubmed:43189758",
+    "pubmed:43189733",
+    "pubmed:43189436",
+    "pubmed:43189394",
+    "pubmed:43178987",
+    "pubmed:43178850",
+    "pubmed:43178829",
+    "pubmed:43178804",
+    "pubmed:43190278",
+    "pubmed:43195227",
+    "pubmed:43190385",
+    "pubmed:43196052",
+    "pubmed:43193489",
+    "pubmed:43187170",
+    "pubmed:43196005",
+    "pubmed:43195283",
+    "pubmed:43194117",
+    "pubmed:43194113",
+    "pubmed:43188046",
+    "pubmed:43181760",
+    "pubmed:43187562",
+    "pubmed:43178690",
+    "pubmed:43178679",
+    "biorxiv:10.64898/2026.12.12.773197",
+    "rss:52c1020d2c45a212",
+    "rss:2394b08b1aa18032",
+    "rss:9375f5ed26c1b0ab",
+    "rss:3f42a570edd0b403",
+    "rss:9d486b1693d8cc30",
+    "rss:bc335a4eba5f5863",
+    "rss:6d9ff5b28cc23fe0",
+    "rss:07afd2e3d34f6e20",
+    "rss:af2e0e3395a387fb",
+    "rss:ea60ab666a84eb59",
+    "rss:e3e78a9cca9fe8da",
+    "rss:35983d4706b1a4e4",
+    "rss:0fd708479d901a8b",
+    "rss:abf583362a652afe",
+    "rss:8931be818b9be0c0",
+    "rss:b92456109660e50c",
+    "rss:00ba04d4e44e0cd5",
+    "rss:1cf4dd7294554934",
+    "rss:d0cc182c44cc26c7",
+    "rss:937144f2062007ba",
+    "rss:eadd854f5ecd90c1",
+    "rss:a75c627f38d9a72b",
+    "rss:df3caeac0fc2d692",
+    "rss:e4b67943992df810",
+    "rss:1096c61549f2d90e",
+    "rss:057d951442677818",
+    "rss:db09a78f2e753e17",
+    "rss:65a9707913420da7",
+    "rss:b727d3c3f56635ff",
+    "rss:c58104ffe25d88c8",
+    "rss:b48a42380d08477f",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "ema:e223f155187d07b4",
+    "ema:fdcc9b96e3fcd893",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "pbc:38686851caa81df1",
+    "pbc:348b20edafacd721",
+    "pbc:ecf5e6a77bc79c68",
+    "pbc:6b41383a1ea67176",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "nhsa:781362820108e45a",
+    "nhsa:c95c223a5eebb0af",
+    "nhsa:6741320a38d110ba",
+    "nhsa:81f368a9bf94a739",
+    "nhsa:916e43eab76844ab",
+    "nhsa:70f7a14af1f6ffed",
+    "nhsa:b99500f986afe2ed",
+    "nhsa:e2eb151e9688b25c",
+    "nhsa:4c7a935b3ee0d2b6",
+    "nhsa:8f819564e94212aa",
+    "rss:2698f34517175847",
+    "rss:991797d075e8dace",
+    "rss:d270f1b1fec651bb",
+    "rss:37f7608a38e30f6c",
+    "rss:59b3a083abc81ee6",
+    "rss:d059abd9c04996e4",
+    "rss:384a148c8c3442b9",
+    "rss:7f95edc1fb2b37c5",
+    "rss:920a014b607fdee1",
+    "rss:6ed95464f4605b40",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:e0cb1f552c0da023",
+    "rss:67196461e34d17f1",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:e718ea7dcffd096a",
+    "rss:8417003beae5ecac",
+    "rss:5e39dcf1fb05eb06",
+    "rss:6bbab56b74c24ff7",
+    "rss:58ac13bfbd149838",
+    "rss:ed2928faeb79505b",
+    "rss:35d7261f4108de42",
+    "rss:4d0f2c564f3e5979",
+    "rss:b5ce6e837fee2515",
+    "rss:31643c17485aa5d0",
+    "rss:bdb6f2465294c946"
+  ],
+  "stats": {
+    "fetched": 204,
+    "new_items": 56,
+    "kept": 34,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43193489",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Continuous directed evolution using engineered human B cell lines.",
+            "abstract": "The B cells of the human immune system have evolved somatic hypermutation (SHM) mechanisms that introduce mutations at the immunoglobulin genomic loci at a significantly higher frequency than the rest of the genome thereby allowing them to evolve antibody sequences without compromising fitness due to genome-wide mutations. Inspired by these observations, here we develop a continuous directed evolution platform in human B cell lines (CODE-HB) that repurposes the SHM mechanisms to a stable, non-immunoglobulin genomic locus of the human B cell lines to continuously evolve cytosolic and surface displayed proteins with a broad mutational spectrum comprising of substitutions, deletions and insertions. Using our human B cell surface display platform and CODE-HB, we evolve neutralizing antibodies targeting avian influenza and escape variants of influenza. Given the modularity and simplicity of CODE-HB, we anticipate that this platform can be used for rapidly evolving biotechnologically relevant biomolecules directly in human cells.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43193489/",
+            "journal": "Nature communications",
+            "authors": "Bram, Orea, Lindsey, et al.",
+            "published": "2026-11-06",
+            "doi": "10.1038/s41467-026-79127-y"
+          },
+          "score": 85,
+          "score_reason": "B细胞连续定向进化平台，重要工具",
+          "title_cn": "基于工程化人B细胞系的连续定向进化平台CODE-HB",
+          "one_liner": "利用人B细胞体细胞高频突变机制，在非免疫球蛋白位点实现胞内及表面展示蛋白的连续定向进化。",
+          "key_findings": [
+            "将SHM机制重定向至人B细胞系稳定非免疫球蛋白基因组位点，突变谱涵盖替换、缺失和插入。",
+            "结合人B细胞表面展示平台，进化出靶向禽流感及流感逃逸变异株的中和抗体。",
+            "平台模块化、操作简便，可直接在人细胞中快速进化生物技术相关分子。"
+          ],
+          "why_it_matters": "为抗体与蛋白工程提供人源细胞内的连续进化工具，突变谱广且不损伤基因组稳定性，适合深圳合成生物学团队用于抗体快速优化与筛选。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43195793",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "CRISPR variants with altered affinities to DNA targets containing epigenetically modified and unmodified PAMs.",
+            "abstract": "The recognition of the protospacer adjacent motif (PAM) is a vital initial step in the binding of Cas9 to specific DNA sequences. Early and continuing efforts in the field have sought to expand the PAM promiscuity of CRISPR systems towards the goal of being able to universally target any site in any genome. Conversely, there are also applications in which enhancing or tuning the discrimination of CRISPR systems towards specific PAMs could be useful, including in molecular diagnostics and synthetic biology circuits. Here we investigate how new structure guided Cas9 mutations alter their relative and absolute binding affinities to DNA targets containing different PAMs. Given the importance of epigenetic modifications in homeostatic mechanisms as well as their altered states in pathological conditions, we expand our analysis to assess binding affinities to DNA targets containing epigenetically modified PAMs. Supporting this work, we report a fluorescence polarization (FP)-based assay optimized to reduce background non-specific binding. Using this assay, we first quantify the binding affinities of SpCas9 and four high fidelity variants to canonical and non-canonical PAMs in the context of these DNA targets, finding that increasing fidelity reduces overall binding affinities to all PAMs. We then engineer thirteen new Cas9 variants and measure their affinities to DNA targets containing PAMs including methylated and hydroxymethylated PAMs. Our results reveal that residues 1,320 and 1,322 are critical for PAM recognition and DNA target binding, with residue 1,323 further modulating these effects. Substituting alanine with arginine at these positions significantly enhances binding affinities, whereas substituting with glutamic acid drastically reduces affinities. The functional effects of these mutations were further evaluated using a yeast GFP reporter assay. However, none of the engineered variants significantly improved discrimination between modified and unmodified cytosines compared with wild-type SpCas9. Additionally, using both FP and DETECTR assays, we find that LbCas12a has enhanced binding and trans-cleavage activity toward DNA targets containing methylated and hydroxymethylated PAMs (TTTmC and TTThmC) compared to an unmodified PAM (TTTC). This work contributes new quantitative insights into our fundamental knowledge of CRISPR-Cas systems as well as expands our understanding into their interactions with epigenetically modified DNA.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195793/",
+            "journal": "PeerJ",
+            "authors": "Han, Keung",
+            "published": "2026-01-01",
+            "doi": "10.7717/peerj.22053"
+          },
+          "score": 78,
+          "score_reason": "Cas9 PAM亲和力与表观修饰",
+          "title_cn": "具有改变对含表观遗传修饰及未修饰PAM的DNA靶标亲和力的CRISPR变体",
+          "one_liner": "Cas9残基1320/1322/1323调控PAM识别与结合亲和力，但未改善对修饰胞嘧啶的区分；LbCas12a对甲基化/羟甲基化PAM结合与反式切割增强。",
+          "key_findings": [
+            "优化荧光偏振 assay 降低非特异性结合，量化SpCas9及高保真变体对经典/非经典PAM的亲和力，发现保真度提高降低总体结合。",
+            "工程化13个Cas9变体，残基1320和1322关键，1323调节；Ala→Arg增强结合，Ala→Glu大幅降低。",
+            "酵母GFP报告验证功能，但无变体显著改善对修饰与未修饰胞嘧啶的区分；LbCas12a对TTTmC/TTThmC结合与反式切割增强。"
+          ],
+          "why_it_matters": "为合成生物学回路与分子诊断中PAM特异性调控提供定量依据；表观遗传修饰PAM结合数据有助于设计表观遗传感知的CRISPR工具。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43196052",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Mechanistic insights into antithetic integral feedback controller and its design constraints.",
+            "abstract": "Antithetic integral feedback (AIF) controllers have emerged as a promising design for achieving perfect adaptation in synthetic biological systems. Analysis of simplified mathematical models that present only the essential structure of the AIF controllers suggests its capability of achieving perfect adaptation is independent of the kinetic parameters involved in the system. However, these models normally neglect biochemical processes that are native to the host cells, such as transcription and translation, and to what extent do these biochemical processes compromise the adaptation capability remains an open question. In this study, we probe this question by analyzing a set of AIF controller models with increasing biochemical complexity, starting from a classical sigma factor-based AIF controller. We found that additional biochemical reactions and finite promoter availability can impose constraints on the existence of an adapted steady-state, even when the underlying integral feedback relationship is preserved. In the most detailed model, adaptation becomes strongly dependent on kinetic parameters and is no longer guaranteed by the controller architecture alone. We further investigate two RNA-based implementations of AIF controllers that revealed similar findings, suggesting that the kinetic parameter dependence of controller performance is a potentially general property not confined to the specific realization of the controller. These findings further suggest that to ensure an AIF controller with adaptation in practical applications, the specific biochemical details of the system should be considered.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43196052/",
+            "journal": "Synthetic biology (Oxford, England)",
+            "authors": "Shoaib, Hong, Kim, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1093/synbio/ysag013"
+          },
+          "score": 78,
+          "score_reason": "基因线路反馈控制器设计约束，核心相关",
+          "title_cn": "对偶积分反馈控制器的机制洞察及其设计约束",
+          "one_liner": "纳入转录翻译等生化细节后，AIF控制器的完美适应不再由架构保证，而强烈依赖动力学参数。",
+          "key_findings": [
+            "从经典sigma因子AIF模型逐步增加生化复杂度，发现额外反应与有限启动子可用性会限制适应稳态的存在。",
+            "在最详细模型中，适应强烈依赖动力学参数，不再仅由控制器架构保证。",
+            "两种基于RNA的AIF实现呈现类似结果，提示参数依赖可能是普遍性质。"
+          ],
+          "why_it_matters": "对合成生物学回路设计有直接指导：在深圳做基因线路时，不能只依赖AIF架构，需结合宿主生化细节与参数约束评估适应性能。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43197764",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Directed evolution of the Drosophila microbiome improves intestinal health and extends life span.",
+            "abstract": "The gut microbiome and its bacterially derived metabolites are known to affect many aspects of the host organism's health, including metabolism, immune response, intestinal inflammation, oxidative stress, and even life span. Because pathological changes in the gut microbiome and these functions are associated with aging, many have hypothesized that we could protect against aging by generating beneficial changes to the gut microbiome. Here, we directed evolution outside of the host (ex vivo) and generated a Drosophila gut microbiome resistant to paraquat, a toxin that causes oxidative stress. Compared to a control microbiome, this paraquat-resistant (PQR) microbiome transplanted back into the Drosophila gut endowed the host with multiple health benefits: increased resistance to paraquat ingestion, reduced reactive oxygen species (ROS) levels in the gut, and extended life span. We identified the beneficial species of the PQR microbiome as Lactiplantibacillus plantarum and further identified mutations specific to life span-extending isolates linked to greater production of acetate. Directly feeding this short-chain fatty acid, acetate, to Drosophila decreased reactive oxygen levels in the gut, decreased intestinal leakage typically associated with old age, and extended life span, similar to the effects of PQR bacteria in the gut. These results serve as proof of principle that increasing the resistance of the microbiome to paraquat via directed ex vivo evolution could serve as a therapeutic strategy to protect against aging.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43197764/",
+            "journal": "PLoS biology",
+            "authors": "Ulgherait, Sun, Huang, et al.",
+            "published": "2026-12-16",
+            "doi": "10.1371/journal.pbio.3004162"
+          },
+          "score": 72,
+          "score_reason": "定向进化微生物组延寿",
+          "title_cn": "果蝇微生物组的定向进化改善肠道健康并延长寿命",
+          "one_liner": "体外定向进化获得耐百草枯果蝇肠道菌群，移植后降低肠道ROS并延长宿主寿命。",
+          "key_findings": [
+            "体外定向进化筛选出耐百草枯（PQR）果蝇肠道菌群，移植后增强宿主抗性并延长寿命。",
+            "有益菌种鉴定为植物乳植杆菌，其延寿相关突变与乙酸产量增加相关。",
+            "直接饲喂乙酸可降低肠道ROS、减少老年肠道渗漏并延长寿命，模拟PQR菌群效应。"
+          ],
+          "why_it_matters": "为合成生物学提供“体外定向进化菌群”的工程化范式，可迁移至益生菌改造与抗衰老干预设计，深圳相关团队可关注其筛选与移植验证流程。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43197619",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy.",
+            "abstract": "Ribosome hibernation factors (RHF) reversibly inactivate ribosomes under stress to promote survival, but their regulation and physiological role during active growth remain poorly understood. We found that RHF are expressed during growth, not just at stationary phase, with expression levels dependent on growth rate and nutrient quality. RHF promoter activity was transient in rich media but sustained in poor carbon sources, linking hibernation to nutrient limitation. Growth profiling in many carbon sources showed that Δrmf strain exhibited fitness benefits, whereas ΔraiA mutants displayed condition-dependent effects, indicating distinct regulatory roles. We also analyzed data from bioproduction showing that RHF expression is affected by protein identity, displaying an increased expression in hard to express proteins. Furthermore, RHF expression is elevated during industrially relevant fed batch cultivation and during nutrient starvation in scale-down experiments. Motivated by the apparent constraint in bioproduction from RHF expression, we showed that the deletion of raiA or rmf in Escherichia coli increased translational capacity, improving heterologous protein yields up to twofold and metabolite production up to 62%. Transcriptomic analysis of ΔraiA revealed a metabolic shift from stress-responsive to growth-promoting programs, with RpoS downregulation and CRP-cAMP activation that redirect resources from stress responses to translation. Extending this approach, RHF inactivation enhanced protein production in Pseudomonas putida and Saccharomyces cerevisiae, demonstrating conservation of this constraint across domains. These findings identify ribosome hibernation as a constraint on the proteome budget available for heterologous expression and establish RHF deletion as a strategy to enhance microbial biosynthesis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43197619/",
+            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+            "authors": "Díaz-Ramírez, Miranda-Neri, Díaz-Méndez, et al.",
+            "published": "2026-12-22",
+            "doi": "10.1073/pnas.2617054123"
+          },
+          "score": 68,
+          "score_reason": "核糖体休眠因子提升蛋白产量",
+          "title_cn": "核糖体休眠因子在生理与生物制造中的作用：超越核糖体休眠",
+          "one_liner": "核糖体休眠因子在生长中表达并限制异源表达，敲除raiA或rmf可提升蛋白与代谢物产量。",
+          "key_findings": [
+            "RHF在生长阶段即表达，水平随生长速率与营养质量变化，贫碳源下持续激活。",
+            "Δrmf具适应度优势，ΔraiA效应依条件而异，提示二者调控角色不同。",
+            "敲除raiA或rmf提高翻译能力，异源蛋白产量最高翻倍，代谢物产量提升62%。"
+          ],
+          "why_it_matters": "为合成生物学提供通用底盘改造靶点：删除RHF可释放蛋白组预算，提升异源蛋白与代谢物产量，且在大肠杆菌、假单胞菌和酵母中保守。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43194459",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineered Living Materials: Emerging Applications and the Road to Translation.",
+            "abstract": "Engineered living materials (ELMs) integrate living cells with natural or synthetic matrices to enable sensing, adaptation, self-repair, and bioproduction. By combining synthetic biology with materials science and biofabrication, ELMs offer programmable functions across diverse applications. This perspective examines advances in biosensing, light-responsive and photonic materials, biohybrid robotics, industrial biotechnology, building materials, therapeutic delivery, and environmental remediation. Common design strategies include cellular encapsulation, self-assembling extracellular matrices, engineered microbial consortia, and genetic control of material function. These approaches enable autonomous regeneration, adaptive behavior, distributed sensing, and metabolically driven fabrication. Translation requires scalable and reproducible manufacturing, sustained biological and genetic stability, reliable operation under variable environmental conditions, effective biocontainment, and pathways to regulatory approval and public acceptance. The relative importance of these requirements depends on the application: therapeutic systems prioritize reproducible potency and patient safety, whereas building materials emphasize cost, mechanical performance, and durability. By connecting biological capabilities and material design to application-specific demands, this perspective identifies opportunities and barriers to deployment and highlights the coordinated advances in synthetic biology, materials engineering, manufacturing, and regulation needed to bring ELMs into practical use.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43194459/",
+            "journal": "Advanced materials (Deerfield Beach, Fla.)",
+            "authors": "Kozlowski, Kumar, Dukundane, et al.",
+            "published": "2026-12-15",
+            "doi": "10.1002/adma.76120"
+          },
+          "score": 65,
+          "score_reason": "工程活体材料转化综述",
+          "title_cn": "工程化活体材料：新兴应用与转化之路",
+          "one_liner": "综述工程化活体材料在传感、机器人、建材与治疗等领域的进展及转化瓶颈。",
+          "key_findings": [
+            "整合活细胞与天然或合成基质，实现感知、自适应、自修复与生物生产。",
+            "共性设计策略包括细胞包埋、自组装胞外基质、工程菌群与基因调控材料功能。",
+            "转化需解决可放大制造、遗传稳定性、环境适应性、生物遏制与监管路径。"
+          ],
+          "why_it_matters": "为合成生物学与材料交叉方向提供应用全景与转化清单，可据此判断活体材料在深圳产业化中的切入点与合规风险。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43195639",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Natural Cytoskeleton and Programmable Filaments: Bridging Biology, Synthetic Design, and Artificial Cellular Systems.",
+            "abstract": "Protein filaments, comprising microtubules, actin, and intermediate filaments, form the eukaryotic cytoskeleton through dynamic self-assembly governed by noncovalent interactions. These structures orchestrate cellular mechanics, architecture, and critical functions, including motility, division, and transport, through precise spatiotemporal regulation of their polymerization cycles. Recent advances in synthetic biology have established synthetic cytoskeletal systems using programmable building blocks that recapitulate or extend native filament functionalities, including controllable assembly and disassembly, directional cargo transport, and mechanochemical signal transduction. This review examines the evolutionary parallels and design divergences between natural and synthetic filaments, emphasizing how biological self-assembly principles can guide the engineering of programmable architectures. Comparative analysis identifies four interconnected design principles for next-generation synthetic filaments: tunable mechanical properties, reversible and energy-coupled nonequilibrium assembly, efficient directional transport or force generation, and feedback-controlled coupling between chemical signals and supramolecular organization. Despite substantial progress, synthetic systems still lag behind natural cytoskeletons in integrating these properties within a single autonomous platform. Bridging this gap will require the convergence of biophysics, synthetic biology, AI-guided molecular design, and automated Design-Build-Test-Learn workflows to connect molecular-scale engineering with adaptive cellular-scale function.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195639/",
+            "journal": "ACS pharmacology & translational science",
+            "authors": "Zhou, Weng, Lu, et al.",
+            "published": "2026-12-11",
+            "doi": "10.1021/acsptsci.6c00507"
+          },
+          "score": 62,
+          "score_reason": "可编程合成细胞骨架",
+          "title_cn": "天然细胞骨架与可编程丝状体：连接生物学、合成设计与人工细胞系统",
+          "one_liner": "综述对比天然与合成细胞骨架，提出下一代可编程丝状体的四项设计原则。",
+          "key_findings": [
+            "天然微管、肌动蛋白与中间丝通过非共价动态自组装实现力学与运输功能。",
+            "合成细胞骨架已实现可控组装/解聚、定向货物运输与力化学信号转导。",
+            "提出四项设计原则：可调力学、可逆非平衡组装、定向运输/力生成、反馈耦合。"
+          ],
+          "why_it_matters": "为合成生物学构建人工细胞骨架与可编程蛋白丝提供设计框架，直接关联无细胞系统、人工细胞与智能生物材料研发。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43195128",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Modified mRNA as a pulsed targeting for cardiac repair: opportunities and translational hurdles.",
+            "abstract": "From the molecular and cellular perspective, heart failure occurs due to the loss of the contractile unit of the left ventricle: cardiomyocytes (CMs). Thus, methods for remuscularizing the myocardium via the administration of exogenous cells or by inducing the proliferation of pre-existing CMs are increasingly compelling topics of investigation. Cell-based approaches offer the most direct route to remuscularization but face challenges of low engraftment efficiency and electrical coupling with native myocardium. Cell-free strategies, including recombinant proteins, viral gene delivery, bypass engraftment barriers but each carries distinct limitations: recombinant proteins have short half-lives and poor cellular uptake; viral DNA vectors carry potential genomic integration risks and pre-existing immune neutralization. RNA-based therapies bypass the low engraftment rate of cell therapy, because they are taken up by cells that are already present in the myocardium, and since RNA cannot integrate with the cellular genome, the risk of long-term side-effects is low. Furthermore, chemotopological alterations to the native transcript can alleviate the intrinsic instability and immunogenicity of naturally occurring mRNA, thereby producing modified mRNAs (modRNAs) that can be used to promote CM proliferation or vascular growth, reduce apoptosis and fibrosis, or reprogram fibroblasts into CM-like cells. Ongoing advances in cell-type-specific translation systems, delivery formulation engineering, and room-temperature-stable preparations are accelerating the clinical translation of this emerging class of cardiovascular therapeutics.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195128/",
+            "journal": "Frontiers in bioengineering and biotechnology",
+            "authors": "Wang, Hu, Wu, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fbioe.2026.2016833"
+          },
+          "score": 62,
+          "score_reason": "修饰mRNA心脏修复综述，相关但非核心",
+          "title_cn": "修饰mRNA作为心脏修复的脉冲式靶向治疗：机遇与转化障碍",
+          "one_liner": "综述指出修饰mRNA可绕过细胞移植低植入率，通过促心肌细胞增殖、血管生长等实现心脏修复。",
+          "key_findings": [
+            "细胞疗法植入率低且电耦合难；重组蛋白半衰期短、摄取差；病毒载体有整合与免疫风险。",
+            "RNA疗法被心肌内已有细胞摄取且不整合基因组，化学拓扑修饰可降低天然mRNA的不稳定性与免疫原性。",
+            "修饰mRNA可促CM增殖、血管生长、减少凋亡与纤维化，或将成纤维细胞重编程为CM样细胞。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者，mRNA修饰、细胞类型特异性翻译与递送制剂工程是可直接切入的技术方向，且室温稳定制剂利于深圳产业化转化。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43197370",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineered Probiotics: A Novel Strategy to Combat Hand-Foot-and-Mouth Disease.",
+            "abstract": "Hand, foot, and mouth disease (HFMD) is a contagious viral infection primarily affecting young children and caused mainly by enteroviruses (EVs), including enterovirus A71 (EV-A71), coxsackievirus A16 (CV-A16), and coxsackievirus A6 (CV-A6). Infection may begin at oral and gastrointestinal mucosal surfaces, where epithelial barrier integrity and mucosal immunity play pivotal roles in restricting viral entry and replication. Barrier disruption, particularly during gut microbiota dysbiosis, may increase viral loads and dysregulate inflammation, suggesting microbiota homeostasis influences host susceptibility to HFMD. The intestinal immune system, shaped by interactions between host immune cells and commensal microbes, contributes to mucosal defense against enteroviral infections. Restoring microbial balance and reinforcing mucosal immunity are being explored as adjunctive strategies. Probiotic strains may strengthen epithelial tight junctions, modulate innate and adaptive immune responses, and regulate cytokine and antiviral mediator production. Advances in genetic engineering and synthetic biology have enabled engineered probiotics with targeted functions. These microorganisms could deliver or produce virus-specific antiviral molecules, immunomodulatory factors, or anti-inflammatory metabolites. Although findings from other viral and inflammatory models support this rationale, antiviral efficacy and protection against HFMD-associated EVs have not been directly established. Their effects on viral infection and mucosal immunity require investigation and preclinical validation. Optimizing gene-expression systems and strain adaptation to gut conditions may improve stability and efficacy. This review proposes combining engineered probiotics with vaccination to reduce HFMD severity, incidence, and disease burden. However, the effectiveness and safety of this strategy remain to be determined through experimental and clinical investigations.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43197370/",
+            "journal": "Probiotics and antimicrobial proteins",
+            "authors": "Mahooti, Hemati, Amiri, et al.",
+            "published": "2026-12-16",
+            "doi": "10.1007/s12602-026-11340-z"
+          },
+          "score": 58,
+          "score_reason": "工程益生菌抗病毒策略",
+          "title_cn": "工程化益生菌：抗击手足口病的新策略",
+          "one_liner": "综述提出工程化益生菌联合疫苗或可减轻手足口病负担，但抗病毒效力尚未直接验证。",
+          "key_findings": [
+            "手足口病主要由EV-A71、CV-A16、CV-A6引起，经口和肠道黏膜入侵，菌群失调可增加易感性。",
+            "益生菌可强化上皮紧密连接、调节免疫与细胞因子；合成生物学使其能递送抗病毒分子或免疫调节因子。",
+            "工程化益生菌对HFMD相关肠道病毒的抗病毒效力与黏膜免疫作用尚未直接确立，需临床前验证。"
+          ],
+          "why_it_matters": "为合成生物学改造益生菌提供抗病毒应用场景，但证据仍停留在机制推演，适合作为立项前的背景参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43195622",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From metabolic network to flavor remodeling: construction and regulatory mechanisms of acetoin microbial cell factories in fermented foods.",
+            "abstract": "Acetoin,originally a fermented food flavor byproduct, now acts as a vital metabolic hub linking sensory traits and bioactivities.Uncontrolled spontaneous fermentation hinders its targeted regulation.This review comprehensively examines the paradigm shift from passive accumulation to the active,systems-level orchestration of acetoin.We first delineate advanced bioengineering strategies,including the targeted gene manipulation rewires carbon flux in chassis cells,the exploitation of atypical physicochemical stresses to force metabolic shifts,and the rational design of synthetic microbiomes for cross-kingdom metabolic complementation.Furthermore, we decode the application-specific mechanisms across diverse food matrices:the precise sensory \"threshold game\" in alcoholic beverages,the highly efficient acetoin to tetramethylpyrazine (TTMP) metabolic funnel in open solid-state systems,and the physical entrapment and release kinetics governed by macromolecular emulsions.Ultimately,we propose an interdisciplinary roadmap synergizing synthetic biology, multi-omics, and food physical chemistry.This transdisciplinary approach will propel the rational design of next-generation functional foods,achieving precise spatiotemporal control over acetoin to seamlessly harmonize bespoke flavor profiles with advanced health-promoting properties.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195622/",
+            "journal": "Food chemistry: X",
+            "authors": "Long, Ban, Wang, et al.",
+            "published": "2027-01-01",
+            "doi": "10.1016/j.fochx.2026.104915"
+          },
+          "score": 55,
+          "score_reason": "合成微生物组与代谢工程综述",
+          "title_cn": "从代谢网络到风味重塑：发酵食品中乙偶姻微生物细胞工厂的构建与调控机制",
+          "one_liner": "综述乙偶姻从被动积累转向系统级主动调控的工程策略与食品基质机制。",
+          "key_findings": [
+            "靶向基因改造重排碳流、非典型理化胁迫与合成菌群互补是三大工程策略。",
+            "不同食品基质机制各异：酒类感官阈值、固态体系乙偶姻转TTMP、乳液包埋释放。",
+            "提出合成生物学、多组学与食品物理化学交叉的时空精准调控路线图。"
+          ],
+          "why_it_matters": "为合成生物学背景研究者提供乙偶姻细胞工厂与合成菌群设计思路，可对接深圳食品与功能配料产业化需求。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43196382",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "A comprehensive epidermal map from a poplar single-cell shoot atlas reveals new trichome-specific genes.",
+            "abstract": "Poplar (Populus spp.) is a model system for tree biology. Specifically, P. tremula × P. alba INRA 717-1B4 (hereafter 'poplar 717') has become a platform for functional genomics and synthetic biology. Here, we present a single-cell RNA-seq atlas of the poplar 717 shoot, including apical meristem, primary and secondary stems, and three stages of leaf development. Analysis of c. 159 000 cells resolved 40 transcriptionally distinct clusters representing seven major cell types, providing a high-resolution view of shoot development and tissue organization. We focused on the epidermis, which constituted > 15% of cells in the shoot atlas, for in-depth characterization of epidermal heterogeneity. We annotated epidermal cell subclusters corresponding to developmental stages, spatial location, and specialized cell types, including a distinct population of nonglandular trichomes. Coupling the single-cell RNA-seq atlas with bulk transcriptome data from glabrous mutants enabled the identification of novel trichome markers. Experimental validation of a representative trichome-specific promoter established a tool with potential to support cell type-targeted-metabolic engineering. We provide the poplar 717 atlas to the community through the BioPoplar Atlas Viewer (http://bio-poplar-atlas.com), providing a platform to explore the poplar transcriptome at single-cell resolution and a foundation for data-driven cell type-aware genetic engineering strategies in poplar.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43196382/",
+            "journal": "The New phytologist",
+            "authors": "Giabardo, Wood, Pandey, et al.",
+            "published": "2026-12-16",
+            "doi": "10.1111/nph.71791"
+          },
+          "score": 52,
+          "score_reason": "杨树单细胞图谱，合成生物学平台",
+          "title_cn": "杨树单细胞芽图谱构建综合表皮图谱并揭示新的毛状体特异基因",
+          "one_liner": "构建杨树717芽单细胞RNA-seq图谱，解析表皮异质性并鉴定毛状体特异标记与启动子。",
+          "key_findings": [
+            "约15.9万个细胞解析出40个转录簇，涵盖7类主要细胞类型。",
+            "表皮占芽图谱细胞15%以上，注释出非腺毛状体等亚群。",
+            "结合无毛突变体bulk转录组鉴定新毛状体标记，并验证特异启动子。"
+          ],
+          "why_it_matters": "杨树717是合成生物学底盘，该图谱与毛状体特异启动子为细胞类型靶向代谢工程提供工具，并开放数据平台。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43197865",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "HucMSC-derived sEV-associated miR-375-3p drives potential endocrine precursor differentiation to islets via Hippo/YAP1 in diabetic mice.",
+            "abstract": "Cell-based therapies for β cell restoration face significant translational hurdles regarding safety, immune rejection, and scalability. Although mesenchymal stem cell (MSC)-derived small extracellular vesicles (sEVs) represent a promising cell-free alternative, their capacity and underlying mechanisms in stimulating endogenous islet repair remain poorly defined. Here, we demonstrate that human umbilical cord MSC (Huc-MSC)-derived sEVs effectively ameliorate hyperglycemia and preserve islet structural integrity in diabetic mice, fostering an environment permissive for β cell recovery. Single-nucleus transcriptomic profiling reveals a transitional continuum from Foxj1+ ductal cells toward endocrine progenitors, a regenerative program markedly augmented by sEV administration. Mechanistically, this prodifferentiation effect is driven by sEV-associated miR-375-3p, which directly targets and represses YAP1, thereby alleviating Hippo-mediated suppression of the pro-endocrine factor NGN3. Our findings demonstrate that MSC (Huc-MSC)-derived sEVs containing miR-375-3p engage the Hippo/YAP1 axis to activate dormant endocrine differentiation programs, establishing a scalable, cell-free paradigm for targeted β cell regeneration in diabetes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43197865/",
+            "journal": "Science advances",
+            "authors": "Mei, Tang, Shi, et al.",
+            "published": "2026-12-16",
+            "doi": "10.1126/sciadv.aei7580"
+          },
+          "score": 50,
+          "score_reason": "无细胞EV疗法，相关但常规",
+          "title_cn": "人脐带间充质干细胞来源sEV携带的miR-375-3p通过Hippo/YAP1轴驱动糖尿病小鼠内分泌前体向胰岛分化",
+          "one_liner": "Huc-MSC来源sEV经miR-375-3p抑制YAP1、解除Hippo对NGN3的抑制，促进糖尿病小鼠胰岛β细胞再生。",
+          "key_findings": [
+            "Huc-MSC来源sEV可改善糖尿病小鼠高血糖并维持胰岛结构完整性。",
+            "单核转录组揭示Foxj1+导管细胞向内分泌前体过渡的再生程序被sEV显著增强。",
+            "机制上sEV携带的miR-375-3p直接靶向抑制YAP1，解除Hippo对NGN3的抑制。"
+          ],
+          "why_it_matters": "为糖尿病β细胞再生提供可规模化、无细胞的sEV方案，并明确miR-375-3p–Hippo/YAP1–NGN3分子轴，对合成生物学改造sEV递送与内分泌分化研究有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43195010",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Postbiotic-induced oxidative and endoplasmic reticulum stress drives tumor-selective apoptosis in hepatocellular carcinoma.",
+            "abstract": "Postbiotics derived from unconventional microbial sources represent an emerging class of bioactive agents with underexplored anticancer potential. In this study, we investigated the anticancer potential of postbiotics derived from Lactiplantibacillus animalis EIR/Spx-1, a novel strain isolated from the gut microbiota of the cancer-resistant blind mole rat (Nannospalax xanthodon). Cell-free supernatants were lyophilized and evaluated for selective cytotoxicity, apoptosis induction, cell cycle modulation, clonogenic survival, migratory capacity, intracellular reactive oxygen species (ROS) accumulation, and transcriptional regulation of endoplasmic reticulum (ER) stress, autophagy, and epithelial-mesenchymal transition (EMT) markers in HepG2 (hepatocellular carcinoma) and LX-2 (non-tumorigenic hepatic stellate) cells. Postbiotic treatment exerted pronounced selective cytotoxicity against HepG2 cells while sparing LX-2 cells at concentrations up to 1000 µg/mL. In HepG2 cells, postbiotic exposure significantly increased the apoptotic population from 6.98 to 37.14%, induced G1 phase cell cycle arrest, reduced clonogenic survival by 22%, and inhibited wound closure by 44% at 72 h. These effects were accompanied by a 1.5-fold increase in intracellular ROS levels, selectively observed in HepG2 but not LX-2 cells. At the transcriptional level, postbiotic treatment triggered a robust ER stress response, evidenced by marked upregulation of GRP78 (21-fold), CHOP (26.1-fold), IRE1α (15-fold), and XBP1 (4.9-fold), alongside activation of autophagy (BECN1, 4-fold) and a partial reversal of EMT, as indicated by upregulation of CDH1 (61-fold) and downregulation of SNAI2 (0.8-fold). Collectively, these findings delineate a coordinated ROS-ER stress-apoptosis axis as the central mechanistic driver of the observed tumor-selective anticancer activity and suggest a functional link between the cancer-resistant phenotype of N. xanthodon and its gut microbiota, highlighting the translational potential of Spalax-derived postbiotics as novel microbiome-based therapeutics for HCC.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195010/",
+            "journal": "3 Biotech",
+            "authors": "Kiran, Zatari, Aksoy, et al.",
+            "published": "2027-01-01",
+            "doi": "10.1007/s13205-026-05179-y"
+          },
+          "score": 45,
+          "score_reason": "后生元抗肝癌，非核心技术",
+          "title_cn": "盲鼹鼠肠道菌源后生元通过氧化与内质网应激诱导肝癌选择性凋亡",
+          "one_liner": "盲鼹鼠肠道菌后生元经ROS-内质网应激轴选择性杀伤肝癌细胞而不伤正常肝细胞。",
+          "key_findings": [
+            "后生元对HepG2肝癌细胞选择性细胞毒，LX-2正常肝细胞在1000 µg/mL下不受影响。",
+            "HepG2凋亡率由6.98%升至37.14%，G1期阻滞，克隆存活降22%，迁移抑制44%。",
+            "ROS升高1.5倍，GRP78、CHOP、IRE1α、XBP1显著上调，自噬激活，EMT部分逆转。"
+          ],
+          "why_it_matters": "为肝癌提供微生物组来源后生元候选，机制清晰（ROS-ER应激-凋亡），可作为合成生物学工程菌或后生元制剂开发的起点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43195956",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Oral microbiome-based therapeutics: clinical evidence, translational barriers, and potential systemic implications.",
+            "abstract": "BACKGROUND: The oral microbiome maintains mucosal, dental and periodontal health; its disturbance contributes to caries, periodontal and peri-implant diseases, halitosis, endodontic infection and some mucosal disorders, and has also been associated with systemic inflammatory and metabolic conditions, although causality remains uncertain.\nOBJECTIVE: To examine probiotics, postbiotics, prebiotics, synbiotics, bacteriophages and lysins, predatory bacteria, oral microbiota transplantation (OMT), and engineered live biotherapeutics.\nDESIGN: A structured narrative review with systematic literature identification and evidence mapping.\nRESULTS: Probiotics have the strongest human evidence, mainly as short-term adjuncts to nonsurgical periodontal therapy and, with greater uncertainty, in selected pediatric caries-prevention settings. Evidence for postbiotics, prebiotics and synbiotics is limited by product heterogeneity, short follow-up and surrogate outcomes. Oral phage therapy shows consistent preclinical activity, especially against Enterococcus faecalis biofilms, but no completed human therapeutic trial was identified. Predatory bacteria and OMT remain experimental. Engineered local-delivery platforms such as AG013 have reached human clinical evaluation without established efficacy, whereas ecological-replacement and CRISPR-based approaches remain predominantly preclinical.\nCONCLUSIONS: Translation requires indication-specific trials, standardized products, effective local delivery, durable outcomes, genome-level safety assessment, manufacturing control and clear regulatory pathways. Whether oral microbiome modification improves systemic outcomes remains to be established; direct human evidence is limited, and trials must distinguish microbiome-specific effects from benefits mediated by conventional oral treatment.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195956/",
+            "journal": "Journal of oral microbiology",
+            "authors": "Ismail, Al-Daoud, Mushtaq",
+            "published": "2026-01-01",
+            "doi": "10.1080/20002297.2026.2774541"
+          },
+          "score": 45,
+          "score_reason": "口腔微生物组疗法综述",
+          "title_cn": "口腔微生物组疗法：临床证据、转化障碍与潜在全身影响",
+          "one_liner": "综述显示益生菌证据最强，噬菌体、OMT与工程活菌疗法多停留在临床前阶段。",
+          "key_findings": [
+            "益生菌证据最强，主要作为牙周非手术治疗的短期辅助，儿童防龋证据不确定。",
+            "口腔噬菌体疗法临床前活性一致，尤其针对粪肠球菌生物膜，但无已完成的人体治疗试验。",
+            "AG013等工程化局部递送平台已进入人体评估但疗效未确立，CRISPR与生态替代仍以临床前为主。"
+          ],
+          "why_it_matters": "对合成生物学背景读者，该综述梳理了工程活菌与CRISPR疗法在口腔场景的转化瓶颈，包括局部递送、基因组安全评估与监管路径，可作为选题与临床合作参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43195055",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "CD8+ T-cell-derived IFN-γ activates STAT1-IRF1 signalling to regulate CD274/PD-L1 and inflammatory chemokine responses in breast cancer.",
+            "abstract": "BACKGROUND: The IFN-γ-JAK/STAT1-IRF1 pathway is established in cancer, but how soluble signals from activated CD8+ T cells engage this pathway in breast cancer cells without direct cell contact remains unclear. This study investigated breast cancer cell responses to CD8+ T-cell-derived signals.\nMETHODS: MCF-7 and MDA-MB-231 cells were co-cultured with activated human CD8+ T lymphocytes using a Transwell system, and IRF1 activation was examined by immunofluorescence. Gene and protein expression were assessed by reverse transcription-quantitative PCR, western blotting and ELISA. IRF1 involvement in CD274 (PD-L1) regulation was examined using siRNA-mediated knockdown, chromatin immunoprecipitation-quantitative PCR and a CD274 promoter luciferase reporter assay. The relationship between IRF1 and immune-related genes was further examined in the TCGA-BRCA cohort, and IRF1, PD-L1 and CD8+ T-cell infiltration were assessed in human breast tumour tissues by immunohistochemistry.\nRESULTS: CD8+ T cells cultured alone released IFN-γ, and IFN-γ concentrations were higher in the shared co-culture supernatants. Transwell co-culture increased STAT1 activation and nuclear IRF1 fluorescence in both breast cancer cell lines; IFN-γ neutralisation or JAK1/2 inhibition reduced these responses. Cell-free conditioned medium from activated, primed CD8+ T cells increased IRF1, CD274, CXCL9 and CXCL10 expression in both cell lines. IRF1 knockdown reduced IFN-γ-induced PD-L1, CXCL9 and CXCL10 protein levels and CD274 promoter activity. In TCGA-BRCA, IRF1 expression correlated positively with STAT1, CD274, CXCL9, CXCL10, CD8A and CD8B. In breast tumour tissues, greater CD8+ T-cell infiltration was associated with higher IRF1 and PD-L1 expression.\nCONCLUSION: These findings extend the established IFN-γ/JAK/STAT1- IRF1 pathway to a contact-independent breast cancer cell-CD8+ T-cell setting. Soluble signals from activated CD8+ T cells induced an interferon-responsive programme, with IFN-γ contributing to the response and IRF1 contributing to CD274 promoter regulation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43195055/",
+            "journal": "Frontiers in cell and developmental biology",
+            "authors": "Alfahdawi, Abdullah, Al-Humairi, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fcell.2026.2005630"
+          },
+          "score": 45,
+          "score_reason": "肿瘤免疫信号机制，常规研究",
+          "title_cn": "CD8+ T细胞来源的IFN-γ通过STAT1-IRF1信号调控乳腺癌CD274/PD-L1及炎症趋化因子反应",
+          "one_liner": "活化CD8+ T细胞分泌的IFN-γ以非接触方式激活乳腺癌细胞STAT1-IRF1，上调PD-L1与CXCL9/10。",
+          "key_findings": [
+            "Transwell共培养及CD8+ T细胞条件培养基均可诱导乳腺癌细胞STAT1活化与IRF1核转位，IFN-γ中和或JAK1/2抑制可阻断。",
+            "siRNA敲低IRF1降低IFN-γ诱导的PD-L1、CXCL9、CXCL10蛋白水平及CD274启动子活性。",
+            "TCGA-BRCA中IRF1与STAT1、CD274、CXCL9/10及CD8A/B正相关；肿瘤组织中CD8+ T细胞浸润越高，IRF1与PD-L1表达越高。"
+          ],
+          "why_it_matters": "揭示CD8+ T细胞通过可溶性IFN-γ远程诱导肿瘤PD-L1与趋化因子，为乳腺癌免疫治疗中PD-L1调控与T细胞浸润机制提供依据，对免疫工程与联合治疗设计有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:bc335a4eba5f5863",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Xenon soars on late-stage depression win despite high dropout rate",
+            "abstract": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file partly based on the data ...",
+            "url": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "抑郁症三期试验罕见成功，具临床价值",
+          "title_cn": "Xenon钾通道药物azetukalner晚期抑郁症试验成功，股价大涨",
+          "one_liner": "Xenon的钾通道药物azetukalner在晚期抑郁症试验中取得成功，尽管脱落率高，股价大涨。",
+          "key_findings": [
+            "azetukalner在晚期抑郁症试验中取得罕见成功，结果出乎意料",
+            "试验脱落率较高，但公司或可部分基于该数据提交上市申请",
+            "该药为钾通道靶点，抑郁症晚期成功案例少见"
+          ],
+          "why_it_matters": "抑郁症晚期试验成功率低，钾通道新机制若成立，可为CNS药物开发提供新靶点验证，值得关注其数据质量与注册路径。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:52c1020d2c45a212",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+            "abstract": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment. The UK drugmaker is acquiring Clement Therapeutics and its long-acting ...",
+            "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "GSK 14亿美元收购呼吸领域生物技术公司",
+          "title_cn": "GSK以14亿美元收购Clement Therapeutics，加码COPD与哮喘",
+          "one_liner": "GSK以最高14亿美元收购Clement Therapeutics，扩充COPD与哮喘管线，为其2026年第四笔收购。",
+          "key_findings": [
+            "交易总额最高14亿美元，收购Clement Therapeutics",
+            "Clement核心资产为长效药物，面向COPD与哮喘",
+            "这是GSK 2026年第四笔收购，延续呼吸领域布局"
+          ],
+          "why_it_matters": "GSK持续重金押注呼吸疾病，长效制剂与吸入递送是合成生物学可切入的工程化方向，可关注其靶点与递送平台。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:af2e0e3395a387fb",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
+            "abstract": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic sleep disorder study, supporting the launch of a Phase 3 trial next year. The candidate, alixorexton, is ...",
+            "url": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "食欲素药物二期积极，将进三期",
+          "title_cn": "Alkermes 食欲素2受体激动剂 alixorexton 在特发性嗜睡症中减轻日间嗜睡，公司称已具备进入III期条件",
+          "one_liner": "Alkermes 称 alixorexton 在特发性嗜睡症研究中降低日间过度嗜睡，支持明年启动III期试验。",
+          "key_findings": [
+            "食欲素2受体激动剂 alixorexton 在慢性睡眠障碍研究中减少日间过度嗜睡",
+            "公司据此称已具备III期条件，计划明年启动III期试验",
+            "适应症为特发性嗜睡症，属食欲素通路睡眠障碍领域"
+          ],
+          "why_it_matters": "食欲素受体激动剂是睡眠障碍新机制方向，对关注神经/睡眠领域靶点与临床转化的研究者有参考价值，但摘要数据有限。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:9375f5ed26c1b0ab",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+            "abstract": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals. Harder to ...",
+            "url": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "礼来340亿美元并购整合挑战",
+          "title_cn": "礼来今年并购承诺高达340亿美元，整合挑战才刚开始",
+          "one_liner": "礼来今年并购承诺最高达340亿美元，远超多数同行，但整合才是难点。",
+          "key_findings": [
+            "礼来今年并购承诺金额最高达340亿美元，领先多数竞争对手",
+            "报道指出，花钱规模容易量化，真正的难点在于后续整合",
+            "原文摘要未披露具体标的、适应症或临床数据"
+          ],
+          "why_it_matters": "礼来是代谢与肥胖领域头部药企，其并购方向可反映下一代管线布局；对合成生物学背景读者，可关注其是否收购细胞与基因治疗、递送或生物制造类平台。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:9d486b1693d8cc30",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+            "abstract": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning. The biotech said ...",
+            "url": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "Annexon数据推迟及多家裁员",
+          "title_cn": "Annexon疗效数据推迟，Adicet与EyePoint裁员",
+          "one_liner": "Annexon将vonaprument治疗地图样萎缩的疗效数据推迟至明年，股价跌40%；Adicet、EyePoint裁员。",
+          "key_findings": [
+            "Annexon将vonaprument治疗地图样萎缩的疗效读出推迟至明年",
+            "消息公布后股价周三早盘下跌40%",
+            "同期Adicet与EyePoint宣布裁员"
+          ],
+          "why_it_matters": "地图样萎缩是补体通路药物的重要适应症，读出推迟与股价大跌反映临床风险；对关注补体靶点及眼科基因/细胞疗法的读者有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:6d9ff5b28cc23fe0",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+            "abstract": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ...",
+            "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "Harmony 5.85亿美元收购癫痫药企",
+          "title_cn": "Harmony 以 5.85 亿美元预付款收购 Neurelis，获得已上市癫痫药物",
+          "one_liner": "Harmony Biosciences 以 5.85 亿美元预付款现金收购 Neurelis，获得一款已上市癫痫药物。",
+          "key_findings": [
+            "交易为 5.85 亿美元预付款现金收购，Neurelis 为私营生物技术公司",
+            "Harmony 借此将一款商业化阶段的癫痫药物纳入产品组合",
+            "收购后 Harmony 将控制 Neurelis 及其商业化资产"
+          ],
+          "why_it_matters": "对合成生物学背景研究者而言，这是 CNS 领域商业化并购案例，可观察已上市癫痫药物的资产价值与交易定价逻辑，但技术相关性有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:07afd2e3d34f6e20",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+            "abstract": "Terray Therapeutics, whose nickel-sized chemical chips can measure millions of molecules at once, has raised a $157 million Series C to test its technology in the clinic next year. Los Angeles-based Terray was co-founded in ...",
+            "url": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "AI生物技术公司C轮融资1.57亿",
+          "title_cn": "AI 生物技术公司 Terray 完成 1.57 亿美元 C 轮融资，英伟达、Jane Street 参投",
+          "one_liner": "Terray 获 1.57 亿美元 C 轮融资，计划明年将其化学芯片技术推进临床。",
+          "key_findings": [
+            "C 轮融资 1.57 亿美元，投资方包括 Nvidia 与 Jane Street。",
+            "其镍币大小的化学芯片可同时测量数百万个分子。",
+            "公司计划明年将该技术推进至临床阶段验证。"
+          ],
+          "why_it_matters": "高通量化学芯片结合 AI 有望加速小分子发现，对合成生物学与药物研发的自动化、数据驱动流程有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:a75c627f38d9a72b",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+            "abstract": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+            "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 52,
+          "score_reason": "Medicare肥胖药试点数据，GLP-1相关",
+          "title_cn": "STAT+：Medicare 肥胖药试点启动，但覆盖不均衡",
+          "one_liner": "Medicare 肥胖药试点启动后，7–11月110万老年人开出360万张 GLP-1 减重处方，但覆盖不均衡。",
+          "key_findings": [
+            "7月至11月底，110万老年人共开出360万张 GLP-1 减重处方。",
+            "试点已启动，但不同人群的覆盖存在不均衡。",
+            "数据来自 STAT News 报道的 Medicare 试点新数据。"
+          ],
+          "why_it_matters": "GLP-1 减重药进入 Medicare 支付试点，反映肥胖药商业化与支付政策走向；对合成生物学背景读者，可关注 GLP-1 多肽产能、递送与成本竞争格局。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:781362820108e45a",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»ä¿é±å 2.0æ¯æè¢«å ±æµäººè·¨çå¼å°å°±å»è´­è¯",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»ä¿é±å 2.0æ¯æè¢«å ±æµäººè·¨çå¼å°å°±å»è´­è¯ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»ä¿é±å 2.0æ¯æè¢«å ±æµäººè·¨çå¼å°å°±å»è´­è¯end--> æ¥æï¼2026-12-17 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->è¿æ¥ï¼å¨åäº¬å¤§å­¦äººæ°å»é¢çé¨è¯æ¶è´¹çªå£åï¼54å²çæ²³åä¿å®å®é¿å§¨å»ä¿ç»ç®åéèªä»500å¤å ï¼çªå£è´¢å¡äººåçççµèéçç»ç®ç³»ç»ï¼ç¬çè¯´ï¼âé¿å§¨ï¼æ¨å»ä¿é±å é¢åº¦å¤ç¨ï¼å¯ä»¥ç´æ¥æ£ãâå®å¥³å£«æ³èµ·æ¥ä¹åå¿å­ç»å¥¹çå»ä¿é±å å ±æµäº1000å ï¼è¿ä¸åæ¥ä½ç¨äºãå®é¿å§¨å¨æ²³åä¿å®æå± æ°å»ä¿ï¼ä¸ºäºå¸®çå¸¦å­å¥³ï¼é¿æéå¿å­æå çå¨åäº¬çæ´»ãæå çåå äºåäº¬èå·¥å»ä¿ï¼éè¿âå½å®¶å»ä¿æå¡å¹³å°âAPPåäº",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/17/art_14_23678.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-17",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "医保钱包跨省购药，支付政策新进展",
+          "title_cn": "医保钱包2.0支持被共济人跨省异地就医购药",
+          "one_liner": "医保钱包2.0上线，被共济人可在跨省异地就医时直接使用共济资金购药结算。",
+          "key_findings": [
+            "医保钱包2.0支持被共济人跨省异地就医购药结算",
+            "共济资金可在异地定点机构直接扣减，无需先自付",
+            "国家医保局发布，2026-12-17公告"
+          ],
+          "why_it_matters": "对深圳合成生物学背景研究者，若涉及医保支付、创新药械商业化或跨省患者用药可及性，该政策影响支付路径与市场准入判断。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:c95c223a5eebb0af",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å ±æ²»èåå å ±ç®¡å®åºçº¿ââæé½å¸æ¢ç´¢å»ä¿åä½ç³»å»ºè®¾",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å ±æ²»èåå å ±ç®¡å®åºçº¿ââæé½å¸æ¢ç´¢å»ä¿åä½ç³»å»ºè®¾ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å ±æ²»èåå å ±ç®¡å®åºçº¿ââæé½å¸æ¢ç´¢å»ä¿åä½ç³»å»ºè®¾end--> æ¥æï¼2026-12-16 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->ä¸ºæ¨å¨å»ä¿é¨é¨ä¸å®ç¹å»çæºæååååï¼å ±åä¸ºåä¿ç¾¤ä¼æä¾ä¼è´¨æå¡ï¼å ±ååå¥½å»ä¿åºéç®¡çï¼æé½å¸å»ä¿é¨é¨åæ°æ¢ç´¢å»ä¿åä½ç³»å»ºè®¾ï¼å¨äºçº§åä»¥ä¸å®ç¹å»çæºæçä¸´åºãæ£éªãè¯æ¿ãå½±åãä¿¡æ¯ç­ä¸çº¿ç§å®¤éé ä¸ï¼å ¼ï¼èå»ä¿åï¼å°æå¡åç®¡çè§¦è§å»¶ä¼¸è³æå·ãè¯çãåºé¢æ¥éç­å»çåºæ¯ï¼æå»ºâå»ä¿é¨é¨âå®ç¹å»çæºæâå»ä¿åâä¸çº§æ²»çæ¨¡å¼ãè®©å»ä¿åæä¸ºâæ¿ç­å®£",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/16/art_14_23674.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "地方医保员体系探索，相关性一般",
+          "title_cn": "成都市探索医保员体系建设：医保部门与定点医疗机构协同守底线",
+          "one_liner": "成都市在二级及以上定点医疗机构一线科室设专（兼）职医保员，构建医保部门—医疗机构—医保员三级治理模式。",
+          "key_findings": [
+            "在临床、检验、药房、影像、信息等一线科室选配专（兼）职医保员",
+            "服务与管理延伸至挂号、诊疗、出院报销等医疗场景",
+            "构建医保部门—定点医疗机构—医保员三级治理模式"
+          ],
+          "why_it_matters": "医保员体系将医保合规管理下沉到临床一线，可能影响深圳合成生物学企业相关诊疗项目、检测与药品的医保支付合规和报销路径。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:6bbab56b74c24ff7",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+            "abstract": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 82,
+          "score_reason": "中美芯片合作与英伟达动向",
+          "title_cn": "中美领导人同意在芯片领域\"合作\"，特朗普提出扩大半导体出口",
+          "one_liner": "中美领导人同意在芯片领域合作，特朗普提出扩大半导体出口，但Nvidia丑闻仍受审查。",
+          "key_findings": [
+            "中美领导人就芯片领域\"合作\"达成一致，具体机制未披露。",
+            "特朗普提出向中国出口更多半导体，方向与美方出口管制相反。",
+            "Nvidia相关丑闻仍在审查中，出口扩大面临监管不确定性。"
+          ],
+          "why_it_matters": "芯片出口政策若松动，将影响国内合成生物学实验室的测序仪、自动化设备与算力采购成本；但Nvidia审查未结，落地节奏存疑，宜持续跟踪。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:078ad3d70f5016fd",
+            "source": "rss",
+            "source_label": "Google DeepMind Blog",
+            "tier": "official",
+            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+            "abstract": "",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "journal": "Google DeepMind Blog",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "Gemini实时对话能力前沿进展",
+          "title_cn": "Google DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1，推进自然对话前沿",
+          "one_liner": "Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1，推进自然对话能力。",
+          "key_findings": [
+            "发布 Gemini Live 1 与 Gemini Live Duplex 1 两款对话模型",
+            "官方定位为推进自然对话的前沿能力",
+            "摘要未披露具体性能数据与产品细节"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，实时语音交互可辅助实验记录、文献检索与流程问答，但需关注其数据合规与本地部署可行性。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:2b3a80b64ce1079c",
+            "source": "rss",
+            "source_label": "Google DeepMind Blog",
+            "tier": "official",
+            "title": "Advancing frontier cyber defense with Gemini Titanium",
+            "abstract": "",
+            "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "journal": "Google DeepMind Blog",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "Gemini网络安全前沿能力发布",
+          "title_cn": "Google DeepMind 推出 Gemini Titanium 推进前沿网络防御",
+          "one_liner": "Google DeepMind 发布 Gemini Titanium，用于前沿网络防御。",
+          "key_findings": [
+            "Google DeepMind 推出 Gemini Titanium 网络防御产品",
+            "定位为前沿（frontier）网络防御能力",
+            "摘要未披露技术细节与性能数据"
+          ],
+          "why_it_matters": "与合成生物学研发无直接关联；若涉及生物设计工具链或实验室网络安全，可关注其是否开放 API。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:2698f34517175847",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How Deutsche Telekom turns conversation into connection",
+            "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+            "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "OpenAI模型落地案例，参考价值一般",
+          "title_cn": "德国电信用 OpenAI 模型与 Codex 实现通话实时 AI 翻译",
+          "one_liner": "德国电信借助 OpenAI 模型与 Codex，在电话通话中实现实时 AI 翻译，以打破语言障碍。",
+          "key_findings": [
+            "德国电信将 OpenAI 模型与 Codex 集成到电话通话中，实现实时 AI 翻译。",
+            "目标是打破语言障碍，并加速创新。",
+            "该案例来自 OpenAI News，展示企业级 AI 应用落地。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，实时翻译可降低跨国合作与文献、会议沟通成本；但该案例属通信行业应用，与实验研发关联有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:5e39dcf1fb05eb06",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+            "abstract": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 50,
+          "score_reason": "AI搜索监管动态，相关但常规",
+          "title_cn": "Google 在学校 AI 搜索上的强硬立场代价 10 亿美元",
+          "one_liner": "FTC 介入后，Google 就学校 AI 搜索向家长诉求让步，代价约 10 亿美元。",
+          "key_findings": [
+            "FTC 推动 Google 就学校 AI 搜索问题向家长诉求让步",
+            "报道称此次让步的代价约为 10 亿美元",
+            "事件涉及 AI 搜索在校园场景中的使用与监管"
+          ],
+          "why_it_matters": "AI 搜索进入校园的合规与监管风险已具现实成本，对关注 AI 产品落地与数据合规的团队有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:991797d075e8dace",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How Brex is testing Daybreak to speed up security reviews",
+            "abstract": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+            "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "企业安全应用案例，弱相关",
+          "title_cn": "Brex 测试 Daybreak 以加速安全审查",
+          "one_liner": "Brex 在应用安全中试用 Daybreak，分享早期审查中告警优先级排序的经验。",
+          "key_findings": [
+            "Brex 将 Daybreak 用于应用安全场景，处于测试阶段。",
+            "其信任负责人分享了工程师在早期审查中如何对告警排序。",
+            "内容聚焦安全审查流程提效，未披露具体性能数据。"
+          ],
+          "why_it_matters": "合成生物学研发涉及大量代码与数据管线，安全审查常成瓶颈；此类 AI 辅助告警排序实践可为生物信息平台的安全合规流程提供参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:8417003beae5ecac",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+            "abstract": "US tech firms found Russian recruiters using their AI and social media tools.",
+            "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 40,
+          "score_reason": "AI滥用社会新闻，弱相关",
+          "title_cn": "俄罗斯利用硅谷AI工具招募外国人赴乌参战",
+          "one_liner": "美国科技公司发现俄招募者借助其AI与社交媒体工具招揽外国人赴乌参战。",
+          "key_findings": [
+            "美国科技公司发现俄招募者滥用其AI与社交平台工具",
+            "招募对象为外国人，目的是赴乌克兰参战",
+            "报道未披露具体公司、工具名称或涉及规模"
+          ],
+          "why_it_matters": "AI与社交平台被用于跨境招募作战人员，提示合成生物学等敏感技术平台同样面临滥用与合规审查压力，值得关注AI治理与出口管制动向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:58ac13bfbd149838",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+            "abstract": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 35,
+          "score_reason": "AI法律纠纷个案，弱相关",
+          "title_cn": "ChatGPT 助堪萨斯男子对抗 Airbnb，但 AI 使用或招致制裁",
+          "one_liner": "堪萨斯男子用 ChatGPT 应对 Airbnb 纠纷，却因 AI 使用面临制裁。",
+          "key_findings": [
+            "男子借助 ChatGPT 处理与 Airbnb 的纠纷",
+            "其 AI 使用方式引发法律制裁风险",
+            "事件凸显 AI 辅助法律事务的合规边界"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，此案提示在专利、合同与监管沟通中使用 AI 生成内容需谨慎，可能影响法律效力与责任归属。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:e718ea7dcffd096a",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+            "abstract": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+            "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-16",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "电视固件评测争议，无关",
+          "title_cn": "LG电视固件被指针对评测网站调校，而非真实观看场景",
+          "one_liner": "LG电视固件中出现评测网站RTINGS字样，LG回应称固件针对评测而非日常内容调校。",
+          "key_findings": [
+            "LG电视固件代码中提及评测网站RTINGS，引发针对评测调校的质疑",
+            "LG对此作出解释，但未否认固件与评测场景的关联",
+            "事件涉及电视性能调校是否反映真实观看内容"
+          ],
+          "why_it_matters": "与合成生物学研究无直接关联，但提示评测数据可能被针对性优化，对依赖第三方评测做设备采购决策有参考价值。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
