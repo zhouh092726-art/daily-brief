@@ -1,0 +1,1124 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:46:15.062149+08:00",
+  "fetched_ids": [
+    "pubmed:43195622",
+    "pubmed:43195010",
+    "pubmed:43191403",
+    "pubmed:43203699",
+    "pubmed:43201864",
+    "pubmed:43201854",
+    "pubmed:43197619",
+    "pubmed:43210847",
+    "pubmed:43210650",
+    "pubmed:43209730",
+    "pubmed:43209300",
+    "pubmed:43207537",
+    "pubmed:43204883",
+    "pubmed:43207118",
+    "pubmed:43207107",
+    "pubmed:43206581",
+    "pubmed:43206090",
+    "pubmed:43205678",
+    "pubmed:43205669",
+    "pubmed:43205537",
+    "pubmed:43205497",
+    "pubmed:43205471",
+    "pubmed:43205208",
+    "pubmed:43203371",
+    "pubmed:43203329",
+    "pubmed:43202621",
+    "pubmed:43202614",
+    "pubmed:43200574",
+    "pubmed:43199587",
+    "pubmed:43199298",
+    "pubmed:43198520",
+    "pubmed:43198346",
+    "pubmed:43197870",
+    "pubmed:43197865",
+    "pubmed:43197764",
+    "pubmed:43197370",
+    "pubmed:43197369",
+    "pubmed:43197311",
+    "pubmed:43196382",
+    "pubmed:43194765",
+    "pubmed:43194588",
+    "pubmed:43192737",
+    "pubmed:43192706",
+    "pubmed:43208300",
+    "pubmed:43202132",
+    "pubmed:43195563",
+    "pubmed:43194459",
+    "pubmed:43192893",
+    "pubmed:43192834",
+    "pubmed:43192735",
+    "pubmed:43192715",
+    "pubmed:43192617",
+    "pubmed:43191899",
+    "pubmed:43191794",
+    "pubmed:43191690",
+    "pubmed:43191656",
+    "pubmed:43190967",
+    "pubmed:43189102",
+    "pubmed:43189009",
+    "pubmed:43187596",
+    "pubmed:43206675",
+    "pubmed:43203044",
+    "pubmed:43202568",
+    "pubmed:43187730",
+    "pubmed:43195793",
+    "pubmed:43195956",
+    "pubmed:43195639",
+    "pubmed:43195168",
+    "pubmed:43200527",
+    "pubmed:43199813",
+    "pubmed:43207739",
+    "pubmed:43202101",
+    "pubmed:43201464",
+    "pubmed:43201290",
+    "pubmed:43205911",
+    "pubmed:43204797",
+    "pubmed:43202916",
+    "pubmed:43195508",
+    "pubmed:43195338",
+    "pubmed:43195128",
+    "pubmed:43195106",
+    "pubmed:43195055",
+    "pubmed:43192986",
+    "pubmed:43189039",
+    "pubmed:43189758",
+    "pubmed:43189733",
+    "pubmed:43189436",
+    "pubmed:43189394",
+    "pubmed:43190278",
+    "pubmed:43195227",
+    "pubmed:43190385",
+    "pubmed:43196052",
+    "pubmed:43208101",
+    "pubmed:43193489",
+    "pubmed:43196005",
+    "pubmed:43195283",
+    "biorxiv:10.64898/2026.12.14.773951",
+    "biorxiv:10.64898/2026.12.14.773928",
+    "biorxiv:10.64898/2026.12.14.773977",
+    "rss:e7e15c4828f5fbc4",
+    "rss:4c4e9e37dbd3d13c",
+    "rss:c5ca410d90193035",
+    "rss:980c085847d72fbf",
+    "rss:bf789b2c69e20d02",
+    "rss:8b09e7277804a394",
+    "rss:29cd6c59c40a8118",
+    "rss:a1e68bb75b031d85",
+    "rss:ce03fdc7d767fd2b",
+    "rss:b26be5c99657c9d2",
+    "rss:44bcc7d21a925f66",
+    "rss:f3396dd789a38ab8",
+    "rss:dc27d01645174ca8",
+    "rss:a4842d24bfa4d2e7",
+    "rss:5083c2ee1c0b073f",
+    "rss:b09b359e58e5e3b9",
+    "rss:59110fa176e91b53",
+    "rss:e427efb93e6becdc",
+    "rss:99dff56935b61955",
+    "rss:52c1020d2c45a212",
+    "rss:9ccad28c6bcc5352",
+    "rss:50b60b5fe49cbaf2",
+    "rss:1209ea6884ebbd4e",
+    "rss:86933166049996d5",
+    "rss:6e73dde3b8530ac4",
+    "rss:ec449ccc0b6672a6",
+    "rss:4c490625e12c30ce",
+    "rss:cc37a31c96e64e03",
+    "rss:404a130b91a03ba8",
+    "rss:2db59534c2b2bef6",
+    "ema:0be6b337de6d4d53",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "ema:e223f155187d07b4",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "pbc:38686851caa81df1",
+    "pbc:348b20edafacd721",
+    "pbc:ecf5e6a77bc79c68",
+    "pbc:6b41383a1ea67176",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "pbc:3db9a269a6d26154",
+    "pbc:af130b97f971f678",
+    "nhsa:118c586fb4a82a95",
+    "nhsa:ff9c5abc2359596c",
+    "nhsa:0591bf9567a8c926",
+    "nhsa:781362820108e45a",
+    "nhsa:c95c223a5eebb0af",
+    "nhsa:6741320a38d110ba",
+    "nhsa:81f368a9bf94a739",
+    "nhsa:916e43eab76844ab",
+    "nhsa:70f7a14af1f6ffed",
+    "nhsa:b99500f986afe2ed",
+    "rss:eb26097c61131d9d",
+    "rss:f001ab0ca8b9d539",
+    "rss:e451cf9264914a20",
+    "rss:b7d2f28eb24a0ed8",
+    "rss:6bf880564f5637c8",
+    "rss:ec98f1bb126a62e8",
+    "rss:a196383d758c8149",
+    "rss:74d9d3042ad3b616",
+    "rss:2e94190f1c154566",
+    "rss:2698f34517175847",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:e0cb1f552c0da023",
+    "rss:5c6fc676390bb5e9",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:dd27faa0cd4b8ab1",
+    "rss:1fe3121e27ed4365",
+    "rss:de1dadeb2983f705",
+    "rss:11a428557bbc7efb",
+    "rss:d9d73cc88c1dc15e",
+    "rss:1f1df490041e8867",
+    "rss:89c11937e75ccfcb",
+    "rss:1defe566f747a4b8",
+    "rss:63757e917def82f3"
+  ],
+  "stats": {
+    "fetched": 202,
+    "new_items": 54,
+    "kept": 34,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43205911",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "From genome reading and writing to genome generation: artificial intelligence in genome design and synthesis.",
+            "abstract": "Advances in DNA sequencing, genome editing, chemical synthesis and large-fragment assembly have provided increasingly powerful capabilities to read and write genetic information at the genome scale. However, compared with the rapidly improving ability to synthesize DNA, the rational design of complete genomes from desired biological functions remains a major challenge in synthetic biology. Genome function emerges from multiscale interactions among coding sequences, regulatory elements, noncoding regions, genome architecture, epistasis and host environments, rather than from a simple combination of individual genes. Recent advances in artificial intelligence (AI), particularly DNA foundation models and genomic language models, offer a new paradigm in which statistical and evolutionary constraints can be learned directly from massive collections of natural genomic sequences. AI-enabled genome engineering has consequently progressed from sequence-function prediction toward generative design of regulatory elements, multigene systems and genome-scale sequences. In 2026, King et al. used the genomic language models Evo 1 and Evo 2 to generate complete bacteriophage genomes guided by the ΦX174 genome. Computational selection followed by DNA synthesis and experimental screening yielded 16 viable designed phages, establishing an integrated loop from generative AI and genome design to DNA synthesis and functional validation. This review takes that study as a starting point and summarizes major advances in artificial intelligence for DNA sequence modeling, functional element generation, multigene system design, and complete genome design. It analyzes the trend of integrating AI with DNA synthesis, assembly, and the design-build-test-learn cycle, and discusses key issues including current model architectures, training objectives, experimental success rates, synthesis costs, and biosafety. With the further integration of genomic foundation models, high-throughput synthesis, and automated experimental platforms, genome engineering is expected to gradually move from \"modifying natural genomes\" toward \"generating genomes by function.\"",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43205911/",
+            "journal": "Yi chuan = Hereditas",
+            "authors": "Huang, Xu, Xie",
+            "published": "2026-12-01",
+            "doi": "10.16288/j.yczz.26-198"
+          },
+          "score": 88,
+          "score_reason": "AI基因组设计合成，合成生物学核心",
+          "title_cn": "从基因组读取与编写到基因组生成：人工智能在基因组设计与合成中的应用",
+          "one_liner": "综述AI基因组语言模型从序列预测走向按功能生成完整基因组，并以Evo生成16个可存活噬菌体为标志。",
+          "key_findings": [
+            "King等用Evo 1/2以ΦX174为引导生成完整噬菌体基因组，经合成与筛选获16个可存活设计噬菌体。",
+            "AI基因组工程已从序列-功能预测转向调控元件、多基因系统及基因组尺度序列的生成式设计。",
+            "综述分析模型架构、训练目标、实验成功率、合成成本与生物安全等关键问题。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该综述梳理了基因组基础模型与DNA合成、DBTL闭环融合的路径，有助于判断AI辅助基因组设计的可行性与成本。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.14.773977",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Synonymous recoding enables single-transformation assembly and subsequent testing of yeast chromosomes with over 13,000 substitutions",
+            "abstract": "Synthetic genomics enables direct tests of how chromosome-scale changes affect cellular function and fitness, but de novo assembly of whole chromosomes remains a major bottleneck. The budding yeast Saccharomyces cerevisiae efficiently assembles complete bacterial genomes and large segments of mammalian genomes from overlapping fragments. However, de novo assembly of synthetic versions of its own chromosomes is hindered by the ability of incoming fragments to recombine with homologous sequences in the corresponding native chromosome rather than with one another. Here, we overcome this limitation using chromosome-scale synonymous recoding to introduce substantial nucleotide divergence between the synthetic DNA fragments being assembled and the native chromosome while preserving protein sequences and most intergenic DNA. Across a 30-kb interval spanning approximately one-sixth of Chromosome I, we compared four recoding designs--two based on naturally occurring synonymous variants from related species and two using distinct synthetic schemes--and found that junctions with greater divergence from the native sequence were assembled correctly more often. We then assembled two whole-chromosome designs containing 13,502 and 25,134 substitutions, each from 55 synthetic DNA fragments in single transformations. We recovered multiple complete chromosome assemblies for both designs, but only the less extensively recoded design could replace native Chromosome I. This design used synonymous codons from the distantly related congener S. eubayanus and yielded a euploid strain with no detectable growth impairment under standard laboratory conditions. These results establish a platform for assembling synthetic yeast chromosomes in vivo in the presence of their native counterparts and testing how defined chromosome-scale changes affect cellular function and fitness.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773977v1",
+            "journal": "bioRxiv · synthetic biology",
+            "authors": "Hull, C. B.,  Lusk, D. T.,  Moore, E. A.,  Ehrenreich, I. M.",
+            "published": "NA",
+            "doi": "10.64898/2026.12.14.773977"
+          },
+          "score": 82,
+          "score_reason": "酵母染色体合成基因组里程碑",
+          "title_cn": "同义重编码实现酵母染色体单次转化组装及13,000+位点替换测试",
+          "one_liner": "用同义重编码增加序列差异，单次转化即可体内组装含13,502个替换的合成酵母I号染色体并替换天然染色体。",
+          "key_findings": [
+            "在30 kb区间比较4种重编码方案，与天然序列差异越大的连接处组装正确率越高。",
+            "两种全染色体设计（13,502与25,134个替换）各由55个片段单次转化组装成功。",
+            "仅替换较少的S. eubayanus密码子方案能替换天然I号染色体，且标准条件下无生长缺陷。"
+          ],
+          "why_it_matters": "为合成基因组学提供在天然染色体存在下体内组装并替换合成染色体的平台，可用于系统测试染色体尺度序列改变对细胞适应性的影响。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43207107",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells.",
+            "abstract": "Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics. We present a dual-responsive nucleic acid framework that integrates orthogonal biochemical and photochemical triggers to achieve bidirectional (OFF-ON-OFF) control of RNA cleavage in living mammalian cells. The design couples enzyme-mediated activation with light-triggered deactivation, linking endogenous biochemical recognition with user-defined optical termination to enable spatiotemporally resolved RNA regulation. This concept was first validated using an RNA-cleaving DNAzyme (APE1-DZ-PC) targeting survivin mRNA, where cleavage by the DNA repair enzyme apurinic/apyrimidinic endonuclease 1 (APE1)-overexpressed in many cancer cells-unlocks catalytic activity and subsequent UV irradiation of an embedded photocleavable linker terminates mRNA cleavage. The same logic was extended to an antisense oligonucleotide (APE1-A/PC-ASO) system targeting Bcl-2 mRNA, in which APE1-mediated activation enables RNase H-dependent RNA degradation, while light-induced photolysis disrupts the ASO/mRNA duplex and halts RNA cleavage. We further integrated APE1-DZ-PC with upconversion nanoparticles, enabling near-infrared-triggered photodeactivation for improved physiological applicability. Together, these results establish a chemically modular, genetically minimal strategy for programmable RNA regulation, providing a blueprint for next-generation nucleic acid therapeutics and synthetic biology tools that achieve cancer-selective, bidirectional modulation of RNA function in living cells.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43207107/",
+            "journal": "Angewandte Chemie (International ed. in English)",
+            "authors": "Zhang, Sheng, Qi, et al.",
+            "published": "2026-12-17",
+            "doi": "10.1002/anie.6104899"
+          },
+          "score": 78,
+          "score_reason": "正交酶光控基因沉默，合成生物学亮点",
+          "title_cn": "酶-光正交调控合成核酸功能：活细胞内可编程OFF-ON-OFF基因沉默",
+          "one_liner": "利用APE1酶激活与光解失活，在活细胞内实现RNA切割的OFF-ON-OFF双向调控。",
+          "key_findings": [
+            "DNAzyme系统APE1-DZ-PC：APE1激活切割survivin mRNA，UV光解终止活性。",
+            "ASO系统APE1-A/PC-ASO：APE1激活RNase H降解Bcl-2 mRNA，光解破坏双链终止切割。",
+            "结合上转换纳米颗粒实现近红外触发光失活，提升生理适用性。"
+          ],
+          "why_it_matters": "为合成生物学提供化学模块化、遗传负担小的RNA调控工具，可借鉴其正交触发逻辑设计肿瘤选择性核酸药物与基因线路。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.14.773951",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+            "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1",
+            "journal": "bioRxiv · bioengineering",
+            "authors": "Bachas, S.,  Tran, V. Q.,  Werner, S.,  Collins, K. M.,  Kunka, A.,  Sangkhapree",
+            "published": "NA",
+            "doi": "10.64898/2026.12.14.773951"
+          },
+          "score": 78,
+          "score_reason": "从头设计蛋白抑制α-突触核蛋白，蛋白质设计前沿",
+          "title_cn": "从头设计高亲和力微蛋白抑制α-突触核蛋白纤维形成",
+          "one_liner": "利用β-链延伸策略从头设计微蛋白，高亲和力结合α-突触核蛋白并抑制其纤维聚集。",
+          "key_findings": [
+            "结合生成式设计与无细胞表达筛选，获得KD为60.1 nM的微蛋白BB-6。",
+            "噬菌体展示扩展设计库，Fc融合体亲和力达个位数nM，且耐受A53T/E46K突变。",
+            "BB-6与HS-31热稳定性高（Tm 76°C），亚化学计量抑制自发聚集，等摩尔减少90%以上种子延伸。"
+          ],
+          "why_it_matters": "为帕金森病等突触核蛋白病提供了靶向IDP聚集的从头设计蛋白工具，其设计框架可迁移至其他无序蛋白靶点，对合成生物学与蛋白工程有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43209300",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Uncoupling phenotype from genotype: a CRISPR editing discrepancy in Pseudomonas aeruginosa PAO1 base editing.",
+            "abstract": "UNLABELLED: Cytosine base editors (CBEs) are increasingly used for gene inactivation in bacteria, and phenotypes of putative edited clones are often taken as evidence of its success. Here, we show that this assumption can fail. Pseudomonas aeruginosa biofilm tolerance is partly shaped by the SagS-BrlR regulatory pathway. Cytosine base editors represent a strategy for precisely knocking out these regulators, but their work in high-GC bacterium P. aeruginosa isn't fully understood. In this study, we used the pnCasPA-BEC base editor to target sagS and brlR in P. aeruginosa PAO1. We assessed resulting transformants with biofilm staining, surface adhesion assays, residual biofilm biomass after ciprofloxacin treatment, ethidium bromide cartwheel efflux assays, and Sanger sequencing of target sites. Five sagS-targeted transformants showed 37%-51% lower biofilm biomass, markedly reduced surface adhesion, and decreased biofilm biomass on ciprofloxacin treatment, tolerating up to 16 µg/mL. Four out of 10 brlR-targeted transformants displayed heightened EtBr fluorescence, indicating weaker efflux pump activity. Sanger sequencing across all transformants with these phenotypes showed no C-to-T base changes in predicted editing windows. This reflects an editing discrepancy: reproducible, site-specific phenotypes occurring without genomic base conversion. Phenotypic analysis suggests that CRISPRi-like transcriptional interference from nCas9(D10A)-sgRNA binding drives these outcomes, with further contributions from poorly positioned target cytosines in editing window and an unfavorable rAPOBEC1 sequence context due to PAO1's high GC content. These results show that phenotypic changes in plasmid-bearing transformants are not, by themselves, evidence of genome editing, and they suggest that CBE constructs may exert CRISPRi-like effects in high-GC bacteria.\nIMPORTANCE: CRISPR base editing is becoming an increasingly common method to interrogate regulatory pathways responsible for resistance. We demonstrate that by using these tools one can easily obtain a phenotype, which is characterized by significantly decreased biofilm formation, poor surface adhesion, increased sensitivity to antibiotics, and reduced drug efflux in cells that never underwent the intended modification of their genome. The relevance of this observation is determined by the fact that it reveals the existence of a major hidden risk in the field: a plausible phenotype does not necessarily indicate successful genome editing in the case of high-GC content organisms like P. aeruginosa since base editors might act as CRISPR interference tools under these conditions. This work highlights possible transcriptional interference, editing-window position, and deaminase sequence context as factors that may explain such discrepancies and suggests sequencing and plasmid curing as validation steps.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43209300/",
+            "journal": "Microbiology spectrum",
+            "authors": "Acharya, Rathod, Gohil, et al.",
+            "published": "2026-12-18",
+            "doi": "10.1128/spectrum.02967-26"
+          },
+          "score": 72,
+          "score_reason": "碱基编辑表型基因型脱节，重要警示",
+          "title_cn": "表型与基因型脱钩：铜绿假单胞菌PAO1碱基编辑中的CRISPR编辑偏差",
+          "one_liner": "铜绿假单胞菌中CBE转化子出现可重复表型却无C-to-T编辑，实为CRISPRi样转录干扰。",
+          "key_findings": [
+            "5个sagS转化子生物膜降37%-51%、黏附减弱、环丙沙星耐受达16 µg/mL，但Sanger测序无C-to-T编辑。",
+            "10个brlR转化子中4个EtBr荧光升高提示外排泵活性下降，同样未见编辑窗口碱基转换。",
+            "高GC含量致靶胞嘧啶位置不佳及rAPOBEC1序列背景不利，nCas9-sgRNA结合可能驱动CRISPRi样干扰。"
+          ],
+          "why_it_matters": "提醒合成生物学研究者：高GC菌中CBE表型不能作为编辑成功证据，需测序与质粒消除验证，避免误判调控通路。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43207537",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Remake a Key or Rekey a Lock? Engineering of Substrate-Enzyme Anchoring for P450 Reaction Space Expansion.",
+            "abstract": "Cytochrome P450 enzymes (P450s or CYPs) are among the most versatile biocatalysts in nature and are capable of mediating a broad range of C-H functionalization and many other oxidative transformations with remarkable activity and selectivity under mild conditions. Their fascinating substrate scope and catalytic versatility have attracted long-standing and extensive interest in exploiting these metalloenzymes for diverse synthetic, pharmaceutical, and biotechnological applications. However, translating the natural versatility into predictable non-native reactivity remains challenging because the current engineering of P450s still largely relies on directed evolution involving heavy mutagenesis and screening efforts and laborious case-by-case optimization. In particular, a successful approach developed for one enzyme or substrate class is often not transferable to others. Our continuing studies of P450s in the past two decades have revealed a recurring observation: productive P450 catalysis often depends on a limited number of substrate-enzyme anchoring-like interactions that can position and orient the substrate within the active site ready for reaction(s) at the heme-iron reactive center. Herein, \"anchoring\" refers to specific interaction(s) between a small portion of substrate structure (anchor) and a number of key enzyme residues at a partial substrate binding site (anchoring object). In some cases, these anchoring elements are spatially remote from the oxidation site(s) yet exert strong control over substrate binding, regioselectivity, stereoselectivity, and hence overall catalytic outcome. This insight has led us to formulate Engineering of Substrate-Enzyme Anchoring (ESEA) as a conceptual strategy for expanding P450 reaction space through the manipulation of productive substrate recognition, positioning, and oxidation. In this Account, we demonstrate how ESEA emerged from functional, structural, and mechanistic studies of native P450 catalysis and how the anchoring principle can be harnessed to access non-native substrates and reactivities. We first discuss representative P450s in which native anchoring groups, such as amino deoxysugar, phosphate, and carboxylate, govern productive substrate recognition within P450 active sites. We then highlight substrate engineering in which anchoring groups are retained, replaced, simplified, or repositioned to engage existing enzymatic anchors while substantially altering the remainder of the substrate scaffold. We call this \"Remake a key\" strategy that can redirect native P450 machinery toward structurally diverse non-native substrates, enabling both common and uncommon reactions. Enzyme engineering, in turn, remodels the complementary anchoring microenvironment using canonical or noncanonical amino acids to enable productive recognition of new substrates. This so-called \"Rekey a lock\" strategy provides an alternative route when native substrate anchoring motifs are difficult to manipulate. Notably, these key-and-lock analogies represent complementary engineering strategies rather than a rigid model of enzyme-substrate recognition. Together, these complementary approaches illustrate how productive anchoring interactions can be engineered from either side of the substrate-enzyme interface to reshape substrate recognition and positioning, and catalytic outcome. Beyond generating non-native reactivity, these studies also provide mechanistic insights into how substrate-enzyme anchoring controls P450 catalysis. With continuing advances in artificial intelligence (AI)-based protein structure and function prediction and multiscale simulations, ESEA is poised to become an increasingly effective strategy for manipulating P450 catalysis and bridging mechanistic understanding with practical biocatalyst development.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43207537/",
+            "journal": "Accounts of chemical research",
+            "authors": "Jiang, Li, Li",
+            "published": "2026-12-18",
+            "doi": "10.1021/acs.accounts.6c00832"
+          },
+          "score": 68,
+          "score_reason": "P450定向进化工程策略，有参考价值",
+          "title_cn": "换钥匙还是改锁？基于底物-酶锚定工程的P450反应空间拓展",
+          "one_liner": "提出ESEA策略：通过改造底物锚定基团或酶锚定口袋，可预测地拓展P450的非天然反应空间。",
+          "key_findings": [
+            "天然P450催化依赖少数底物-酶锚定相互作用，可远程控制区域与立体选择性。",
+            "“换钥匙”策略保留、替换或重定位底物锚定基团，将天然P450导向非天然底物。",
+            "“改锁”策略用天然或非天然氨基酸重塑酶锚定微环境，识别新底物，二者互补。"
+          ],
+          "why_it_matters": "为P450定向进化提供理性设计框架，减少盲目突变筛选；结合AI结构预测与多尺度模拟，可加速非天然C-H官能化生物催化剂的开发。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.14.773928",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "ICECAP: A capture-based CRISPR diagnostic platform that decouples target recognition from nuclease activity",
+            "abstract": "CRISPR diagnostics typically rely on target-activated collateral cleavage and often require nucleic acid amplification to achieve useful sensitivity. Here, we introduce ICECAP (Immobilized CRISPR Enriches Captured Target Pathogens), a capture-based CRISPR diagnostic architecture that decouples target recognition from nuclease activity. By introducing defined mismatches into guide RNAs, Cas13 complexes retain sequence-specific binding while losing catalytic activity, enabling direct target capture without cleavage. Immobilized Cas13-dcrRNA complexes were evaluated against a panel of 25 bacterial, viral, fungal, and antimicrobial resistance targets. Most assays detected as few as one thousand copies per reaction, with selected assays detecting ten copies. Receiver Operating Characteristic (ROC) analysis demonstrated strong target discrimination, while inclusivity and exclusivity studies confirmed broad target coverage with minimal cross-reactivity. We further demonstrate proof-of-concept discrimination of selected SARS-CoV-2 variants. These findings establish target capture as a distinct CRISPR diagnostic paradigm and provide a foundation for future quantitative and multiplexed molecular detection.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773928v1",
+            "journal": "bioRxiv · synthetic biology",
+            "authors": "Smith, C. A.,  Jarvis, E.,  Simpson, T.,  Howard, R. M.,  Mikowlski, R.,  Winega",
+            "published": "NA",
+            "doi": "10.64898/2026.12.14.773928"
+          },
+          "score": 68,
+          "score_reason": "CRISPR诊断新架构，相关但非核心",
+          "title_cn": "ICECAP：将靶标识别与核酸酶活性解耦的捕获式CRISPR诊断平台",
+          "one_liner": "ICECAP通过失活Cas13的序列特异性捕获实现无需扩增的CRISPR诊断，多数靶标检出限约1000拷贝/反应。",
+          "key_findings": [
+            "在guide RNA中引入错配使Cas13保留特异性结合但丧失切割活性，实现直接捕获",
+            "固定化Cas13-dcrRNA复合物针对25种细菌、病毒、真菌及耐药靶标，多数检出限1000拷贝，部分达10拷贝",
+            "ROC分析显示强靶标区分能力，包容性与排他性研究证实覆盖广、交叉反应低，并初步区分SARS-CoV-2变异株"
+          ],
+          "why_it_matters": "将CRISPR诊断从依赖扩增的切割信号转向捕获范式，为合成生物学中核酸传感、多重与定量检测提供新架构，值得关注其工程化与现场应用潜力。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43204883",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups.",
+            "abstract": "Peptide drug discovery is vastly dominated by high-throughput screening platforms. By taking advantage of directed evolution, genetically encoded peptide libraries with millions to quadrillion members can be rapidly screened to identify peptide ligands for diverse biological targets. Phage display is a widely used directed evolution screening system and has seen a new wave of advances over the past 10-15 years. From simple linear or disulfide-cyclized peptides to non-natural peptide structures, these new developments in peptide phage library generation have enhanced chemical and structural diversity, also providing favorable druglike properties, like enhanced metabolic stability, greater potency, and resistance to reducing conditions. Chemical phage modifications have heretofore largely relied on chemistries of cysteine thiols, although a number of new methods have emerged in recent literature to allow phage library alteration at noncysteine residues. This expanded capacity for phage library engineering results from the clever use of chemoselective reactions, enzyme-mediated ligation and macrocyclization chemistries, and noncanonical amino acid incorporations. This contribution seeks to review these novel methods that allow phage library alteration at diverse functional groups beyond thiol. Special focus is placed on the design principles as well as potential limitations of pertinent methods to best advise their applications by nonexpert groups.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43204883/",
+            "journal": "ACS chemical biology",
+            "authors": "Chau, Gao",
+            "published": "2026-12-18",
+            "doi": "10.1021/acschembio.6c00892"
+          },
+          "score": 62,
+          "score_reason": "噬菌体展示定向进化新化学修饰",
+          "title_cn": "超越巯基：通过化学、酶促与遗传修饰拓展噬菌体展示的功能基团多样性",
+          "one_liner": "综述噬菌体展示库在非半胱氨酸残基上的化学、酶促与遗传修饰新方法。",
+          "key_findings": [
+            "突破传统依赖半胱氨酸巯基的修饰，实现非半胱氨酸残基的噬菌体库改造。",
+            "涵盖化学选择性反应、酶介导连接与环化、非天然氨基酸掺入三类策略。",
+            "重点讨论设计原则与局限，指导非专业团队应用这些方法。"
+          ],
+          "why_it_matters": "对合成生物学与多肽药物发现团队而言，可借此构建化学与结构多样性更高的噬菌体展示库，提升代谢稳定性与亲和力，拓展非天然多肽筛选能力。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43205669",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cell-free siRNA-mRNA binding measurements can guide allele-selective siRNA design.",
+            "abstract": "Selective silencing of mutant alleles using siRNA is a major therapeutic objective, but rational siRNA design remains challenging because single-nucleotide differences can produce large and unpredictable changes in efficacy. By using the Reflective Phantom Interface (RPI) label-free microarray biosensor technology, we quantified the cell-free in vitro binding affinity and kinetic parameters of 13 siRNA candidates targeting a point mutation in the RYR2 gene associated with catecholaminergic polymorphic ventricular tachycardia. Despite differing by only one base, the candidates exhibited marked, non-monotonic variability in binding affinities to the wild-type and mutant RYR2 targets, in line with previously reported in-vivo silencing outcomes. Consistent with prior literature, this variability could stem from competition between siRNA-mRNA hybridization and their internal folding, but we show that secondary-structure-based predictions remain inadequate. By selecting siRNA with the lowest affinity to the wild-type sequence and largest mutant-to-wild-type affinity ratio, we could narrow the panel of candidates to three, a short list that includes the siRNA exhibiting the best in-vivo performance. This study highlights that cell-free quantitative binding measurements, combined with heuristic rules related to RISC function, can provide practical guidance in allele-selective siRNA development, where theoretical predictions alone remain insufficiently reliable.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43205669/",
+            "journal": "International journal of biological macromolecules",
+            "authors": "Casiraghi, Carzaniga, Ciana, et al.",
+            "published": "2026-12-17",
+            "doi": "10.1016/j.ijbiomac.2026.155615"
+          },
+          "score": 58,
+          "score_reason": "无细胞siRNA结合测量指导设计",
+          "title_cn": "无细胞siRNA-mRNA结合测量可指导等位基因选择性siRNA设计",
+          "one_liner": "无细胞定量结合测量可筛选等位基因选择性siRNA，弥补理论预测不足。",
+          "key_findings": [
+            "用RPI无标记微阵列测定13条靶向RYR2点突变的siRNA结合亲和力与动力学参数。",
+            "仅差一个碱基的候选物亲和力呈显著非单调差异，与既往体内沉默结果一致。",
+            "按对野生型亲和力最低、突变/野生型亲和力比最大筛选，可缩至3条并含体内最优者。"
+          ],
+          "why_it_matters": "为等位基因选择性siRNA的理性设计提供可操作的体外筛选指标，适合合成生物学与核酸药物开发团队用于候选物早期排序。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43210847",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Mechanistic modeling of cfDNA fragmentome dynamics reveals associations with progression under immunotherapy.",
+            "abstract": "BACKGROUND: Plasma cell-free DNA (cfDNA) shows promise as a predictive cancer biomarker, but mechanisms governing cfDNA production/fragmentation/elimination dynamics, and their relationships with tumor burden and disease progression, remain poorly understood.\nMETHODS: We developed a mechanistic model jointly describing short (75- < 580 bp) and long (≥580-1650 bp) cfDNA dynamics alongside tumor dynamics in 112 advanced cancer patients receiving immune checkpoint inhibition, using a population approach.\nRESULTS: The model successfully described complex cfDNA patterns, including treatment-initiation spikes. It revealed large inter-patient variability in kinetic cfDNA parameters, and a 7.4-fold higher shedding rate for short versus long fragments. A model-derived parameter from 6-week data - reflecting enhanced release or reduced elimination of short fragments - was significantly associated with progression-free survival (HR: 1.6 [95% confidence interval (CI): 1.2-2.1], p = 0.001).\nCONCLUSION: Our model provides quantitative insights into cfDNA biology and offers a non-invasive way to monitor resistance during treatment.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43210847/",
+            "journal": "PLoS computational biology",
+            "authors": "Nguyen Phuong, Fina, Greillier, et al.",
+            "published": "2026-12-18",
+            "doi": "10.1371/journal.pcbi.1015017"
+          },
+          "score": 55,
+          "score_reason": "cfDNA建模与免疫治疗监测，相关但非核心",
+          "title_cn": "cfDNA片段组动力学的机制建模揭示其与免疫治疗进展的关联",
+          "one_liner": "机制模型量化cfDNA短长片段动力学，6周参数可预测免疫治疗进展风险。",
+          "key_findings": [
+            "建立联合描述短/长cfDNA与肿瘤动力学的群体机制模型，覆盖112例晚期癌症患者。",
+            "短片段脱落速率是长片段的7.4倍，患者间动力学参数差异大。",
+            "6周数据衍生的短片段释放增强/清除减少参数与PFS显著相关（HR 1.6，p=0.001）。"
+          ],
+          "why_it_matters": "为液体活检提供机制化定量框架，可用于免疫治疗耐药监测；对cfDNA片段组学与生物标志物开发有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43205678",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion.",
+            "abstract": "Bioadhesives for interfaces with substantial modulus mismatches, such as tendon-to-bone insertions, require both robust wet adhesion and recovery from repeated deformation. To meet these requirements, a hybrid elastomeric adhesive protein (Res-MAP) was engineered by genetically fusing the minimal elastomeric consensus repeat motif of insect resilin with a mussel adhesive protein (MAP)-derived repeat block. A non-chromatographic, heat-assisted salting-out purification strategy that exploits the innate heat tolerance of resilin enabled efficient recovery of soluble Res-MAP. Under ruthenium/persulfate-mediated visible light irradiation, Res-MAP rapidly formed a dityrosine-crosslinked elastic hydrogel. Compared with the established MAP hydrogel, the Res-MAP hydrogel retained measurable wet tissue adhesion while exhibiting high energy recovery over 10 repeated compression cycles. These findings support an elastomeric adhesive protein design that combines rapid photocuring, wet tissue adhesion, and cyclic recoverability.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43205678/",
+            "journal": "International journal of biological macromolecules",
+            "authors": "Hahm, Cho, Lee, et al.",
+            "published": "2026-12-17",
+            "doi": "10.1016/j.ijbiomac.2026.155681"
+          },
+          "score": 50,
+          "score_reason": "工程化蛋白水凝胶，蛋白质设计边缘",
+          "title_cn": "快速固化弹性粘附蛋白水凝胶用于可机械恢复的湿组织粘附",
+          "one_liner": "融合昆虫弹性蛋白重复基序与贻贝粘附蛋白，构建可快速光固化、湿态粘附且可循环恢复的弹性水凝胶。",
+          "key_findings": [
+            "基因融合resilin最小弹性重复基序与MAP重复块，获得Res-MAP杂合蛋白。",
+            "利用resilin耐热性，采用非层析热辅助盐析法高效回收可溶蛋白。",
+            "钌/过硫酸盐可见光交联形成二酪氨酸弹性水凝胶，10次压缩循环后能量恢复高且保留湿组织粘附。"
+          ],
+          "why_it_matters": "为肌腱-骨等模量失配界面提供兼具快速光固化、湿态粘附与循环恢复的蛋白材料设计，对合成生物学蛋白材料工程有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43205497",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Analytical Validation of an Integrated Genomic and Methylation Cell-Free DNA Technology for Tumor Detection, Quantitation, and Molecular Characterization.",
+            "abstract": "Minimally invasive tools capable of simultaneously characterizing tumors, monitoring treatment, and tracking disease progression are critical for cancer management. Epigenetic markers complement genotypic information and enable quantitation of the tumor in circulation and functional characterization of the tumor, but simultaneous profiling of both compartments is not broadly available. A multi-omic workflow was developed in which DNA molecules were partitioned according to methylation state and analyzed by targeted sequencing to enable concurrent genomic and methylation analysis. Across 355 plasma samples, median molecular recovery was 67.8%, and methylation-capture specificity was 99.9999% among evaluable samples. Panel-wide genomic profiling was preserved; in a separate validation dataset comprising 1,511 plasma samples across 22 cancer types and 2 contrived samples, variant-level positive percent agreement was 91.7%-100.0% and negative percent agreement was 97.6%-100.0% across genomic alteration classes relative to validated genomic-only comparator assays. Methylation-based circulating tumor DNA detection was achieved with a 95% limit of detection of 0.005% for colorectal and breast cancers, and 0.01% for lung cancer at 15 ng input; tumor fraction quantification from methylation profiles was achieved with a limit of quantification of 0.01%. Methylation profiles supported tumor phenotyping by tumor type, lung histology, and breast hormone receptor/HER2 status. These findings establish the analytical performance of the multi-omic workflow that preserves genomic profiling and supports multiple methylation-derived measurements from the same cell-free DNA input.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43205497/",
+            "journal": "The Journal of molecular diagnostics : JMD",
+            "authors": "Zhang, Alshurafa, He, et al.",
+            "published": "2026-12-17",
+            "doi": "10.1016/j.jmoldx.2026.12.001"
+          },
+          "score": 50,
+          "score_reason": "cfDNA多组学分析验证，常规",
+          "title_cn": "整合基因组与甲基化cfDNA技术的分析验证：用于肿瘤检测、定量与分子表征",
+          "one_liner": "多组学cfDNA流程按甲基化状态分流DNA，同时保留基因组谱并实现甲基化检测与定量。",
+          "key_findings": [
+            "355例血浆中位分子回收率67.8%，甲基化捕获特异性达99.9999%。",
+            "1511例22种癌种验证中，变异水平阳性符合率91.7%-100%，阴性97.6%-100%。",
+            "结直肠癌/乳腺癌ctDNA检测限0.005%、肺癌0.01%，肿瘤分数定量限0.01%。"
+          ],
+          "why_it_matters": "同一份cfDNA输入即可同时获得基因组变异与甲基化表型，对液体活检产品开发、MRD监测与肿瘤分型有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43210650",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "HemoNA: a centrifuge-free platform for direct conversion of whole blood into amplification-ready nucleic acids at the point-of-need.",
+            "abstract": "Sensitive molecular diagnostics directly from whole blood at the point of need remain challenging because conventional workflows require centrifugation, multistep sample preparation, laboratory infrastructure, and trained personnel. Here, we introduce HemoNA, a portable, self-contained platform that processes milliliter-scale whole blood and integrates centrifuge-free plasma separation, conditioning, pathogen lysis, nucleic-acid capture, concentration, purification, and elution within a compact, disposable cartridge. HemoNA produces amplification-ready eluates in <15 min and can function either as a standalone sample-preparation device, delivering nucleic acids to an available incubator or reader, or as an integrated sample-to-answer system by docking a custom multi-chamber chiplet. Using MS2 bacteriophage RNA and synthetic HCV DNA spiked into plasma and whole blood as surrogates for viral RNA and cell-free DNA targets, respectively, HemoNA achieved ∼99% plasma separation and ∼97% nucleic-acid capture efficiencies. With 1 mL samples, targets were detected below 500 copies mL-1 in plasma and 1000 copies per mL in whole blood. Eluates were compatible with both PCR and LAMP. Thus, HemoNA provides a modular blood-to-amplification-ready-nucleic-acid or blood-to-diagnosis workflow for decentralized molecular diagnostics.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43210650/",
+            "journal": "Lab on a chip",
+            "authors": "Tarim, Ahmadi, Chen, et al.",
+            "published": "2026-12-18",
+            "doi": "10.1039/d6lc00847j"
+          },
+          "score": 45,
+          "score_reason": "即时诊断样本制备平台，弱相关",
+          "title_cn": "HemoNA：面向现场需求的免离心全血直接转化扩增就绪核酸平台",
+          "one_liner": "HemoNA 无需离心，15 分钟内将毫升级全血转化为可扩增核酸，全血检测限低于 1000 拷贝/毫升。",
+          "key_findings": [
+            "集成免离心血浆分离、裂解、核酸捕获与洗脱于一次性卡盒，<15 分钟产出扩增就绪洗脱液。",
+            "血浆分离效率约 99%，核酸捕获效率约 97%；1 mL 样本中血浆低于 500、全血低于 1000 拷贝/毫升可检出。",
+            "洗脱液兼容 PCR 与 LAMP，可作独立样本制备装置或对接多腔芯片实现样本到答案。"
+          ],
+          "why_it_matters": "对合成生物学与现场分子诊断而言，免离心全血前处理可省去实验室基础设施，适合深圳快速开发便携式检测与即时诊断系统。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43205208",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cell-Free DNA as a Window Into the Tumor Microenvironment During Radiotherapy.",
+            "abstract": "Radiotherapy (RT) is delivered with incredible anatomic precision, yet its biological effects on the tumor and its microenvironment remain largely invisible during treatment, and response is still judged mainly by follow-up imaging. Tumors and the cells around them continually shed DNA into the circulation as cell-free DNA (cfDNA). Although this has been recognized for decades, only recently have methods become sensitive and specific enough to decode tissue-of-origin and cell-type signals from cfDNA. Circulating tumor DNA (ctDNA), the tumor-derived fraction of cfDNA, offers a noninvasive way to quantify tumor burden and is being explored in the setting of RT to detect residual disease, monitor response, and estimate prognosis. However, ctDNA gives no insight into the state of the tumor microenvironment (TME), which is a major determinant of radiation response and is itself shaped by radiation. Ecotypes, recurring multicellular communities of cell states, offer a modular description of the TME, and we recently showed that spatially defined ecotypes can be inferred from plasma cfDNA methylomes and are strongly associated with immunotherapy outcomes. Here we propose that this approach could be applied to the RT setting as well. We synthesize evidence on ctDNA and on how RT remodels the TME, and we outline a roadmap for prospective testing, including criteria a clinically useful ecotype readout should meet and the treatment decisions it could inform. If validated, serial liquid ecotyping could provide a biological approach to adapting radiotherapy, selecting patients for combined radiotherapy and immunotherapy, and guiding consolidation therapy in the future.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43205208/",
+            "journal": "Seminars in radiation oncology",
+            "authors": "Chauhan, Hashmi, Brown, et al.",
+            "published": "2026-12-17",
+            "doi": "10.1016/j.semradonc.2026.151078"
+          },
+          "score": 45,
+          "score_reason": "cfDNA解析肿瘤微环境，综述",
+          "title_cn": "游离DNA作为放疗期间肿瘤微环境的观察窗口",
+          "one_liner": "提出用血浆cfDNA甲基组推断肿瘤微环境生态型，以在放疗中实时监测并指导治疗决策。",
+          "key_findings": [
+            "ctDNA可无创量化肿瘤负荷、检测残留病灶并监测放疗反应，但无法反映TME状态。",
+            "空间定义的生态型可由血浆cfDNA甲基组推断，且与免疫治疗结局强相关。",
+            "提出将液体生态分型用于放疗的前瞻性验证路线图及临床可用性标准。"
+          ],
+          "why_it_matters": "为放疗提供可连续采样的液体活检读出，有望用于适应性放疗、放疗联合免疫的患者筛选及巩固治疗决策，契合合成生物学与精准医学交叉方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43206090",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Integrated PSMA PET/CT and Liquid Biopsy Profiling for Recurrence Risk Prediction at Initial Prostate Cancer Diagnosis.",
+            "abstract": "Precise risk stratification at initial prostate cancer (PC) diagnosis is an important clinical challenge, particularly for patients undergoing radical prostatectomy (RP), in whom biochemical recurrence (BCR) may occur despite apparently localized disease. As prostate-specific membrane antigen (PSMA) PET/CT and liquid biopsy (LBx) capture complementary phenotypic and molecular tumor information, we investigated the relationship between quantitative imaging-derived parameters and LBx features and explored associations with BCR after RP in the surgical subgroup. Methods: Whole-genome sequencing-based plasma and urinary cell-free DNA (cfDNA) profiling was used to identify tumor-associated characteristics in 77 patients with newly diagnosed PC compared with 36 cancer-free controls. Multimodal associations between quantitative PSMA PET/CT parameters (tumor volumes, SUVs) and genomic or fragmentomic cfDNA features (copy number variations, chromosomal instability, fragmentation profiles) were assessed using pairwise Spearman correlation analyses in 70 patients with newly diagnosed PC. Exploratory Kaplan-Meier analyses assessed postoperative BCR using data from integrated PET/CT-LBx models in 35 patients who underwent RP and had available follow-up data. Results: Multimodal LBx analyses enabled the detection of circulating tumor DNA in 50.6% of patients with newly diagnosed PC. Correlation analyses revealed weak to moderate biologically concordant associations between PSMA PET/CT tumor burden parameters, prostate-specific antigen levels, and plasma-derived cfDNA features. In our cohort, neither LBx classification alone nor most PET/CT parameters significantly differentiated BCR-free survival after RP. Integration of circulating tumor DNA status and PET/CT uptake parameters improved risk stratification for BCR across multiple combined PET/CT-LBx models in exploratory subgroup analyses (P = 0.006-0.031). Conclusion: PSMA PET/CT and cfDNA analyses in patients with PC revealed positive correlations between imaging-derived tumor burden parameters and molecular biomarkers. Integration of quantitative PSMA PET/CT parameters with cfDNA features improved risk stratification for BCR after RP compared with single-modality biomarker assessment alone. These findings suggest that multimodal, noninvasive biomarker integration may contribute to improved risk assessment in patients with newly diagnosed PC. Larger independent studies are required to establish the added prognostic value and clinical utility of these parameters.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43206090/",
+            "journal": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+            "authors": "Riediger, Winter, Schindler, et al.",
+            "published": "2026-12-17",
+            "doi": "10.2967/jnumed.126.273125"
+          },
+          "score": 40,
+          "score_reason": "PSMA PET与液体活检，临床向",
+          "title_cn": "PSMA PET/CT与液体活检整合用于初诊前列腺癌复发风险预测",
+          "one_liner": "PSMA PET/CT定量参数与cfDNA特征正相关，整合后可改善根治术后生化复发风险分层。",
+          "key_findings": [
+            "77例初诊前列腺癌患者中，多模态液体活检检出50.6%循环肿瘤DNA。",
+            "PSMA PET/CT肿瘤负荷参数与血浆cfDNA特征呈弱至中度正相关。",
+            "单模态指标多未显著区分无BCR生存，整合模型改善风险分层（P=0.006–0.031）。"
+          ],
+          "why_it_matters": "为初诊前列腺癌提供无创多模态风险分层思路，提示影像与cfDNA整合的转化价值；但样本小、属探索性分析，需独立大样本验证。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:980c085847d72fbf",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+            "abstract": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
+            "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "中国siRNA生物科技大额授权",
+          "title_cn": "中瑞 siRNA 生物技术公司六天内签下 87 亿美元生物美元合作",
+          "one_liner": "一家中瑞 siRNA 生物技术公司六天内签下两项大型药企合作，潜在总额达 87 亿美元。",
+          "key_findings": [
+            "六天内达成两项与大型药企的广泛合作",
+            "合作潜在总价值最高达 87 亿美元（biobucks）",
+            "公司规模相对较小，属中瑞背景 siRNA 生物技术企业"
+          ],
+          "why_it_matters": "siRNA 是合成生物学与核酸药物的重要方向；小公司短期获大额合作，可作中国核酸疗法出海与 BD 交易模式的观察样本。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:86933166049996d5",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+            "abstract": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market",
+            "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "诺和诺德新减肥药获美批准",
+          "title_cn": "STAT+ Pharmalittle：诺和诺德新一代减肥口服药获美国批准",
+          "one_liner": "诺和诺德新一代减肥口服药获美国批准，有望重夺肥胖市场地位。",
+          "key_findings": [
+            "诺和诺德新一代减肥疗法获美国监管批准",
+            "该药为口服剂型，用于减重治疗",
+            "被视为诺和诺德在肥胖市场重振地位的机会"
+          ],
+          "why_it_matters": "口服减重药获批意味着肥胖治疗从注射向口服迁移，对多肽药物递送、口服制剂与代谢疾病管线布局有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:4c4e9e37dbd3d13c",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+            "abstract": "The FDA wants to scrap some paperwork requirements and add new quality management rules for clinical trial sponsors, according to a proposed policy change released Friday. The major overhaul of clinical trial regulations would be ...",
+            "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "FDA简化临床试验监管",
+          "title_cn": "FDA拟精简临床试验文书要求并新增质量管理规则",
+          "one_liner": "FDA发布拟议政策，拟取消部分临床试验文书要求，并为申办方新增质量管理规则。",
+          "key_findings": [
+            "FDA拟废除部分临床试验文书要求，减轻申办方负担",
+            "拟新增质量管理规则，适用于临床试验申办方",
+            "属临床试验监管的重大改革，目前为拟议阶段"
+          ],
+          "why_it_matters": "临床试验合规成本与流程直接影响新药研发节奏；对从事细胞与基因治疗等临床转化的研究者，需关注质量管理新规对试验设计与申报的影响。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:9ccad28c6bcc5352",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+            "abstract": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+            "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 66,
+          "score_reason": "FDA加速试验新规与试点",
+          "title_cn": "FDA拟出台新规加速临床试验，并公布试点项目参与企业名单",
+          "one_liner": "FDA周五提出加速临床试验的新规草案，并公布9家参与相关试点项目的企业。",
+          "key_findings": [
+            "FDA发布拟议规则，旨在加快临床试验进程",
+            "同时公布9家参与相关试点项目的企业名单",
+            "具体规则细节与试点企业名称原文未披露"
+          ],
+          "why_it_matters": "临床试验提速直接影响新药与细胞基因治疗产品的开发周期，对合成生物学背景的研发与转化团队评估在美申报路径有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:e7e15c4828f5fbc4",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+            "abstract": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday. The ...",
+            "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "FDA质疑试验提前终止偏倚",
+          "title_cn": "Praxis因疗效提前终止试验，FDA质疑该决定易受偏倚影响",
+          "one_liner": "Praxis因疗效提前终止试验，FDA指出建议终止的观察组多为公司员工，存在偏倚风险。",
+          "key_findings": [
+            "FDA在周五公开的信函中指出，建议提前终止试验的观察组主要由公司员工组成。",
+            "该试验因药物疗效显著而提前终止，但FDA认为这一决定易受偏倚影响。",
+            "事件涉及Praxis Precision Medicines的试验药物，具体适应症与数据未在摘要中披露。"
+          ],
+          "why_it_matters": "对做临床转化与试验设计的合成生物学研究者，这是提前终止试验的偏倚风险案例，提示疗效判定与独立数据监查的重要性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:a1e68bb75b031d85",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+            "abstract": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
+            "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 60,
+          "score_reason": "AI用于IND申报案例",
+          "title_cn": "Enveda CEO谈与Anthropic合作：用AI辅助撰写IND申报材料",
+          "one_liner": "Enveda公开承认借助AI（与Anthropic合作）撰写FDA临床试验申请（IND）的关键部分。",
+          "key_findings": [
+            "生物技术公司罕见公开承认在IND申报中使用了AI",
+            "与Anthropic合作，AI用于撰写监管提交的关键部分",
+            "IND是启动临床试验所必需的FDA监管申报"
+          ],
+          "why_it_matters": "AI进入监管申报环节，对合成生物学与生物医药研发的合规、数据可信度及申报效率有直接参考价值，值得关注其落地方式与监管态度。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c5ca410d90193035",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+            "abstract": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ...",
+            "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "德国药价改革利好药企",
+          "title_cn": "德国拟调整药品定价与报销机制，以提升对药企的吸引力",
+          "one_liner": "德国政府拟改革药品定价与报销方式，回应药企游说，意在让本国市场更具吸引力。",
+          "key_findings": [
+            "德国政府公布药品支付方式调整方案，拟向药企提供报销支持",
+            "此举回应药企长期游说，被视为药企的潜在利好",
+            "具体报销规则与实施细节尚未在摘要中披露"
+          ],
+          "why_it_matters": "德国是欧洲最大药品市场之一，定价与报销规则直接影响创新药准入与商业化回报，对关注欧洲市场准入的合成生物学与生物药研发团队有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:8b09e7277804a394",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+            "abstract": "Well, well, well. It’s that time of the year, when we drop the mask and tell you what we really think. It’s been a great year for biotech by many measures. Markets are mostly thriving ...",
+            "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "年度生物科技盘点",
+          "title_cn": "Endpoints 2026 生物科技年度赢家与输家榜单",
+          "one_liner": "Endpoints 发布 2026 年度生物科技赢家与输家榜单，称行业整体表现强劲。",
+          "key_findings": [
+            "年度盘点榜单，评选生物科技领域表现最佳与最差的公司",
+            "原文称 2026 年生物科技整体表现良好，市场多数繁荣",
+            "摘要未披露具体公司名单与评选标准"
+          ],
+          "why_it_matters": "可快速把握 2026 年生物科技行业格局与资本风向，辅助判断赛道热度与潜在合作或融资对象。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:118c586fb4a82a95",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "çè²æ¯ææ¿ç­âä¸æ°âï¼åå¨©éçå ¨é¢çº³å ¥å»ä¿",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ çè²æ¯ææ¿ç­âä¸æ°âï¼åå¨©éçå ¨é¢çº³å ¥å»ä¿ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->çè²æ¯ææ¿ç­âä¸æ°âï¼åå¨©éçå ¨é¢çº³å ¥å»ä¿end--> æ¥æï¼2026-12-18 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->è¿å¹´æ¥ï¼çè²åå¥½æ¿ç­æ¥è¿ä¸æ°ï¼ä¸ä»½å ³äºâåå¨©éçâçº³å ¥å»ä¿çå¥½æ¶æ¯ï¼ç»ä¼å¤åå¦å¦åä¸äºâå®å¿ä¸¸âãåå¨©éçï¼ä¹å°±æ¯å¤§å®¶å¸¸è¯´çâæ çåå¨©âï¼æ¯äº§ç§èéåå»ççè´´å¿ä¸¾æªãå®è½ææèç¼äº§ç¨ç¼çï¼è®©äº§å¦å¨ç¸å¯¹æ¾æ¾ãä»å®¹çç¶æä¸è¿æ¥å®å®éçï¼ä¹è½åè½»å ç¼çææé¡ºäº§å¸¦æ¥çå¿çååï¼è®©åå¨©ä½éªæ´ææ¸©åº¦ãæ´å ·å®å ¨æã2026å¹´8æ1æ¥èµ·ï¼éçéæµ·å°âåå¨©éçâå»çæå¡é¡¹ç®çº",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/18/art_14_23691.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "生育支持纳入医保，支付政策有变化",
+          "title_cn": "生育支持政策“上新”：分娩镇痛全面纳入医保",
+          "one_liner": "国家医保局宣布分娩镇痛全面纳入医保，2026年8月1日起实施。",
+          "key_findings": [
+            "分娩镇痛（无痛分娩）医疗服务项目全面纳入医保支付范围",
+            "2026年8月1日起实施，青海等地已先行落地",
+            "属生育友好政策，减轻产妇分娩疼痛与心理压力"
+          ],
+          "why_it_matters": "对合成生物学背景研究者而言，该政策本身与研发关联有限，但反映生育支持与医疗支付政策走向，可作行业政策背景了解。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:5c6fc676390bb5e9",
+            "source": "rss",
+            "source_label": "Google DeepMind Blog",
+            "tier": "official",
+            "title": "Introducing Gemini Helium",
+            "abstract": "",
+            "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+            "journal": "Google DeepMind Blog",
+            "authors": "",
+            "published": "2026-12-08",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "Gemini新模型发布，必知",
+          "title_cn": "Google DeepMind 发布 Gemini Helium",
+          "one_liner": "Google DeepMind 推出名为 Gemini Helium 的新产品，摘要未披露具体内容。",
+          "key_findings": [
+            "DeepMind 官方博客发布 Gemini Helium 介绍",
+            "原文未提供技术细节、性能数据或发布时间表",
+            "产品定位与能力范围尚不明确"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该发布与湿实验、基因设计暂无直接关联；若后续披露蛋白质或分子建模能力，可再评估其与设计-构建-测试流程的结合价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:d9d73cc88c1dc15e",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+            "abstract": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+            "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "Gemini Helium正式发布",
+          "title_cn": "Gemini Helium 今日上线，取代发布仅一个月的 Gemini 4 Hydrogen",
+          "one_liner": "Gemini Helium 今日发布，取代仅上线一个月的 Gemini 4 Hydrogen，以更少 token 实现更强性能。",
+          "key_findings": [
+            "Gemini Helium 今日可用，直接替代一个月前发布的 Gemini 4 Hydrogen。",
+            "官方称 Helium 性能优于 Hydrogen，且消耗 token 更少。",
+            "模型迭代周期压缩至约一个月，版本更替明显加快。"
+          ],
+          "why_it_matters": "更少 token 意味着同等任务成本更低，对合成生物学中序列设计、文献挖掘与实验方案生成的 API 调用成本有直接影响，值得评估切换。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:e451cf9264914a20",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "abstract": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 85,
+          "score_reason": "全双工视频模型重大发布",
+          "title_cn": "OpenAI 发布 GPT-Live-1.2：ChatGPT 与 API 支持全双工视频",
+          "one_liner": "OpenAI 推出 GPT-Live-1.2，ChatGPT 与 API 新增全双工视频，可边看边听边实时回应。",
+          "key_findings": [
+            "GPT-Live-1.2 将全双工视频能力引入 ChatGPT 与 OpenAI API。",
+            "模型可在用户共享画面时同步聆听并实时回应，实现双向交互。",
+            "该能力面向对话式实时多模态场景，而非离线批处理。"
+          ],
+          "why_it_matters": "全双工视频让模型能实时观察实验操作与设备状态，对合成生物学中的自动化实验监控、远程指导与多模态数据采集有潜在价值，值得关注其 API 可用性与延迟表现。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:a196383d758c8149",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "From better models to faster inference with Etched",
+            "abstract": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+            "url": "https://openai.com/index/faster-inference-with-etched",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 80,
+          "score_reason": "Etched芯片推理优化，芯片链",
+          "title_cn": "OpenAI 模型在 Etched 芯片上实现更快推理",
+          "one_liner": "OpenAI 模型在 Etched 芯片上加速推理，28 小时完成 Kimi-K3 kernel 优化，达预估性能上限 97%。",
+          "key_findings": [
+            "OpenAI 模型在 Etched 芯片上实现推理加速",
+            "28 小时内构建并优化 Kimi-K3 kernel",
+            "达到预估性能上限的 97%"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，AI 推理加速可降低蛋白设计、序列生成等模型的算力成本与延迟，值得关注其是否影响本地或云端建模效率。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:eb26097c61131d9d",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "abstract": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "AI科研代理监督机制，相关",
+          "title_cn": "保持人在回路：衡量人类对智能体介导 AI 研究的监督",
+          "one_liner": "OpenAI 量化 AI 研究智能体 Codex 的实验设计决策，并统计研究者识别这些决策的比例。",
+          "key_findings": [
+            "OpenAI 提出衡量人类对 AI 研究智能体监督程度的方法",
+            "追踪 Codex 在设计实验时做出的决策",
+            "统计研究者能识别这些决策的频率"
+          ],
+          "why_it_matters": "合成生物学研发正引入 AI 智能体辅助实验设计，该监督度量框架可帮助判断自动化决策的可解释性与人工把关强度。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:6bf880564f5637c8",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+            "abstract": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+            "url": "https://openai.com/business/customer-stories/qodo",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "GPT新版本代码评审性能",
+          "title_cn": "Qodo 借助 GPT-5.6 将代码审查提速 1.5 倍、token 消耗减半",
+          "one_liner": "Qodo 用 GPT-5.6 做代码审查，速度提升 1.5 倍、token 用量减少 50%。",
+          "key_findings": [
+            "GPT-5.6 相比 GPT-5.5 加快代码审查并降低 token 消耗。",
+            "GPT-6 使用户实际采纳的缺陷发现占比提升 20%。",
+            "数据来自 OpenAI News，反映模型迭代对代码审查效率的直接影响。"
+          ],
+          "why_it_matters": "合成生物学研发高度依赖代码与流程脚本，审查提速与降本可缩短湿实验前的验证周期，也提示可评估将此类模型接入自建生物信息流水线。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:f001ab0ca8b9d539",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How we built Intelligent UI in ChatGPT",
+            "abstract": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "ChatGPT界面工程细节，常规",
+          "title_cn": "OpenAI 如何构建 ChatGPT 的 Intelligent UI",
+          "one_liner": "OpenAI 披露 Intelligent UI 架构：新响应格式、服务端编译器、客户端运行时与平台原生渲染器。",
+          "key_findings": [
+            "采用新的响应格式，由服务端编译器生成、客户端运行时解析",
+            "通过平台原生渲染器呈现界面，而非通用网页渲染",
+            "属于 ChatGPT 产品工程架构披露，未涉及模型能力或生物领域应用"
+          ],
+          "why_it_matters": "与合成生物学研发无直接关联，但可了解 LLM 输出结构化 UI 的工程范式，对设计实验数据交互界面有参考价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:dd27faa0cd4b8ab1",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+            "abstract": "During recycling, the carbon dioxide gets captured into a mineral.",
+            "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "CO2制塑料，合成生物弱相关",
+          "title_cn": "化学家将空气中的二氧化碳转化为可回收塑料",
+          "one_liner": "化学家实现从空气中捕集二氧化碳并转化为可回收塑料，回收时二氧化碳被固定为矿物。",
+          "key_findings": [
+            "以空气中的二氧化碳为原料合成塑料，属碳捕集利用路线。",
+            "该塑料可回收，回收过程中二氧化碳被捕获进矿物。",
+            "摘要未披露催化剂、产率或成本等具体数据。"
+          ],
+          "why_it_matters": "碳捕集与可回收材料结合，对合成生物学中的生物基塑料、CO2 固定与循环经济路线有参考价值，可关注其化学路线与生物路线的互补性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:b7d2f28eb24a0ed8",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+            "abstract": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+            "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 40,
+          "score_reason": "财富公司案例，弱相关",
+          "title_cn": "小型财富管理公司如何用 ChatGPT、Codex 与 dots 落地 AI",
+          "one_liner": "Abundance Wealth Counselors 用 AI 自动化文书、自建工具并提前发现问题。",
+          "key_findings": [
+            "用 ChatGPT、Codex 与 dots 自动化文书处理流程",
+            "借助 AI 构建定制化内部工具",
+            "在问题演变为风险前提前识别并拦截"
+          ],
+          "why_it_matters": "这是 OpenAI 官方发布的 AI 落地案例，展示小团队用通用模型与代码工具自建自动化；对合成生物学团队搭建实验记录、合规文书与内部工具链有参考价值，但非生物领域直接技术进展。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:ec98f1bb126a62e8",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Market beyond your means",
+            "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+            "url": "https://openai.com/index/market-beyond-your-means",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-18",
+            "doi": null
+          },
+          "score": 35,
+          "score_reason": "营销插件，弱相关",
+          "title_cn": "OpenAI 推出 Marketing 插件：用 ChatGPT 生成营销素材",
+          "one_liner": "OpenAI 发布 Marketing 插件，可将客户调研转化为营销简报、品牌邮件、广告与视频。",
+          "key_findings": [
+            "Marketing 插件面向营销场景，输入客户调研即可产出 campaign brief。",
+            "支持生成符合品牌调性的邮件、广告文案与视频素材。",
+            "由 OpenAI News 发布，属 ChatGPT 插件生态的新增能力。"
+          ],
+          "why_it_matters": "合成生物学团队常需快速产出融资材料、BD 邮件与产品宣传内容，此类工具可降低营销素材制作成本，但需评估品牌一致性与数据合规。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
