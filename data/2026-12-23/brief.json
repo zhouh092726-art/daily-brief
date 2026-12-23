@@ -1,0 +1,1062 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:59:04.833274+08:00",
+  "fetched_ids": [
+    "pubmed:43214676",
+    "pubmed:43225110",
+    "pubmed:43217387",
+    "pubmed:43217366",
+    "pubmed:43216233",
+    "pubmed:43225299",
+    "pubmed:43215361",
+    "pubmed:43219884",
+    "pubmed:43227088",
+    "pubmed:43226844",
+    "pubmed:43226196",
+    "pubmed:43226023",
+    "pubmed:43226011",
+    "pubmed:43214617",
+    "pubmed:43224913",
+    "pubmed:43224051",
+    "pubmed:43223871",
+    "pubmed:43223765",
+    "pubmed:43223664",
+    "pubmed:43223516",
+    "pubmed:43223445",
+    "pubmed:43223344",
+    "pubmed:43222916",
+    "pubmed:43222641",
+    "pubmed:43222422",
+    "pubmed:43222292",
+    "pubmed:43221928",
+    "pubmed:43221915",
+    "pubmed:43221509",
+    "pubmed:43225452",
+    "pubmed:43218798",
+    "pubmed:43217972",
+    "pubmed:43217968",
+    "pubmed:43217780",
+    "pubmed:43217759",
+    "pubmed:43222833",
+    "pubmed:43216131",
+    "pubmed:43216128",
+    "pubmed:43215237",
+    "pubmed:43213237",
+    "pubmed:43212337",
+    "pubmed:43214486",
+    "pubmed:43216571",
+    "pubmed:43225293",
+    "pubmed:43225146",
+    "pubmed:43214147",
+    "pubmed:43213993",
+    "pubmed:43213850",
+    "pubmed:43226700",
+    "pubmed:43225550",
+    "pubmed:43219904",
+    "pubmed:43217808",
+    "pubmed:43225391",
+    "pubmed:43214634",
+    "pubmed:43225495",
+    "pubmed:43224333",
+    "pubmed:43224446",
+    "pubmed:43224410",
+    "pubmed:43218454",
+    "pubmed:43224393",
+    "pubmed:43224001",
+    "pubmed:43224475",
+    "pubmed:43224491",
+    "rss:45e4a991007e2e84",
+    "rss:c1c2afb21a069936",
+    "rss:58ff7a5dd5f819ef",
+    "rss:8ff816f878de6144",
+    "rss:41f8e18ceafb8f16",
+    "rss:9ecfd3d9f363d3b3",
+    "rss:a340b8a82b0f6cf0",
+    "rss:1fbdc7ff97c930c8",
+    "rss:6a0a1b4d10dfd5ce",
+    "rss:662eb479c857209a",
+    "rss:b191a9bfedc3caae",
+    "rss:f6af08ab41cc1966",
+    "rss:076634610e52936f",
+    "rss:dcd7d103896d730a",
+    "rss:12d55cc75df6134c",
+    "rss:066ae8444f1f5cfe",
+    "rss:51651aaa79025664",
+    "rss:60c878ee5fb73e31",
+    "rss:b65be22e607ceeaa",
+    "rss:eac95cac9542d739",
+    "rss:6aefd0ffe1cebe47",
+    "rss:7e5b465a607841ab",
+    "rss:0342ddd7c79bd6b3",
+    "rss:ffccfe3fa2728532",
+    "rss:23c0f9c0b24191b3",
+    "rss:0bbb7ebee398c3e8",
+    "rss:02dfab6cd5fe09e1",
+    "rss:52e6b72b9b0310c5",
+    "rss:8f70c2bec18e9cfb",
+    "ema:eed1f62ed2f30415",
+    "ema:0be6b337de6d4d53",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "pbc:f02bbef697956cd6",
+    "pbc:2e772b6f9168239e",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "pbc:38686851caa81df1",
+    "pbc:348b20edafacd721",
+    "pbc:ecf5e6a77bc79c68",
+    "pbc:6b41383a1ea67176",
+    "pbc:27c80f1f21747e5f",
+    "pbc:8d3dd27634e775f2",
+    "pbc:c0f41b43e30dae80",
+    "pbc:e525411b92a22d81",
+    "pbc:5f359fed8c2eb174",
+    "nhsa:ac3dd76729ade1e3",
+    "nhsa:56890f32d2b2546c",
+    "nhsa:e2831ba6dcb133fe",
+    "nhsa:745f1206488aa1e5",
+    "nhsa:f82af2ac56d86f6c",
+    "nhsa:0b535dcb8adfae4c",
+    "nhsa:7a8566ca2ca58a09",
+    "nhsa:118c586fb4a82a95",
+    "nhsa:ff9c5abc2359596c",
+    "nhsa:0591bf9567a8c926",
+    "rss:84e64b8c45edc5d5",
+    "rss:41c378d804a40b71",
+    "rss:b1d8e2fc810ad21f",
+    "rss:6ec55bfb4cfd286e",
+    "rss:da1f23461aa4016a",
+    "rss:0b22b90d4ddf7cea",
+    "rss:868e80f65a3f59f7",
+    "rss:95749477a11e67d7",
+    "rss:eb26097c61131d9d",
+    "rss:f001ab0ca8b9d539",
+    "rss:3dfa03991d1692be",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:e0cb1f552c0da023",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:88d1589f7d60f5d4",
+    "rss:b2441904faa260f3",
+    "rss:53a606f524d969fc",
+    "rss:2e9acfcca36f7164",
+    "rss:2ef204c9b4d36a28",
+    "rss:0a451b6842241036",
+    "rss:a778bdd25b4782ce",
+    "rss:4c2c2afe9c7c6944",
+    "rss:80a2b24dc93e1305",
+    "rss:82d06e812786e16f"
+  ],
+  "stats": {
+    "fetched": 166,
+    "new_items": 59,
+    "kept": 33,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43226196",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning.",
+            "abstract": "In nature, complex multicellular structures originate from individual cells containing all essential information for differentiation, patterning, and morphogenesis. Synthetic biology enables a bottom-up approach to study these processes by engineering and combining individual modules to progressively increase the system's complexity. Here, we engineered a multi-step program mimicking cell differentiation in the model prokaryote Escherichia coli. Starting from genetically identical cells and without providing any external positional information, we generated autonomous spatial patterns of colonies on a solid surface. We first employed a toggle switch to break population homogeneity (symmetry breaking), stochastically differentiating cells into two subpopulations: senders and receivers. Next, we activated expression of a third reporter in receiver colonies located in close proximity to sender colonies via quorum sensing (QS) based communication (paracrine signalling). Finally, we mimic maturation of the newly emerged population by expressing a fourth reporter via an orthogonal, self-activating, QS signal (autocrine signalling). The diversity of spatial patterns generated by this multi-step program was accurately captured by simulations of a corresponding mathematical model. Together, these results demonstrate that multi-step differentiation programs can be engineered in unicellular bacteria to drive fully self-organized spatial pattern formation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43226196/",
+            "journal": "eLife",
+            "authors": "Boni, Siboulet, Ceracchini, et al.",
+            "published": "2026-12-22",
+            "doi": "10.7554/eLife.110624"
+          },
+          "score": 82,
+          "score_reason": "基因线路空间图案化，合成生物学核心",
+          "title_cn": "大肠杆菌中工程化多步分化程序驱动自组织空间图案形成",
+          "one_liner": "在大肠杆菌中构建多步分化程序，无需外部位置信息即可自组织形成空间图案。",
+          "key_findings": [
+            "用双稳态开关随机打破群体同质性，分化出sender与receiver两类亚群。",
+            "通过群体感应旁分泌信号，在邻近sender的receiver中激活第三报告基因。",
+            "再用正交自激活群体感应信号模拟成熟，表达第四报告基因，图案与数学模型吻合。"
+          ],
+          "why_it_matters": "为合成生物学提供自下而上构建多细胞空间结构的模块化范式，可启发工程菌群落图案化与分化逻辑设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43226700",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Optimized prime editors enable efficient targeted DNA insertion in grasses.",
+            "abstract": "Prime editing (PE) enables precise genome modification without double-strand breaks or exogenous donor DNA, but its utility in plants is constrained by declining efficiency as insertion size increases. Here, we optimized prime editor architectures for targeted insertion of DNA sequences up to 125 bp in the grasses Setaria viridis and rice (Oryza sativa). We evaluated the effects of reverse transcriptase (RT) identity and orientation and incorporation of a nonspecific DNA-binding domain, with particular emphasis on an evolved RT derived from the Schizosaccharomyces pombe Tf1 retrotransposon (evoTf1). In S. viridis protoplasts, evoTf1-based prime editors (PE6c) substantially increased the efficiency of targeted DNA insertions relative to the MMLV-based ePPEplus editor. PE6c supported targeted insertions of up to 125 bp at multiple loci, reaching 9.76% editing for a 125 bp insertion, approximately 10-fold greater than ePPEplus. In regenerated rice plants, optimized evoTf1-based editors enabled efficient installation of functional DNA sequences at endogenous loci, including a 39 bp epitope tag and 36 and 81 bp cis-regulatory elements. Editing efficiency was strongly dependent on editor architecture and target locus; PE6c achieved up to 42.3% precisely edited alleles at the OsDREB1c promoter, whereas an evoTf1-nCas9-HMG-D editor showed more consistent activity across multiple targets. Targeted insertion of a 36 bp enhancer into the OsDREB1c promoter increased transcript abundance approximately 14-fold, demonstrating the functional activity of an inserted regulatory sequence. Together, these results expand the capacity of plant PE for donor-free targeted DNA insertion and provide improved tools for engineering coding and cis-regulatory sequences in grass genomes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43226700/",
+            "journal": "Plant physiology",
+            "authors": "Myers, Kim, Misterek, et al.",
+            "published": "2026-12-01",
+            "doi": "10.1093/plphys/kiag894"
+          },
+          "score": 82,
+          "score_reason": "先导编辑植物插入效率提升10倍",
+          "title_cn": "优化先导编辑器实现禾本科植物高效靶向DNA插入",
+          "one_liner": "优化evoTf1逆转录酶的先导编辑器PE6c在狗尾草和水稻中实现最高125 bp的靶向DNA插入，效率较ePPEplus提升约10倍。",
+          "key_findings": [
+            "在狗尾草原生质体中，PE6c对125 bp插入的编辑效率达9.76%，约为ePPEplus的10倍。",
+            "水稻再生植株中成功插入39 bp表位标签及36、81 bp顺式调控元件，OsDREB1c启动子处精确编辑等位基因最高42.3%。",
+            "向OsDREB1c启动子插入36 bp增强子使转录本丰度提高约14倍，验证插入序列具功能活性。"
+          ],
+          "why_it_matters": "为禾本科作物提供无需供体DNA的精准大片段插入工具，可直接用于编码区标签与顺式调控元件工程，对合成生物学改造植物代谢与性状有实用价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43222916",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Genomic enzymology for biocatalysis: How sequence, structure, and AI are reshaping enzyme discovery.",
+            "abstract": "The gap between predicted protein sequences and experimentally characterised enzymes continues to widen, making function assignment the rate-limiting step in biocatalyst discovery. Here we review the most recent advances in genomic enzymology: the practice of turning sequences and their genome-context into testable functional hypotheses. Sequence similarity networks and genome-neighbourhood analyses remain the backbone, increasingly built upon by artificial intelligence approaches, predominantly machine learning: structure-based clustering and protein language-model embeddings. We trace this \"predict, then prove\" paradigm across chemical biology, synthetic biology, enzymology and industrial translation, highlighting previously unrealised enzymatic capabilities, new-to-nature reactivities and newly mined workhorse enzymes. Open challenges in validation, pipeline standardisation and academic-to-industrial translation point toward convergence into unified discovery platforms.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43222916/",
+            "journal": "Current opinion in chemical biology",
+            "authors": "Zallot, Patro, Oberg, et al.",
+            "published": "2026-12-21",
+            "doi": "10.1016/j.cbpa.2026.102843"
+          },
+          "score": 80,
+          "score_reason": "AI与基因组酶学，蛋白质设计相关",
+          "title_cn": "基因组酶学赋能生物催化：序列、结构与AI如何重塑酶发现",
+          "one_liner": "综述基因组酶学如何结合序列网络、结构与AI，缩小预测序列与已表征酶之间的功能注释鸿沟。",
+          "key_findings": [
+            "序列相似性网络与基因组邻域分析仍是核心骨架，用于从序列生成可检验的功能假设。",
+            "AI方法（结构聚类、蛋白语言模型嵌入）正叠加其上，推动“先预测、后验证”范式。",
+            "该范式已在化学生物学、合成生物学与工业转化中挖掘出新反应性与新型工作酶。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，这是酶挖掘与功能注释的方法论地图，可指导从序列到催化功能的发现流程设计，并提示验证与标准化瓶颈。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43223765",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Powering cell-free biomanufacturing with light.",
+            "abstract": "Cell-free biomanufacturing uses enzymes outside living cells to make useful products but requires reliable supplies of energy and reducing power. Light offers a controllable way to meet these needs. Recent advances have enabled coordinated ATP and NAD(P)H supply, more selective cofactor regeneration, and longer-lasting energy modules that support product synthesis. This review examines when these advances benefit manufacturing, focusing on matching energy supply to pathway needs and weighing product output against material and energy inputs. We compare biological, artificial, and hybrid systems and discuss their practical limitations. This perspective guides choices among light-powered energy supply, combined regeneration strategies, and pathways redesigned to require less energy.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43223765/",
+            "journal": "Trends in biotechnology",
+            "authors": "Li, Zhu",
+            "published": "2026-12-21",
+            "doi": "10.1016/j.tibtech.2026.11.023"
+          },
+          "score": 78,
+          "score_reason": "光驱动无细胞生物制造，核心方向",
+          "title_cn": "光驱动无细胞生物制造的能量供给策略",
+          "one_liner": "综述光驱动无细胞制造中ATP与NAD(P)H供给及辅因子再生的进展与权衡。",
+          "key_findings": [
+            "实现ATP与NAD(P)H协同供给，辅因子再生更具选择性",
+            "能量模块寿命延长，可支撑更长时间产物合成",
+            "比较生物、人工与杂合系统，权衡产物产出与物料能量投入"
+          ],
+          "why_it_matters": "为无细胞合成生物学提供光能供给与辅因子再生的选型框架，有助于在深圳设计低能耗、可调控的体外合成路线。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43225146",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Automated cell-free synthesis of a bacteriocin fold.",
+            "abstract": "Antimicrobial agents targeting bacterial membranes attract increasing interest as alternatives to conventional antibiotics. Amongst many, single polypeptide chain bacteriocins occupy a particular niche. These are evolutionarily conserved small proteins secreted by bacteria to outcompete other bacteria. Such proteins are ribosome-synthesized but leaderless, which means they mature to elicit folding-dependent antimicrobial effects straight after translation. Despite the potential these bacteriocins demonstrate for antimicrobial treatments their production in living cells remains ineffective. Here we probe the cell-free synthesis of an archetypal bacteriocin fold using an automated transcription-translation system. Cell-free synthesis has no a-priori constraints on protein folding allowing to evaluate the production of this type of bacteriocins against applicable metrics of identity, purity, yield, folding content and antibacterial activity-a characterization feat that remains challenging for cell-based platforms and overlooked for cell-free systems.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43225146/",
+            "journal": "Frontiers in bioengineering and biotechnology",
+            "authors": "Briones, Lewis, Hoose, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fbioe.2026.1989698"
+          },
+          "score": 76,
+          "score_reason": "自动化无细胞合成细菌素，核心方向",
+          "title_cn": "自动化无细胞合成细菌素折叠体",
+          "one_liner": "用自动化转录-翻译系统无细胞合成典型细菌素折叠体，并系统评估其身份、纯度、产量、折叠与抗菌活性。",
+          "key_findings": [
+            "采用自动化转录-翻译系统实现无细胞合成，规避活细胞表达效率低的问题。",
+            "对产物进行身份、纯度、产量、折叠含量及抗菌活性五项指标表征。",
+            "针对无前导序列、翻译后即依赖折叠发挥抗菌作用的单链细菌素。"
+          ],
+          "why_it_matters": "无细胞平台可绕开活细胞表达瓶颈，为抗菌肽类细菌素的快速合成与表征提供路径，对合成生物学中无细胞蛋白合成与抗菌分子开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43223344",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "CRISPR-based gene editing as a therapeutic strategy for cardiovascular diseases: Progress, challenges, and future directions.",
+            "abstract": "Cardiovascular disease remains the leading cause of death worldwide, and no pharmacological therapy has addressed the molecular defects underlying inherited heart diseases to date. Programmable genome editing, particularly clustered regularly interspaced short palindromic repeats (CRISPR)-Cas-derived platforms, including nuclease-mediated disruption, base editing, prime editing, transcriptional modulation, and RNA editing, has advanced from a conceptual approach to clinical application within a decade, expanding the therapeutic possibilities for hereditary cardiomyopathies, channelopathies, Duchenne muscular dystrophy-associated cardiac disease, dyslipidemia, and acquired heart failure associated with pathological signaling. Adenine base editing has been reported to correct myosin heavy chain and RBM20 variants in ventricular cardiomyocytes, thereby preventing hypertrophic and dilated cardiomyopathy in mice, whereas nuclease-based allele silencing remains effective only within a narrow window. Prime editing using optimized dual adeno-associated virus vectors can correct multiple variants in human induced pluripotent stem cell-derived cardiomyocytes. Emerging delivery platforms, including lipid nanoparticles, engineered virus-like particles, and self-assembling protein nanoparticles, enable transient editor delivery with reduced off-target and immunogenic risks from bacteria-derived machinery. Recent work targeting CaMKIIδ and PKCα phosphorylation via base editing has extended CRISPR therapeutics beyond monogenic disease into acquired heart failure. Clinically, single-dose PCSK9 base editing was shown to lower low-density lipoprotein cholesterol levels, and a personalized base-editing therapy was successfully administered to an infant within 6 months of birth. Since early in-vivo editing experience is derived largely from hepatic and neurological indications, lessons on editing thresholds, redosing, and off-target surveillance should inform cardiac trial designs. Currently, progress is less constrained by editing chemistry than by myocardial delivery, uncertain efficacy thresholds, and the absence of scalable regulatory pathways for private variants. This review discusses CRISPR-based cardiac gene therapy considering editing modality, disease context, and translational challenges.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43223344/",
+            "journal": "Journal of cardiology",
+            "authors": "Nishiyama",
+            "published": "2026-12-21",
+            "doi": "10.1016/j.jjcc.2026.12.008"
+          },
+          "score": 75,
+          "score_reason": "CRISPR碱基/先导编辑治疗综述",
+          "title_cn": "CRISPR基因编辑作为心血管疾病治疗策略：进展、挑战与未来方向",
+          "one_liner": "综述CRISPR各编辑模态在遗传性心肌病、血脂异常及获得性心衰中的进展与转化瓶颈。",
+          "key_findings": [
+            "碱基编辑可纠正心肌细胞MYH6与RBM20变异，预防小鼠肥厚型和扩张型心肌病。",
+            "优化双AAV的prime editing可纠正hiPSC来源心肌细胞多种变异；LNP、eVLP等递送降低脱靶与免疫风险。",
+            "单剂PCSK9碱基编辑降低LDL-C，个性化碱基编辑已用于婴儿；瓶颈在心肌递送与疗效阈值。"
+          ],
+          "why_it_matters": "对合成生物学与基因治疗研究者，该综述系统梳理编辑模态选择、心肌递送平台与监管路径，是评估心血管基因编辑管线与递送技术路线的实用参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43224913",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Programmable MYB Hubs: Engineering Drivers of Plant Adaptability.",
+            "abstract": "MYB transcription factors are master regulators of plant metabolism and development. Emerging evidence now redefines them as central processing hubs that integrate environmental, hormonal, and developmental signals into coherent adaptive responses. Systems-level analyses reveal their topological prominence within gene regulatory networks, while evolutionary studies show that lineage-specific expansions, particularly of the R2R3-MYB subfamily under positive selection, have furnished plants with versatile adaptation toolkits. This integrative capacity is rooted in a modular protein architecture that enables dynamic, context-dependent interactions with diverse partners, rewiring transcriptional outputs. Critically, we chart a direct path from mechanism to application by embedding the DBTL (Design-Build-Test-Learn) engineering cycle into MYB reprogramming: domain-swapped synthetic MYBs, inducible gene circuits, CRISPRa/i-mediated modulation, base editing, and AI-guided design to collectively supersede simple overexpression strategies, enabling programmable control of complex agronomic traits. By reframing MYBs as programmable cellular hubs within an iterative DBTL framework, we unveil new paradigms for developing climate-resilient and nutritionally enhanced crops, forging a direct link between molecular discovery and transformative biotechnology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43224913/",
+            "journal": "Plant communications",
+            "authors": "Xiao, Pan",
+            "published": "2026-12-21",
+            "doi": "10.1016/j.xplc.2026.102263"
+          },
+          "score": 72,
+          "score_reason": "DBTL与CRISPRa/i植物工程，方法可借鉴",
+          "title_cn": "可编程MYB枢纽：植物适应性的工程化驱动因子",
+          "one_liner": "综述提出将MYB转录因子重构为可编程细胞枢纽，并以DBTL循环实现复杂农艺性状的精准调控。",
+          "key_findings": [
+            "系统与进化分析显示MYB在调控网络中拓扑核心，R2R3-MYB亚家族受正选择扩张。",
+            "模块化蛋白结构支持情境依赖的互作与转录输出重编程。",
+            "提出结构域交换、诱导回路、CRISPRa/i、碱基编辑与AI设计替代简单过表达。"
+          ],
+          "why_it_matters": "为合成生物学改造植物代谢与抗逆性状提供可编程转录调控工具箱，契合深圳合成生物与农业生物技术方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43224051",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi.",
+            "abstract": "Genome editing is rapidly transforming biomedical research and advancing towards clinical application. Despite major advances in CRISPR-based technologies, including base editing, prime editing, and epigenome editing, successful clinical translation requires more than technological innovation. Key challenges include improving editing precision and delivery, establishing harmonized safety assessment and regulatory frameworks, developing scalable manufacturing infrastructure, and ensuring equitable patient access. Addressing these challenges requires coordinated multidisciplinary and international efforts. In this Perspective, we draw on the experience of the European Cooperation in Science and Technology (COST) Action GenE-HumDi (CA21113), a multidisciplinary network comprising more than 550 participants spanning scientific, clinical, regulatory, industrial, and patient communities. We identify the major barriers to clinical translation and propose a roadmap encompassing technological innovation, safety and regulatory harmonization, clinical implementation, equitable access and workforce development. We argue that, as the global genome editing landscape evolves, Europe's competitiveness will increasingly depend on its ability to integrate scientific expertise, shared standards, coordinated infrastructures and international collaboration into a sustainable translational ecosystem that enables the safe, effective and equitable delivery of genome editing therapies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43224051/",
+            "journal": "EMBO molecular medicine",
+            "authors": "Cavazza, Río, Mussolino, et al.",
+            "published": "2026-12-21",
+            "doi": "10.1038/s44321-026-00562-x"
+          },
+          "score": 70,
+          "score_reason": "基因编辑临床转化路线图",
+          "title_cn": "构建基因组编辑疗法的可持续转化生态：欧洲COST行动GenE-HumDi的视角",
+          "one_liner": "欧洲GenE-HumDi网络提出基因组编辑疗法临床转化的路线图，强调技术之外的安全监管、制造与公平可及。",
+          "key_findings": [
+            "基于550余名跨学科参与者经验，识别编辑精度、递送、安全评估、制造与可及性等转化障碍。",
+            "提出涵盖技术创新、安全与监管协调、临床实施、公平可及及人才培养的转化路线图。",
+            "认为欧洲竞争力取决于整合科学专长、共享标准、协调基础设施与国际合作。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该文梳理了CRISPR、碱基编辑、先导编辑等走向临床的监管与制造瓶颈，可为深圳的基因编辑转化与产业化布局提供参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43226023",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Bacterial sensing with hybrid phage systems: merging synthetic biology and nanotechnology for next-generation diagnostics.",
+            "abstract": "Antimicrobial resistance (AMR) is a growing global public health crisis which urgently needs innovations in diagnostic technologies. Conventional techniques have inherent limitations in terms of analytical sensitivity and portability in the diagnosis of drug-resistant bacteria. The specificity of phages to the host bacteria has been refined over billions of years of arms-race evolution. By endowing phages with the adjustable optical, electrical, and catalytic properties afforded by nanotechnology, hybrid phage sensing systems can achieve exceptionally high specificity and signal amplification. Tools from synthetic biology enable programmable phages to detect pathogens and deliver targeted therapies. Additionally, nanotechnology significantly lowers the detection thresholds while allowing for multiplexed, real-time analysis in complex matrices. The integration of synthetic biology and nanotechnology in hybrid phage sensing systems signifies a major advancement in the battle against AMR, providing scalable and portable diagnostics that render precision healthcare accessible on a global scale. Despite their promise, challenges, including phage-bacterial coevolutionary resistance, persist. This review explores the transformative potential of hybrid phage systems, bioengineered phages empowered with nanotechnology, as next-generation solutions for bacterial sensing, and discusses future directions.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43226023/",
+            "journal": "Chemical Society reviews",
+            "authors": "Nie, Grelet, Qimron, et al.",
+            "published": "2026-12-22",
+            "doi": "10.1039/d6cs01335j"
+          },
+          "score": 68,
+          "score_reason": "合成生物学噬菌体诊断，有参考价值",
+          "title_cn": "杂合噬菌体传感系统：合成生物学与纳米技术融合的下一代细菌诊断",
+          "one_liner": "综述提出将合成生物学改造的噬菌体与纳米技术结合，构建高特异性、可便携的耐药菌诊断系统。",
+          "key_findings": [
+            "噬菌体经亿万年共进化获得宿主特异性，可精准识别目标细菌。",
+            "纳米技术赋予噬菌体可调光学、电学与催化性能，实现信号放大并降低检测阈值。",
+            "合成生物学使噬菌体可编程，兼顾病原检测与靶向治疗，但噬菌体-细菌共进化耐药仍是挑战。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该方向将噬菌体工程与纳米传感结合，契合深圳在体外诊断与耐药菌快检的产业需求，可作为可编程生物传感的新切入点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43225550",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering probiotics for inflammatory bowel disease: design principles and translational challenges.",
+            "abstract": "Inflammatory bowel disease (IBD) remains difficult to control. Current therapies do not provide durable disease control for all patients, and some are associated with systemic adverse effects. Synthetic biology offers a route to convert probiotics into programmable living therapeutics that sense local disease signals and release therapeutic molecules in situ. Yet translating these systems into reliable clinical interventions remains a major challenge. Drawing on recent literature, this Review examines how chassis, sensing, and effector modules are integrated, and argues that in vivo performance depends largely on how well these modules function in concert. Advances in CRISPR-based editing and cell-surface engineering are expanding the genetic tractability of chassis strains and enabling new strategies for host interaction and safety assessment, with Escherichia coli Nissle 1917 (EcN) among the most extensively characterized. Studies have explored circuits that sense inflammatory cues and strategies for tuning promoter strength, activation thresholds, and feedback. These approaches may help tailor therapeutic output, although their performance depends on the specific construct and context. Individual effector modules targeting mucosal barrier repair, immune responses, oxidative stress, or the gut microbiota have been investigated, primarily in preclinical studies. Integrating multiple outputs into a single strain remains an emerging research direction. However, sustained in vivo efficacy remains limited by genetic instability, metabolic burden, variable intestinal environments, and uncertain gut persistence. This Review identifies the predictable, contained, and durable operation of engineered strains in patients as a central unmet need. By establishing a design-to-translation framework, we provide a basis for comparing engineered strains and prioritizing dynamic circuits, multi-strain consortia, and artificial intelligence-assisted design.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43225550/",
+            "journal": "Frontiers in microbiology",
+            "authors": "Huang, Liu, Wu, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fmicb.2026.2016935"
+          },
+          "score": 68,
+          "score_reason": "工程益生菌活体疗法综述",
+          "title_cn": "工程化益生菌治疗炎症性肠病：设计原则与转化挑战",
+          "one_liner": "综述提出工程益生菌治疗IBD的设计-转化框架，指出体内可预测、可控、持久运行是核心未满足需求。",
+          "key_findings": [
+            "整合底盘、传感与效应模块，体内性能取决于模块协同而非单一元件。",
+            "CRISPR编辑与细胞表面工程提升底盘可编辑性，EcN为最充分表征的底盘。",
+            "遗传不稳定、代谢负担、肠道环境多变与定植不确定限制体内持久疗效。"
+          ],
+          "why_it_matters": "对合成生物学研究者，该综述梳理了活体治疗从回路设计到临床转化的关键瓶颈，可作为工程菌项目立项与优先级判断的参考框架。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43223871",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Agrochemical-responsive gene expression control systems for modulating plant development and metabolism.",
+            "abstract": "Chemically inducible gene expression systems enable temporal regulation of plant traits but are often limited by costly, agriculturally impractical inducers and inflexible architectures. We developed methoxyfenozide (MF)-responsive Cas9-based synthetic transcription factor (SynTF) and Cre recombinase control systems to enable programmable agrochemical induced regulation of endogenous genes and transgenes. Cas9- and Cre-based circuits fused to the ecdysone receptor (EcR) were engineered and characterized in transient Nicotiana benthamiana assays and stable Arabidopsis thaliana transgenic lines. We evaluated the effects of engineering nuclear trafficking dynamics and tested inducible regulation of reporter genes, metabolic pathways, and development. Both control systems enabled MF-dependent reporter gene activation in transient assays and in stable lines via systemic whole-plant induction following root application of MF. Engineering nuclear trafficking improved Cre-based circuit performance by modulating leakiness and dynamic range. The Cas9-based control system enabled regulation of multigene metabolic and developmental pathways, demonstrating programmable temporal control of complex traits. These results establish design considerations for agrochemical-inducible genetic control systems and demonstrate that agriculturally compatible inducers can provide flexible, temporal regulation of plant metabolism and development, creating a versatile platform for engineering complex plant traits.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43223871/",
+            "journal": "The New phytologist",
+            "authors": "Bull, Farina, Sutton, et al.",
+            "published": "2026-12-21",
+            "doi": "10.1111/nph.71856"
+          },
+          "score": 65,
+          "score_reason": "化学诱导基因线路，合成生物学相关",
+          "title_cn": "农用化学品响应型基因表达控制系统用于调控植物发育与代谢",
+          "one_liner": "开发甲氧虫酰肼响应型Cas9与Cre基因开关，可经根部施用实现整株诱导，调控植物代谢与发育。",
+          "key_findings": [
+            "将EcR融合Cas9或Cre构建SynTF与重组酶回路，在烟草瞬时及拟南芥稳定株中验证。",
+            "根部施用MF可全身诱导报告基因，工程化核转运可降低泄漏并扩大动态范围。",
+            "Cas9系统可同时调控多基因代谢与发育通路，实现复杂性状的时序控制。"
+          ],
+          "why_it_matters": "以农用杀虫剂MF替代昂贵诱导剂，为植物合成生物学提供可田间施用、可编程的时序调控平台，适合代谢通路与性状工程。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43226844",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cellular therapies for ARDS: promising strategies to address translational challenges.",
+            "abstract": "In preclinical studies of acute respiratory distress syndrome (ARDS), allogenic mesenchymal stromal cells (MSCs) exert a broad range of potentially beneficial immunomodulatory effects, reducing excessive inflammation, decreasing lung oedema, exerting antimicrobial effects, and promoting lung injury resolution and repair. Despite these promising immunomodulatory and reparative mechanisms of action, clinical trials to date have not demonstrated consistent benefit for MSCs in patients with ARDS. Specific translational challenges exist regarding clinical testing of MSC therapies that need to be overcome prior to definitive trials to determine whether MSC therapies exert benefit-or not-for patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS. We focus on emerging cell-free approaches to circumvent the limitations of whole-cell therapies such as extracellular vesicles, engineered nanocarriers, and programmable 'living' therapeutics, and consider how precision medicine frameworks could optimise patient selection to maximise therapeutic response to better realise the clinical potential of MSC-based interventions in patients with ARDS. Cell-based therapies, particularly mesenchymal stromal cells (MSCs), demonstrate promising immunomodulatory and reparative mechanisms of action but have not shown consistent benefit in patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43226844/",
+            "journal": "Intensive care medicine",
+            "authors": "Salve, Warren, Rezoagli, et al.",
+            "published": "2026-12-22",
+            "doi": "10.1007/s00134-026-08657-2"
+          },
+          "score": 60,
+          "score_reason": "无细胞疗法与工程化活体治疗",
+          "title_cn": "ARDS的细胞疗法：应对转化挑战的有前景策略",
+          "one_liner": "综述指出MSC治疗ARDS临床获益不一致，提出无细胞疗法与精准医学框架以突破转化瓶颈。",
+          "key_findings": [
+            "MSC在临床前可抗炎、减轻肺水肿、抗菌并促进肺修复，但临床试验未显示一致获益。",
+            "提出细胞外囊泡、工程化纳米载体和可编程“活体”疗法等无细胞策略以规避全细胞疗法局限。",
+            "建议用精准医学框架优化患者选择，以最大化MSC类干预的治疗反应。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，工程化纳米载体与可编程活体疗法是可直接切入的工程化方向，且ARDS转化瓶颈提示需结合精准医学设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43226011",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Catalytic Oxidation of Linear Alkanes to Alcohols Using O2 by an Iron Porphyrin Bearing Both \"Push\" and \"Pull\" Effects.",
+            "abstract": "Oxidation of primary C-H bonds is a veritable challenge, and their oxidation to primary alcohols, achieved by molecular O2, is a long-term goal of the chemistry community, as it allows functionalization of hydrocarbons obtained from natural gas, providing access to cheap starting materials for organic synthesis. Analogs of Cytochrome P450 obtained via directed evolution have shown promising monooxygenation activity toward primary C-H bonds. However, artificial analogs have met with limited success. Previous attempts to generate high-valent oxidants via reductive activation of O2 using iron porphyrins with thiolate axial ligands did not result in monooxygenation of primary C-H bonds. Reductive activation of O2 using thiolate-bound iron porphyrins on self-assembled monolayers on Au electrodes has emerged as a new promising strategy in artificial monooxygenation. However, to date, oxidation of primary C-H bonds has not been reported. Using an iron porphyrin that includes both \"push\" and \"pull\" effects allows monooxygenation of primary C-H bonds of unfunctionalized alkanes to their corresponding primary alcohols with >104 turnover numbers. Electronic structure calculations indicate that the combination of both \"push\" and \"pull\" effects allows access to very strong high-valent oxidants, which can hydroxylate primary C-H bonds of long-chain alkanes at room temperature. The \"push\" effect of the axial thiolate ligand enhances the pKa, while the \"pull\" effect exerted by a distal protonated amine group increases the E0 of these oxidants, resulting in oxidants that can monooxygenate C-H bonds having BDFE > 100 kcal mol-1.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43226011/",
+            "journal": "Journal of the American Chemical Society",
+            "authors": "Sengupta, Roy, Samanta, et al.",
+            "published": "2026-12-22",
+            "doi": "10.1021/jacs.6c19427"
+          },
+          "score": 58,
+          "score_reason": "定向进化酶催化，相关但偏化学",
+          "title_cn": "兼具“推”与“拉”效应的铁卟啉催化O2氧化直链烷烃制伯醇",
+          "one_liner": "兼具推拉效应的铁卟啉以O2将未官能化烷烃伯C-H键单加氧为伯醇，TON>10^4。",
+          "key_findings": [
+            "轴向硫醇配体“推”效应提高pKa，远端质子化胺“拉”效应提高E0，获得强高价氧化剂。",
+            "室温下可羟基化BDFE>100 kcal/mol的伯C-H键，实现长链烷烃伯醇化。",
+            "电子结构计算揭示推拉协同机制，突破人工卟啉单加氧伯C-H键的瓶颈。"
+          ],
+          "why_it_matters": "为合成生物学中酶催化C-H活化提供人工仿生催化剂设计思路，可用于天然气烷烃高值化与生物制造原料转化。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43225110",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Dual-signal in situ programming of CD14+ monocytes enables rapid endothelialization and vascular regeneration.",
+            "abstract": "Coronary artery disease creates a major need for effective small-diameter vascular grafts, yet long-term performance remains limited by inadequate and unstable endothelialization. Building on prior cell-free graft studies showing that circulating monocytes can contribute to endothelialization, we developed a functionally graded coaxial fiber platform to test an adhesion-instruction design for in situ vascular regeneration. Four scaffold types were engineered: inert scaffold (IS, poly(ε-caprolactone)/PCL only), amniotic membrane-functionalized scaffold (AP, PCL core + dAM/PCL shell; in vitro only), permissive scaffold (PS, PCL core + dAM/PCL/heparin shell), and instructive scaffold (InS, PCL core + dAM/PCL/heparin/VEGF shell). The design combined a slowly degrading PCL core for long-term mechanical support with a faster-degrading bioactive shell composed of dAM and PCL, which provided early adhesive and hemocompatible cues while enabling sustained VEGF presentation. In vitro, the dAM-based microenvironment supported CD14+ monocyte adhesion and endothelial-like programming, whereas integrin inhibition suppressed this process. In a rat abdominal aorta interposition model, InS grafts achieved faster endothelial coverage than IS and PS grafts and showed improved long-term lumen preservation. This early endothelialization was associated with enhanced smooth-muscle regeneration, more favorable immune remodeling, and improved vascular wall reconstruction. In vivo VEGFR2 blockade further attenuated the endothelial-like transition of recruited CD14+ cells, supporting VEGF signaling as an instructive component. Together, these findings support a scaffold-based design concept in which a functionally graded coaxial core-shell platform spatially and temporally integrates adhesive and instructive signals to promote rapid endothelialization and vascular regeneration in small-diameter vascular grafts.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43225110/",
+            "journal": "Genes & diseases",
+            "authors": "Chen, Wu, Chen, et al.",
+            "published": "2027-04-01",
+            "doi": "10.1016/j.gendis.2026.102209"
+          },
+          "score": 55,
+          "score_reason": "血管再生支架，非核心方向",
+          "title_cn": "双信号原位编程CD14+单核细胞促进小口径血管移植物快速内皮化与血管再生",
+          "one_liner": "功能梯度同轴纤维支架整合黏附与VEGF指令信号，原位编程CD14+单核细胞加速内皮化。",
+          "key_findings": [
+            "构建PCL芯/dAM-PCL-肝素-VEGF壳的同轴纤维支架，实现黏附与指令信号时空整合。",
+            "体外dAM微环境支持CD14+单核细胞黏附并内皮样编程，整合素抑制可阻断该过程。",
+            "大鼠腹主动脉模型中InS移植物内皮覆盖更快、管腔长期保持更好，VEGFR2阻断削弱单核细胞内皮样转化。"
+          ],
+          "why_it_matters": "为无细胞小口径血管移植物提供可编程支架设计思路，契合合成生物学构建功能化生物材料与再生医学方向，值得关注其信号整合策略。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43224446",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Advances in recombinant elastin for high-elasticity soft tissue engineering.",
+            "abstract": "Elastin is a vital extracellular matrix protein that plays a central role in maintaining tissue elasticity and function in the skin, blood vessels, lungs, and other connective tissues. Owing to its unique biological properties, elastin has attracted increasing attention for biomedical and regenerative applications. However, the widespread biomedical application of native elastin is severely limited by difficulties in extraction, limited availability, and potential immunogenicity. In recent years, recombinant elastin has been developed through synthetic biology. As a novel biomaterial, recombinant elastin enables tunable structures and properties through sequence design and shows distinct advantages in soft tissue engineering materials. Although previous reviews have discussed recombinant elastin and elastin-like biomaterials, an integrated analysis linking molecular design, fabrication strategies, mechanical performance, and tissue-specific regeneration in highly elastic soft tissues remains limited. This review summarizes the properties, expression systems, and purification methods of recombinant elastin. It also highlights recent advances in the fabrication of multiscale scaffolds using cross-linking, electrospinning, self-assembly, and 3D bioprinting, as well as their applications in cardiovascular tissue engineering, skin repair, and lung tissue engineering. Future research should focus on the coordinated advancement of material design, fabrication processes, and clinical translation to promote the transition of recombinant elastin from experimental materials to applicable systems for complex soft tissue repair. Overall, recombinant elastin provides a promising material basis with tunable properties and good biocompatibility for high-elasticity soft tissue regeneration, with significant potential for further clinical translation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43224446/",
+            "journal": "Journal of nanobiotechnology",
+            "authors": "Li, Shi, Wang, et al.",
+            "published": "2026-10-01",
+            "doi": "10.1186/s12951-026-05131-5"
+          },
+          "score": 55,
+          "score_reason": "重组弹性蛋白合成生物学综述",
+          "title_cn": "重组弹性蛋白在高弹性软组织工程中的研究进展",
+          "one_liner": "综述重组弹性蛋白的分子设计、表达纯化与多尺度支架制备及其在心血管、皮肤和肺组织再生中的应用。",
+          "key_findings": [
+            "重组弹性蛋白可通过序列设计调控结构与性能，克服天然弹性蛋白提取难、来源有限和免疫原性问题。",
+            "交联、静电纺丝、自组装和3D生物打印等技术可用于构建多尺度支架。",
+            "应用集中于心血管组织工程、皮肤修复和肺组织工程，临床转化仍需材料、工艺与转化协同推进。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者，该综述梳理了重组弹性蛋白从序列设计到支架制造再到组织再生的链条，可作为蛋白材料设计与生物制造方向的选题参考。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:b191a9bfedc3caae",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+            "abstract": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ...",
+            "url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 92,
+          "score_reason": "首个mRNA癌症疫苗优先审评",
+          "title_cn": "FDA 授予默沙东与 Moderna 的 mRNA 癌症疫苗优先审评，有望明年夏季获批",
+          "one_liner": "FDA 对默沙东与 Moderna 的 mRNA 癌症疫苗 intismeran autogene 给予优先审评，黑色素瘤辅助治疗拟于 2027 年 6 月 28 日前作出审批决定。",
+          "key_findings": [
+            "FDA 授予 intismeran autogene 优先审评资格，审批决定截止日为 2027 年 6 月 28 日。",
+            "适应症为黑色素瘤，申报定位为辅助治疗（adjuvant therapy）。",
+            "若获批，将成为首个 mRNA 癌症疫苗，由默沙东与 Moderna 联合开发。"
+          ],
+          "why_it_matters": "mRNA 肿瘤疫苗从概念走向监管审批的关键节点，对合成生物学背景读者而言，是观察 mRNA 递送、个体化新抗原设计与产业化路径的重要风向标。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "rss:6a0a1b4d10dfd5ce",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+            "abstract": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti. Regulators greenlit anito-cel, which will be ...",
+            "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "FDA批准新CAR-T，里程碑",
+          "title_cn": "吉利德CAR-T获FDA批准，多发性骨髓瘤市场将迎战Carvykti",
+          "one_liner": "FDA批准吉利德新CAR-T疗法anito-cel，用于多发性骨髓瘤，将挑战强生/传奇的Carvykti。",
+          "key_findings": [
+            "FDA批准吉利德anito-cel，用于多发性骨髓瘤细胞治疗",
+            "该疗法预计挑战强生与传奇生物的市场领先产品Carvykti",
+            "摘要未披露具体临床数据与适应症细节"
+          ],
+          "why_it_matters": "多发性骨髓瘤CAR-T赛道竞争加剧，对关注细胞治疗与合成生物学递送/工程化改造的读者，是评估靶点与工艺差异化的重要信号。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:23c0f9c0b24191b3",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+            "abstract": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+            "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "FDA批准Gilead骨髓瘤CAR-T",
+          "title_cn": "FDA批准吉利德多发性骨髓瘤CAR-T疗法Zenddmya",
+          "one_liner": "吉利德多发性骨髓瘤CAR-T疗法Zenddmya获FDA批准，将与另一细胞疗法正面竞争。",
+          "key_findings": [
+            "吉利德旗下CAR-T疗法Zenddmya获FDA批准，适应症为多发性骨髓瘤。",
+            "该疗法将与另一款细胞疗法形成直接竞争格局。",
+            "摘要未披露具体临床数据与疗效指标。"
+          ],
+          "why_it_matters": "多发性骨髓瘤CAR-T赛道再添获批产品，竞争加剧；对关注细胞治疗与基因工程改造的合成生物学研究者，是观察临床转化与商业化路径的窗口。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:7e5b465a607841ab",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+            "abstract": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+            "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "MNC引进中国肥胖药，值得关注",
+          "title_cn": "艾伯维从中国药企引进GLP-1/GIP双靶点肥胖药物",
+          "one_liner": "艾伯维从广东瑞诺威生物引进GLP-1/GIP双靶点肥胖候选药，跨国药企在华寻找减重资产再添一例。",
+          "key_findings": [
+            "艾伯维获得广东瑞诺威生物GLP-1/GIP双靶点药物授权",
+            "该药为肥胖/减重适应症候选药物",
+            "跨国药企赴中国寻找肥胖管线的趋势持续"
+          ],
+          "why_it_matters": "GLP-1/GIP双靶点是当前减重药竞争核心；中国创新药资产被MNC引进的路径，对合成生物学背景的研发与BD判断有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:1fbdc7ff97c930c8",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+            "abstract": "AstraZeneca and MacroGenics are ending development of their respective PD-1xCTLA-4 bispecific antibodies for cancer in a major blow to the troubled drug class. AstraZeneca said Tuesday it is dropping volrustomig based ...",
+            "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "双抗赛道重大终止信号",
+          "title_cn": "阿斯利康与MacroGenics放弃PD-1xCTLA-4双特异性抗体研发",
+          "one_liner": "阿斯利康与MacroGenics分别终止各自PD-1xCTLA-4双抗的肿瘤开发，该药物类别再受重挫。",
+          "key_findings": [
+            "阿斯利康宣布放弃volrustomig，摘要未披露具体原因",
+            "MacroGenics同步终止其PD-1xCTLA-4双抗项目",
+            "两家公司退出使该双抗类别前景进一步承压"
+          ],
+          "why_it_matters": "PD-1xCTLA-4双抗是双特异性抗体与免疫治疗的重要方向，头部药企集体退出提示疗效或安全性瓶颈，对评估双抗平台与联合免疫策略有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:662eb479c857209a",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+            "abstract": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+            "url": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "吸入RNA疗法授权，技术相关",
+          "title_cn": "阿斯利康授权引进以色列初创公司吸入式RNA疗法",
+          "one_liner": "阿斯利康以最高4.4亿美元授权引进SpliSense一款临床前吸入式RNA候选药。",
+          "key_findings": [
+            "SpliSense称已解决特定RNA疗法肺部递送的长期难题",
+            "授权标的为临床前候选药，交易总额最高4.4亿美元",
+            "适应症与具体RNA类型未在摘要中披露"
+          ],
+          "why_it_matters": "吸入式RNA递送是核酸药物突破肺部靶向的关键瓶颈；对做RNA/递送系统的合成生物学研究者，可关注其递送机制与后续临床验证。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:ffccfe3fa2728532",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+            "abstract": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+            "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 70,
+          "score_reason": "CAR-T获批及ADC暂停动态",
+          "title_cn": "STAT+ Pharmalittle：吉利德 CAR-T 获 FDA 批准，GSK 暂停 ADC 试验入组",
+          "one_liner": "FDA 批准吉利德 CAR-T 疗法用于多发性骨髓瘤；GSK 暂停 ADC 试验入组。",
+          "key_findings": [
+            "FDA 批准吉利德 CAR-T 用于多发性骨髓瘤，正值该血液肿瘤新疗法爆发期",
+            "GSK 暂停 ADC 临床试验入组，具体原因与涉及管线未在摘要中说明",
+            "Pharmalittle 为每日行业快讯汇总，另含其他未展开的药企动态"
+          ],
+          "why_it_matters": "CAR-T 与 ADC 是细胞治疗和抗体偶联两大热点赛道，获批与暂停入组分别反映监管进展与安全性信号，对合成生物学改造细胞与偶联技术方向有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:8ff816f878de6144",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+            "abstract": "Cullinan Therapeutics said on Tuesday that its T cell engager showed “encouraging” early signs of efficacy across three autoimmune diseases. But a neurological side effect curbed investors’ excitement. One patient with rheumatoid arthritis experienced Grade ...",
+            "url": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 68,
+          "score_reason": "T细胞衔接器安全性信号",
+          "title_cn": "Cullinan 自身免疫试验出现神经系统不良事件，股价大跌",
+          "one_liner": "Cullinan 的 T 细胞衔接器在三类自身免疫病中显示早期疗效，但一例类风湿关节炎患者出现神经系统不良事件，股价大跌。",
+          "key_findings": [
+            "T 细胞衔接器在三种自身免疫病中显示“令人鼓舞”的早期疗效信号",
+            "一例类风湿关节炎患者发生神经系统不良事件，具体分级未在摘要中披露",
+            "安全性信号削弱了投资者对疗效数据的热情，导致股价下跌"
+          ],
+          "why_it_matters": "T 细胞衔接器是自身免疫病领域的热门方向，其神经系统毒性风险直接影响安全性窗口与临床推进，对关注细胞疗法安全性的研究者有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:ac3dd76729ade1e3",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "å»çå»ä¿ååå¥èµ´ æ æ°å©æ°åé¢å ±ç­",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ å»çå»ä¿ååå¥èµ´ æ æ°å©æ°åé¢å ±ç­ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->å»çå»ä¿ååå¥èµ´ æ æ°å©æ°åé¢å ±ç­end--> æ¥æï¼2026-12-23 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->è¿æ¥ï¼âå»çå»ä¿ä¸ºæ°è®²å âå ¨å½ç¬¬ä¸è¯¾å¨æ¹åé¿æ²æåå¼è®²ï¼æ¥èªå½å®¶å»ä¿å±å»ä¿ä¸­å¿ãå°æ¹å»ä¿é¨é¨ãå»çæºæåé«æ ¡åä¼çè¶ 300åä»£è¡¨åå æ´»å¨ãæ¹åçåé¿æ²å¸ä¸¤çº§å»ä¿é¨é¨å¼å±ç°åºæè¯¾ï¼å´ç»æ¯æå»çæºæå å¼ºå»ä¿å·¥ä½ãä¼åå»ä¿ä¾¿æ°æå¡ç­å å®¹ï¼æ·±å ¥è§£è¯»å»ä¿æå¡åè®®èæ¬ãä¾¿æ·æ¯ä»ãéä¸­å¸¦ééè´­ãDRG3.0çæ¬åå»ä¿é±å 2.0åºç¨ç­æ åµï¼ææ¿ç­æ¡æè®²æå»é¢âå¬å¾æãæ¥å¾ä½ãç¨å¾ä¸âçæä½æå¼ãæ¹å",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/23/art_14_23730.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-23",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "医保惠民常规宣传，价值有限",
+          "title_cn": "医疗医保双向奔赴 惠民利民同题共答",
+          "one_liner": "国家医保局在长沙启动“医疗医保为民讲堂”全国第一课，解读DRG3.0、医保钱包2.0等政策。",
+          "key_findings": [
+            "全国第一课在湖南长沙开讲，超300名医保、医疗机构及高校代表参加。",
+            "围绕支持医疗机构加强医保工作、优化便民服务等内容开展现场授课。",
+            "深入解读医保服务协议范本、便捷支付、集中带量采购、DRG3.0和医保钱包2.0应用。"
+          ],
+          "why_it_matters": "DRG3.0与医保钱包2.0涉及支付与结算规则，合成生物学企业若布局诊断或治疗产品，需关注其入院与支付路径。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pbc:f02bbef697956cd6",
+            "source": "pbc",
+            "source_label": "中国人民银行",
+            "tier": "official",
+            "title": "true",
+            "abstract": "ä¸­å½äººæ°é¶è¡å®äº2026å¹´12æ25æ¥åè¡2027å¹´è´ºå²éé¶çºªå¿µå¸ä¸å¥ãå ¶ä¸­éè´¨çºªå¿µå¸1æãé¶è´¨çºªå¿µå¸1æãä¸ãçºªå¿µå¸å¾æ¡ï¼ä¸ï¼æ­£é¢å¾æ¡ãè¯¥å¥éé¶çºªå¿µå¸æ­£é¢å¾æ¡åä¸ºä¸­å½ä¼ ç»åç¥¥çº¹é¥°ç»åå¾æ¡ãï¼äºï¼èé¢å¾æ¡ã1å åå½¢éè´¨çºªå¿µå¸èé¢å¾æ¡ä¸ºãå¹¶åé¢é¢ã8å è±å½¢é¶è´¨çºªå¿µå¸èé¢å¾æ¡ä¸ºãäºãçºªå¿µå¸è§æ ¼ååè¡é1å åå½¢éè´¨çºªå¿µå¸ä¸ºæ®å¶å¸ãæè²99.9%ã8å è±å½¢é¶è´¨çºªå¿µå¸ä¸ºæ®å¶å¸ãå«çº¯é¶8å ãä¸­å½éå¸ã",
+            "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122214300568664/index.html",
+            "journal": "中国人民银行",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "标题无效，无法判断内容",
+          "title_cn": "中国人民银行发行2027年贺岁金银纪念币",
+          "one_liner": "央行将于2026年12月25日发行2027年贺岁金银纪念币一套，含金币、银币各1枚。",
+          "key_findings": [
+            "发行时间：2026年12月25日；发行主体：中国人民银行。",
+            "一套2枚：1枚圆形金质纪念币、1枚菱形银质纪念币，均为普制币。",
+            "金币成色99.9%，银币含纯银8克；正面为传统吉祥纹饰组合图案。"
+          ],
+          "why_it_matters": "该公告属央行纪念币发行事务，与合成生物学研发、监管及产业政策无直接关联，对深圳科研工作者的业务判断影响有限。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:84e64b8c45edc5d5",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+            "abstract": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 78,
+          "score_reason": "GPT-6.3新模型发布值得关注",
+          "title_cn": "OpenAI 发布面向金融服务的 ChatGPT，搭载 GPT-6.3 Astra",
+          "one_liner": "OpenAI 推出金融服务版 ChatGPT，搭载 GPT-6.3 Astra，强化金融推理与数据检索。",
+          "key_findings": [
+            "搭载 GPT-6.3 Astra，金融推理能力增强",
+            "新增公司筛选工具，金融搜索与数据范围扩大",
+            "面向金融服务场景的专用产品形态"
+          ],
+          "why_it_matters": "合成生物学研发涉及融资、估值与管线筛选，此类金融 AI 工具可辅助投融资分析与竞品调研，但与本领域技术本身关联有限。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:3dfa03991d1692be",
+            "source": "rss",
+            "source_label": "Google DeepMind Blog",
+            "tier": "official",
+            "title": "Bringing real-time security oversight to AI agents",
+            "abstract": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "journal": "Google DeepMind Blog",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 75,
+          "score_reason": "DeepMind智能体安全监督新进展",
+          "title_cn": "Google DeepMind 为 AI 智能体引入实时安全监督",
+          "one_liner": "Google DeepMind 为 AI 智能体内置安全监督智能体，并发布早期评估。",
+          "key_findings": [
+            "DeepMind 推出内置安全监督智能体，对 AI 智能体行为进行实时监控",
+            "官方发布对该监督机制的早期评估结果",
+            "聚焦 AI 智能体自主行动中的安全风险管控"
+          ],
+          "why_it_matters": "合成生物学自动化实验室与 AI 智能体结合日益紧密，实时安全监督机制可为自主实验流程的风险管控提供参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:41c378d804a40b71",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "An update on OpenAI’s approach to safety cases",
+            "abstract": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+            "url": "https://openai.com/index/openai-safety-cases-update",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 72,
+          "score_reason": "OpenAI安全框架更新有参考价值",
+          "title_cn": "OpenAI 安全案例方法更新：以对齐、遏制与监控决定训练启停",
+          "one_liner": "OpenAI 更新安全案例方法，用对齐、遏制与监控评估决定训练运行何时启动或暂停。",
+          "key_findings": [
+            "安全案例用于决定训练运行何时启动或暂停",
+            "评估聚焦对齐、遏制与监控三方面",
+            "由各团队开展评估，属方法层面的更新说明"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，这是 AI 安全治理框架的公开信号，可参考其风险评估思路，判断 AI 辅助设计与生物安全审查的衔接方式。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:b1d8e2fc810ad21f",
+            "source": "rss",
+            "source_label": "OpenAI News",
+            "tier": "official",
+            "title": "Opening an OpenAI Office in Canada",
+            "abstract": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+            "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+            "journal": "OpenAI News",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 40,
+          "score_reason": "办公室扩张与读者弱相关",
+          "title_cn": "OpenAI 在多伦多设立办公室并本地招聘",
+          "one_liner": "OpenAI 宣布在多伦多开设办公室并本地招聘，加拿大企业正用 AI 管理库存与审阅财务文件。",
+          "key_findings": [
+            "OpenAI 在多伦多设立办公室，并启动本地招聘",
+            "加拿大企业已用 AI 管理库存、审阅财务文件",
+            "该消息来自 OpenAI 官方新闻，未披露投资规模与时间表"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，这反映 AI 厂商向生命科学重镇扩张，可能带来本地算力、模型与人才资源，值得关注后续合作与招聘动向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:2e9acfcca36f7164",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+            "abstract": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+            "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 38,
+          "score_reason": "星舰运营化与读者弱相关",
+          "title_cn": "SpaceX 星舰是否终于进入“运营”状态？是，但仍有保留",
+          "one_liner": "SpaceX 宣布星舰进入运营阶段，并称是时候开始规模化，但附带若干保留条件。",
+          "key_findings": [
+            "SpaceX 称星舰“已投入运营”，并强调应开始规模化。",
+            "“运营”定位附带若干保留条件，尚非完全成熟。",
+            "消息来自 Ars Technica 报道，未披露具体任务或时间表。"
+          ],
+          "why_it_matters": "星舰规模化运营将降低重型发射成本，影响合成生物学等领域的太空实验、载荷运输与在轨制造可行性，值得关注其实际节奏。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:88d1589f7d60f5d4",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+            "abstract": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+            "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 35,
+          "score_reason": "火箭回收与读者领域无关",
+          "title_cn": "SpaceX 在得州南部滩涂夺得火箭技术“圣杯”",
+          "one_liner": "SpaceX 在得州南部滩涂实现火箭技术“圣杯”级突破，具体细节未披露。",
+          "key_findings": [
+            "报道称 SpaceX 在得州南部滩涂取得火箭技术“圣杯”级成果",
+            "“圣杯”被描述为银黑色而非金色，暗示硬件形态",
+            "摘要未披露具体技术、数据或时间节点"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该突破属航天工程范畴，与生物制造、CRISPR、mRNA 等方向无直接关联，仅作产业动态了解。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:b2441904faa260f3",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+            "abstract": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+            "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "机器人修剪树木弱相关",
+          "title_cn": "非典型帮手：直升机修枝与持链锯的铁路机器人",
+          "one_liner": "Ars Technica 对比日本双臂机器人与直升机圆锯修剪树木，探讨谁更高效。",
+          "key_findings": [
+            "日本双臂机器人可持链锯作业，用于铁路沿线树木修剪",
+            "直升机配圆锯是传统空中修枝方式，二者形成效率对比",
+            "报道聚焦两种非典型修剪方案的实际效果比较"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但可作为自动化作业与机器人替代人工的产业案例参考，了解即可。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:53a606f524d969fc",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Live-action Legend of Zelda gets first trailer",
+            "abstract": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+            "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-22",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "影视娱乐内容无关",
+          "title_cn": "真人版《塞尔达传说》电影首支预告片发布",
+          "one_liner": "真人版《塞尔达传说》电影发布首支预告片，暗示邪恶势力崛起、世界面临危机。",
+          "key_findings": [
+            "Ars Technica 报道真人版《塞尔达传说》电影首支预告片已发布。",
+            "预告片旁白称世界正在改变，大邪恶自深处升起，所知一切将失去。",
+            "原文未披露上映时间、演员阵容或制作方等细节。"
+          ],
+          "why_it_matters": "该新闻属影视娱乐领域，与合成生物学及深圳科技产业无直接关联，仅作一般资讯了解。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
