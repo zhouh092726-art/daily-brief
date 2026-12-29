@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:29:42.165673+08:00",
+  "fetched_ids": [
+    "pubmed:43248959",
+    "pubmed:43250182",
+    "pubmed:43246135",
+    "pubmed:43245044",
+    "pubmed:43244966",
+    "pubmed:43244904",
+    "pubmed:43244363",
+    "pubmed:43242326",
+    "pubmed:43243979",
+    "pubmed:43243828",
+    "pubmed:43243603",
+    "pubmed:43243260",
+    "pubmed:43243151",
+    "pubmed:43242536",
+    "pubmed:43242484",
+    "pubmed:43242047",
+    "pubmed:43241803",
+    "pubmed:43241780",
+    "pubmed:43241690",
+    "pubmed:43241475",
+    "pubmed:43241327",
+    "pubmed:43241326",
+    "pubmed:43241321",
+    "pubmed:43241320",
+    "pubmed:43241316",
+    "pubmed:43241315",
+    "pubmed:43241314",
+    "pubmed:43241311",
+    "pubmed:43241310",
+    "pubmed:43241307",
+    "pubmed:43241306",
+    "pubmed:43241305",
+    "pubmed:43241303",
+    "pubmed:43241302",
+    "pubmed:43241301",
+    "pubmed:43242986",
+    "pubmed:43242928",
+    "pubmed:43245854",
+    "pubmed:43241722",
+    "pubmed:43241399",
+    "pubmed:43249481",
+    "pubmed:43248392",
+    "pubmed:43248270",
+    "pubmed:43247901",
+    "pubmed:43247680",
+    "pubmed:43247201",
+    "pubmed:43247197",
+    "pubmed:43246890",
+    "pubmed:43246693",
+    "pubmed:43246676",
+    "pubmed:43246626",
+    "pubmed:43246586",
+    "pubmed:43246392",
+    "pubmed:43246284",
+    "pubmed:43245420",
+    "pubmed:43242648",
+    "pubmed:43248616",
+    "biorxiv:10.64898/2026.12.23.776514",
+    "biorxiv:10.1101/2025.09.11.675564",
+    "rss:56a1970c7710071e",
+    "rss:b0eb0099a604f6f1",
+    "rss:b1ffd410add3f84d",
+    "rss:8dc358a7a89f24d4",
+    "rss:45e4a991007e2e84",
+    "rss:c1c2afb21a069936",
+    "rss:58ff7a5dd5f819ef",
+    "rss:8ff816f878de6144",
+    "rss:41f8e18ceafb8f16",
+    "rss:9ecfd3d9f363d3b3",
+    "rss:a340b8a82b0f6cf0",
+    "rss:1fbdc7ff97c930c8",
+    "rss:6a0a1b4d10dfd5ce",
+    "rss:662eb479c857209a",
+    "rss:b191a9bfedc3caae",
+    "rss:f6af08ab41cc1966",
+    "rss:076634610e52936f",
+    "rss:dcd7d103896d730a",
+    "rss:12d55cc75df6134c",
+    "rss:066ae8444f1f5cfe",
+    "rss:929b0eedb43011f2",
+    "rss:926805f7dc6ba26c",
+    "rss:9cc8672332a5add1",
+    "rss:f5af381bbbac1504",
+    "rss:4a073192191fa5aa",
+    "rss:bd5e0a1c56012d06",
+    "rss:2f6b8ead40e699f6",
+    "ema:eed1f62ed2f30415",
+    "ema:0be6b337de6d4d53",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "pbc:0c86b9242e277a74",
+    "pbc:95124d147c5a9d26",
+    "pbc:98d49a881ffe105b",
+    "pbc:acb090c2b240eccc",
+    "pbc:b823dc131424bb7b",
+    "pbc:26dad83b3043ed32",
+    "pbc:ae618d6cce2e2f62",
+    "pbc:bec0ccf0dd135d47",
+    "pbc:d621895772e4a374",
+    "pbc:f02bbef697956cd6",
+    "pbc:2e772b6f9168239e",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "nhsa:5d958eaf66163163",
+    "nhsa:ff39262c8d8989e8",
+    "nhsa:095e01ecbceb3235",
+    "nhsa:79cf007b25a86f3a",
+    "nhsa:0d416c2dedeb4f54",
+    "nhsa:1981babad78f9621",
+    "nhsa:96d5aeee541ee96d",
+    "nhsa:d8e1d50d8589246a",
+    "nhsa:ac3dd76729ade1e3",
+    "nhsa:56890f32d2b2546c",
+    "rss:b8db9f7af6da9bd5",
+    "rss:77d701e99377f9e0",
+    "rss:84e64b8c45edc5d5",
+    "rss:41c378d804a40b71",
+    "rss:b1d8e2fc810ad21f",
+    "rss:6ec55bfb4cfd286e",
+    "rss:da1f23461aa4016a",
+    "rss:0b22b90d4ddf7cea",
+    "rss:868e80f65a3f59f7",
+    "rss:95749477a11e67d7",
+    "rss:437a20e94453bd68",
+    "rss:3dfa03991d1692be",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:c70cf2aba8077407",
+    "rss:d4f028b93c8f34eb",
+    "rss:7b4efa7fa5dbcb16",
+    "rss:5bbc571792715d9f",
+    "rss:04db437ce71d72f6",
+    "rss:18f558078a638df2",
+    "rss:4faffa58bd0638c7",
+    "rss:5a65c9ef309545bb",
+    "rss:c5495a9839f9ba5a",
+    "rss:e864936c7d77e044"
+  ],
+  "stats": {
+    "fetched": 160,
+    "new_items": 37,
+    "kept": 24,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43247201",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Leveraging biological sequence language models for taxonomic classification and regulatory engineering in non-model microbes.",
+            "abstract": "Non-model microbes have metabolic and physiological traits that could broaden synthetic biology. However, one of the several factors limiting their use is difficulty in resolving their taxonomy and understanding their genetic parts. Since biological language models (BioLMs) are trained on large nucleotide or protein databases, they generate representations that offer an alternative route to taxonomic and functional analysis. Here, we discuss how recent advances in BioLMs can support two goals: taxonomic classification, which informs reference organism selection, and promoter activity prediction, which is crucial for controlling gene expression. We illustrate these advances through two computational case studies. For type I methanotrophs, classification models built on BioLM-derived representations achieved mean balanced accuracies above 0.95 at the genus level. Unsupervised analyses further separated two closely related species whose average nucleotide identity lies near 95% species boundary. These results suggest that BioLMs could complement phylogenomic analysis when choosing reference species for metabolic modeling and transfer of genetic parts. For regulatory engineering, BioLM embeddings were used to build a promoter activity prediction model for Saccharomyces cerevisiae. The model achieved a squared Pearson correlation (r 2) of 0.88, comparable to that of the DREAM Challenge reference model (0.88). This could provide a starting point for transfer learning to Komagataella phaffii, for which promoter activity data is limited. Overall, these examples suggest that BioLM-based representations can facilitate host characterization and regulatory engineering, making it easier to study non-model microbial chassis. Integrating BioLMs with phylogenomic data and experimental validation could advance the engineering of non-model microbes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43247201/",
+            "journal": "Frontiers in microbiology",
+            "authors": "Choi, Kim, Lee, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fmicb.2026.2024933"
+          },
+          "score": 78,
+          "score_reason": "生物语言模型预测启动子与分类",
+          "title_cn": "利用生物序列语言模型实现非模式微生物的分类鉴定与调控元件工程",
+          "one_liner": "BioLM表征可用于非模式微生物分类与启动子活性预测，辅助底盘开发。",
+          "key_findings": [
+            "I型甲烷氧化菌属水平分类平均平衡准确率超0.95，并可区分近95% ANI的姐妹种。",
+            "基于BioLM嵌入的酵母启动子活性预测模型r²=0.88，与DREAM挑战参考模型持平。",
+            "该框架可迁移至数据稀缺的Komagataella phaffii，用于启动子工程。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，BioLM可低成本辅助非模式底盘分类与启动子活性预测，减少实验筛选，为深圳非模式微生物底盘开发提供计算起点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43250182",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Ribozymes as orthogonal tools for synthetic operon processing in plastids.",
+            "abstract": "Most chloroplast genes are organized in operons and transcribed as large polycistronic precursor transcripts. Transcript maturation involves a complex series of RNA processing events, including intercistronic cleavage into oligocistronic or monocistronic mRNAs that then undergo efficient translation. Multigene expression from synthetic operons represents one of the key advantages of chloroplast genome engineering for biotechnology and synthetic biology. However, our limited understanding of the rules that govern intercistronic processing currently hampers the rational design of synthetic operons for efficient expression from transgenic chloroplast genomes. Here we show that the use of intergenic spacer sequences from endogenous chloroplast operons can impair plant growth, likely due to depletion of transcript specific RNA-binding proteins. To develop a general solution to this problem, we have explored ribozymes as RNA-only and transcript-intrinsic processing signals for synthetic polycistronic operon transcripts. We show that self-cleaving ribozymes act as completely orthogonal RNA processing elements that convert polycistronic precursor transcripts into monocistronic units at unparalleled efficiency. When using the best-performing ribozyme, the hepatitis delta virus ribozyme (HDVRz), to express a reporter protein from the downstream cistron, protein accumulation from the processed mRNA reached levels that surpassed even those achieved by expression from a monocistronic cassette. Our work provides an improved framework for the design and construction of complex synthetic operons for metabolic pathway engineering and synthetic biology applications in chloroplasts.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43250182/",
+            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+            "authors": "Taylor, Kroop, Karcher, et al.",
+            "published": "2027-01-05",
+            "doi": "10.1073/pnas.2627047123"
+          },
+          "score": 72,
+          "score_reason": "核酶正交工具，合成操纵子设计",
+          "title_cn": "核酶作为质体合成操纵子加工的完全正交工具",
+          "one_liner": "自剪切核酶可正交高效地将多顺反子前体切割为单顺反子，下游蛋白表达甚至超过单顺反子盒。",
+          "key_findings": [
+            "内源叶绿体基因间隔序列会抑制植物生长，可能因耗竭转录本特异性RNA结合蛋白。",
+            "自剪切核酶作为完全正交的RNA加工元件，高效将多顺反子前体转为单顺反子单元。",
+            "HDVRz表现最佳，下游报告蛋白积累超过单顺反子盒表达水平。"
+          ],
+          "why_it_matters": "为叶绿体合成操纵子与代谢通路工程提供正交、可预测的加工框架，避免内源间隔序列的宿主负担，对植物合成生物学与多基因表达设计有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43248392",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Self-folding origami as a 3D biofabrication strategy for bioengineered bacterial cellulose.",
+            "abstract": "Bacterial cellulose (BC) is a renewable, biocompatible, and genetically tractable biomaterial, yet it is naturally secreted as a flat pellicle at the air-liquid interface, and routes to programmable three-dimensional (3D) BC architectures remain limited. Here we present self-folding origami as a 3D biofabrication strategy for BC in which the irreversible shape-changing behavior is encoded directly in the producing organism's DNA. A plasmid designed to secrete the biofilm protein BslA fused to a cellulose binding module was transformed into Komagataeibacter rhaeticus. The resulting BC pellicle, after a mild NaOH wash, exhibits water contact angles 2.4 ×  greater than, and water retention 8.2 ×  lower than, untreated BC. X-ray photoelectron and infrared spectroscopy show that the engineered BC retains a protein-rich surface after the NaOH wash that washed wild-type BC lacks, consistent with a surface-localized BslA coat. Layering this hydrophobic BslA-activated BC with untreated BC yields a bilayer that self-folds once, and irreversibly, through differential strain during dehydration, binding without adhesives as it dries. The folding follows the Timoshenko bilayer beam equation adapted for hydrogels and can be programmed either by shaping mature pellicles or by growing BC directly within 3D-printed autoclavable molds. We demonstrate the strategy with a self-folding BC origami crane and a biomimetic BC gripper that supports more than 360 times its own weight. To the best of our knowledge, this is the first use of a genetically engineered producing strain to supply the material contrast that drives self-folding assembly. Self-folding origami offers a distinctive, biofabricated route to renewable and biodegradable 3D cellulose structures.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43248392/",
+            "journal": "Frontiers in bioengineering and biotechnology",
+            "authors": "Tseo, Guempel, Baho, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fbioe.2026.1924893"
+          },
+          "score": 68,
+          "score_reason": "基因编码自折叠生物材料",
+          "title_cn": "自折叠折纸作为工程化细菌纤维素的3D生物制造策略",
+          "one_liner": "通过基因工程改造产菌株分泌BslA蛋白，使细菌纤维素双层膜脱水时不可逆自折叠成3D结构。",
+          "key_findings": [
+            "将BslA-纤维素结合模块融合蛋白分泌至Komagataeibacter rhaeticus，NaOH洗后BC表面保留蛋白层，接触角提高2.4倍、保水性降低8.2倍。",
+            "疏水BslA-BC与未处理BC叠层，脱水时因差异应变自折叠且无需粘合剂，符合修正的Timoshenko双层梁方程。",
+            "可通过塑造成熟菌膜或3D打印模具内直接生长编程折叠，演示了折纸鹤和承重超自重360倍的仿生夹爪。"
+          ],
+          "why_it_matters": "首次用基因工程产菌株提供材料对比度驱动自折叠，为合成生物学材料设计提供可编程3D生物制造路径，与深圳生物材料及生物制造方向高度契合。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43248270",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Lactococcus: from industrial fermenter to engineered live biotherapeutic.",
+            "abstract": "Lactic acid bacteria, which have been extensively used in the food industry, have also garnered much recent attention as both attractive chassis for recombinant protein expression and as potential engineered live biotherapeutic products. Lactococcus strains, specifically, have emerged as some of the more promising lactic acid bacteria for these applications and as a model organism. The Lactococcus genus includes Lactococcus lactis and Lactococcus cremoris, the industrial applications of both of which will be the focus of this review. While Lactococcus is still not as understood, developed, or commercially used as other more extensively studied microorganisms such as Escherichia coli or Saccharomyces cerevisiae, it offers many potential benefits as a microbial factory for recombinant protein expression and for human health applications over some of these more well-known microorganisms. Therefore, better understanding and developing these species may help realize this potential by capitalizing on the advantages it offers. In this review, we investigate the potential, challenges, and usage thus far of Lactococcus starting with its long history of use in food products, the robust synthetic biology toolkit it has available for further development, its previous use as a microbial chassis for value-added product fermentation, its ability to utilize a wide array of alternative carbon sources that can decrease fermentation cost, and then finally its utilization so far as a probiotic and an engineered live biotherapeutic.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43248270/",
+            "journal": "Frontiers in cellular and infection microbiology",
+            "authors": "Gunter, Mansell",
+            "published": "2026-01-01",
+            "doi": "10.3389/fcimb.2026.2006818"
+          },
+          "score": 62,
+          "score_reason": "乳酸菌底盘与活体生物药",
+          "title_cn": "乳球菌：从工业发酵罐到工程化活体生物药",
+          "one_liner": "综述乳球菌作为重组蛋白表达底盘与工程化活体生物药的潜力、挑战及现有应用。",
+          "key_findings": [
+            "乳球菌（含L. lactis与L. cremoris）具备较完善的合成生物学工具包，可作微生物底盘。",
+            "可利用多种替代碳源降低发酵成本，并已有增值产物发酵的应用基础。",
+            "已用于益生菌及工程化活体生物治疗，但整体开发程度仍低于大肠杆菌和酵母。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，乳球菌是食品级安全底盘，适合活体生物药与重组蛋白表达；了解其工具包与成本优势有助于评估替代大肠杆菌的可行性。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43246135",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Emerging role of CRISPR-Cas9 in precision medicine for retinoblastoma.",
+            "abstract": "Loss or mutation of the RB1 tumor suppressor, a crucial regulator of the G1-to-S cell cycle transition, gene expression, cellular differentiation, chromosomal integrity, and apoptosis, is the main cause of retinoblastoma. RB1 inactivation causes genomic instability, poor DNA repair, metabolic reprogramming, and increased metastatic potential. While CDK-mediated phosphorylation of RB1 promotes unchecked proliferation and alters the response to CDK4/6 inhibition, other genetic disruptions such as RBL1/RBL2 loss and MYCN amplification further increase malignancy aggressiveness. Genome-editing technologies such as CRISPR-Cas9 provide an accurate and adaptable toolkit for retinoblastoma mechanistic research and therapeutic exploration. Targeted RB1 correction, gene disruption, base and prime editing, and transcriptional regulation are made possible by developments in the biology of Cas9, its optimized variations, and its delivery methods, which include viral vectors and nonviral nanoparticles. In order to support functional genomics, high-throughput drug screening, and customized treatment discovery, patient-derived iPSC retinal organoids and non-mammalian model systems replicate tumor initiation, secondary genetic processes, and epigenetic remodeling. Base and prime editors provide accurate mutation correction with few off-target effects. At the same time, synthetic lethality screens identify actionable vulnerabilities in RB1-deficient cells, such as disruptions in mitotic regulators and DNA repair machinery. Additionally, CRISPR-mediated epigenome and transcriptome modification enables reversible regulation of gene expression, which may be achieved using RNA-targeting Cas13 or CRISPRi/CRISPRa. Although retinal delivery, safety, scalability, and ethical application remain significant barriers to clinical translation, these integrated techniques collectively provide a strong foundation for genotype-guided precision therapy in retinoblastoma.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43246135/",
+            "journal": "Iranian journal of basic medical sciences",
+            "authors": "Singh, Farah, Ibrahim, et al.",
+            "published": "2027-01-01",
+            "doi": "10.22038/ijbms.2026.96883.20836"
+          },
+          "score": 58,
+          "score_reason": "CRISPR治疗视网膜母细胞瘤综述",
+          "title_cn": "CRISPR-Cas9在视网膜母细胞瘤精准医学中的新兴作用",
+          "one_liner": "综述CRISPR-Cas9及碱基/先导编辑、表观调控在视网膜母细胞瘤机制研究与精准治疗中的应用。",
+          "key_findings": [
+            "RB1失活导致基因组不稳定、DNA修复缺陷与代谢重编程，RBL1/RBL2缺失和MYCN扩增加剧恶性。",
+            "碱基与先导编辑可实现精准突变纠正且脱靶少；合成致死筛选揭示RB1缺陷细胞的可靶向弱点。",
+            "患者来源iPSC视网膜类器官与非哺乳动物模型支持功能基因组学、高通量药物筛选和个体化治疗发现。"
+          ],
+          "why_it_matters": "为合成生物学背景研究者提供CRISPR工具在肿瘤精准治疗中的整合路线图，涵盖递送、编辑策略与类器官模型，可启发基因治疗与药物筛选平台设计。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43244363",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "One-Step Chemoselective Strategy for Hydroxymethylcytosine Sequencing in DNA and RNA.",
+            "abstract": "5-Hydroxymethylcytosine (5hmC) is a relatively stable chemical mark formed by oxidation of 5-methylcytosine in DNA, while its RNA counterparts, 5-hydroxymethylcytidine (hm5C) and 2'-O-methyl-5-hydroxymethylcytidine (hm5Cm), have recently emerged as potential regulators of post-transcriptional processes. Existing 5hmC enrichment methods rely on antibodies or enzymatic β-glucosyltransferase labeling and are largely DNA-specific, with limited validation for transcriptome-wide analysis of endogenous RNA hm5C/hm5Cm. Here, we report bisulfite-assisted labeling by thiol sequencing (BALT-seq), a one-step chemoselective strategy that installs a biotin-thioether handle directly onto hydroxymethylcytosine in DNA or RNA under mild acidic bisulfite conditions, without using enzymes. Mechanistic studies show that thiol capture of the bisulfite-activated 5hmC intermediate competes with canonical cytosine-5-methylenesulfonate formation, yielding a stable adduct that DNA polymerases bypass efficiently and that resists APOBEC-mediated deamination. In mouse embryonic stem cells, BALT-seq produces genome-wide 5hmC profiles highly concordant with 5hmC-Seal, TAB-seq, and oxBS-seq, recovers expected gene-body and chromatin-state enrichment, and extends to low-input cell-free DNA. On RNA, BALT-seq enriches hm5C/hm5Cm-containing transcripts more effectively than antibody-based hMeRIP and reveals structured modification landscapes across tRNA species and LINE/LTR repeat families. BALT-seq thus establishes a unified, enzyme-free chemical platform for hydroxymethylcytosine profiling across DNA, cell-free DNA, and RNA.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43244363/",
+            "journal": "Journal of the American Chemical Society",
+            "authors": "Li, Zhang, Wang, et al.",
+            "published": "2026-12-28",
+            "doi": "10.1021/jacs.6c16185"
+          },
+          "score": 55,
+          "score_reason": "羟甲基胞嘧啶测序新化学法",
+          "title_cn": "一步化学选择性策略用于DNA和RNA中羟甲基胞嘧啶测序",
+          "one_liner": "BALT-seq以无酶一步化学标记实现DNA与RNA中5hmC/hm5C的富集与测序。",
+          "key_findings": [
+            "亚硫酸氢盐活化5hmC后硫醇捕获，形成稳定生物素硫醚加合物，无需酶或抗体。",
+            "小鼠ESC中5hmC图谱与5hmC-Seal、TAB-seq、oxBS-seq高度一致，并适用于低起始量cfDNA。",
+            "RNA上富集hm5C/hm5Cm优于抗体hMeRIP，揭示tRNA及LINE/LTR重复序列修饰图谱。"
+          ],
+          "why_it_matters": "为表观转录组与表观基因组研究提供统一、无酶、低起始量的5hmC/hm5C检测平台，适合合成生物学中RNA修饰工具开发与cfDNA液体活检应用。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43243979",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Biological Impact and Backward Contamination Risks of Sample Return from Mars.",
+            "abstract": "The possibility to return samples from Mars raises long-standing and evolving questions with regard to backward planetary protection and the potential biological impact of extraterrestrial materials on Earth's biosphere. Although no evidence of extant life has been detected on Mars to date, samples collected by surface missions target geological environments with high potential for preserving biosignatures. As these samples might indicate extant indigenous martian life-forms, they make conservative containment strategies essential. This study reviews and updates scientific assumptions underlying biological impact assessments for Mars sample return, building on the 2012 study from the European Science Foundation's European Space Sciences Committee. The current study incorporates advances in Mars exploration, microbiology, synthetic biology, and biosafety research. It examines the plausibility of harmful biological and nonbiological agents, including dormant microorganisms, viruses, prion-like entities, and reactive chemical compounds, as well as their potential survival through the sample return journey. Natural inactivation processes during spaceflight and Earth re-entry are likely insufficient to guarantee sterilization of the returned materials. This study synthesizes current evidence and provides updated recommendations for particle size thresholds, risk assessment methodologies, and adaptive policy approaches to ensure robust protection of Earth's biosphere while enabling high-value scientific investigation of martian samples.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43243979/",
+            "journal": "Astrobiology",
+            "authors": "Salminen, Anesio, Bottai, et al.",
+            "published": "2026-12-27",
+            "doi": "10.1177/15311074261519563"
+          },
+          "score": 45,
+          "score_reason": "火星样本生物安全，含合成生物学",
+          "title_cn": "火星样品返回的生物学影响与反向污染风险",
+          "one_liner": "综述更新火星样品返回的生物影响评估，指出自然灭活不足以保证灭菌，需保守封控。",
+          "key_findings": [
+            "评估休眠微生物、病毒、类朊病毒及活性化合物等潜在危害因子的合理性。",
+            "航天飞行与再入过程中的自然灭活可能不足以确保返回样品无菌。",
+            "提出更新的颗粒粒径阈值、风险评估方法与适应性政策建议。"
+          ],
+          "why_it_matters": "对合成生物学与生物安全研究者而言，该文为地外样品封控、风险评估与政策制定提供依据，涉及合成生物学进展的整合。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43245420",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Development of a highly sensitive sandwich ELISA for detection of measles virus nucleoprotein antigen incorporating thio-NAD cycling amplification.",
+            "abstract": "Measles virus (MeV) remains a major global public health threat despite the availability of an effective vaccine, with an estimated 11 million cases and 95,000 deaths worldwide in 2024. Laboratory confirmation relies primarily on real-time reverse transcription PCR (RT-qPCR) and measles-specific IgM serology: however each approach is constrained by turnaround time, infrastructure requirements, or the need for skilled personnel. In contrast, no widely established assay is currently available for direct detection of MeV antigen. In this study, we generated a panel of monoclonal antibodies (mAbs) targeting the MeV nucleoprotein (MeV-N) by immunizing mice with a truncated recombinant immunogen comprising the conserved N-terminal core domain (NCORE; residues 1-391), produced using a wheat germ cell-free protein synthesis system. This immunogen was designed to exclude the intrinsically disordered C-terminal tail, which contains the genotype-variable N-450 region used for WHO-recommended MeV genotyping. From an initial panel of 48 hybridoma clones, four stable hybridoma clones were selected (#4, #15, #18, and #26), all of which detected N proteins from both the vaccine strain (genotype A) and wild-type strains representing genotypes B3, D8, and D3 by immunoblotting. Systematic screening of all capture-detection combinations identified mAbs #18 and #26 as the optimal antibody pair for sandwich ELISA. The conventional colorimetric assay detected recombinant MeV-N with a limit of detection (LOD) of 0.65 ng/mL and the MeV vaccine strain (genotype A) with an LOD of 3.78 × 105 copies/mL. Incorporation of thio-NAD cycling amplification (TN-cyclon™ ELISA) improved analytical sensitivity, yielding LODs of 41.31 pg/mL for recombinant MeV-N and 9.31 × 103 copies/mL for the MeV vaccine strain, representing approximately 16-fold and 41-fold improvements, respectively, over the conventional format. These findings establish an anti-MeV-N antibody pair suitable for sandwich ELISA and demonstrate that thio-NAD cycling amplification can achieve high analytical sensitivity in nucleic acid amplification-independent detection of MeV nucleoprotein antigen.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43245420/",
+            "journal": "Frontiers in cellular and infection microbiology",
+            "authors": "Kikuchi, Seki, Hasunuma, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fcimb.2026.1981025"
+          },
+          "score": 45,
+          "score_reason": "无细胞蛋白合成用于诊断",
+          "title_cn": "基于硫代-NAD循环放大的高灵敏麻疹病毒核蛋白抗原夹心ELISA检测方法开发",
+          "one_liner": "开发出靶向麻疹病毒核蛋白的抗体对，结合硫代-NAD循环放大使夹心ELISA灵敏度提升16-41倍。",
+          "key_findings": [
+            "以小麦胚芽无细胞系统表达N端保守核心域免疫小鼠，筛出4株可识别疫苗株及B3、D8、D3野毒株的单抗。",
+            "系统筛选确定#18与#26为最佳捕获-检测抗体对，常规比色法LOD为0.65 ng/mL重组N蛋白。",
+            "引入thio-NAD循环放大后LOD降至41.31 pg/mL，疫苗株检测灵敏度提升约41倍。"
+          ],
+          "why_it_matters": "提供不依赖核酸扩增的麻疹抗原直接检测方案，灵敏度接近分子诊断，适合资源有限场景；对抗体工程与诊断试剂开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43247197",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Rhizospheric Pseudomonas chlororaphis and its secondary metabolites: biosynthesis, regulatory networks, and translational challenges for soil-borne disease biocontrol.",
+            "abstract": "Pseudomonas chlororaphis, a typical rhizosphere plant-growth-promoting bacterium, produces diverse bioactive secondary metabolites that mediate plant-microbe interactions and contribute to the green management of soil-borne plant diseases. This review systematically summarizes the chemical properties and biological functions of major secondary metabolites from rhizospheric P. chlororaphis. We elaborate on their biosynthetic pathways and corresponding gene clusters, and dissect multi-layered regulatory networks dominated by quorum sensing and the Gac/Rsm two-component system. Strategies to improve metabolite yields through genetic engineering and fermentation optimization are also compiled. Current research largely relies on in vitro pure-culture assays, while the biosynthesis and regulatory responses of secondary metabolites under native rhizosphere conditions remain insufficiently characterized. Major translational bottlenecks include unstable rhizosphere colonization, declined metabolite production in field soils, and silent biosynthetic gene clusters that remain underexplored. We discuss challenges limiting the practical application of P. chlororaphis-based biocontrol agents and propose future research directions combining synthetic biology and rhizosphere microbiomics. This review provides theoretical references for further exploration and field translation of secondary metabolites from rhizospheric P. chlororaphis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43247197/",
+            "journal": "Frontiers in microbiology",
+            "authors": "Zhang, Yu, Fan, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fmicb.2026.2042570"
+          },
+          "score": 40,
+          "score_reason": "假单胞菌次级代谢综述",
+          "title_cn": "根际绿针假单胞菌及其次级代谢物：生物合成、调控网络与土传病害生物防治的转化挑战",
+          "one_liner": "综述绿针假单胞菌次级代谢物的合成、调控网络及田间生物防治转化瓶颈。",
+          "key_findings": [
+            "系统梳理主要次级代谢物的化学性质、生物功能、合成途径与基因簇。",
+            "调控以群体感应和Gac/Rsm双组分系统为核心，并汇总增产工程与发酵优化策略。",
+            "研究多依赖体外纯培养，根际原位代谢与调控表征不足，存在定殖不稳、田间产量下降和沉默基因簇问题。"
+          ],
+          "why_it_matters": "为合成生物学改造生防菌次级代谢物提供基因簇与调控靶点清单，并指出根际原位与沉默基因簇是工程化与田间转化的关键切入点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43246586",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Extracellular vesicles in nasopharyngeal carcinoma: pathogenic messengers, diagnostic biomarkers, and therapeutic implications.",
+            "abstract": "Nasopharyngeal carcinoma (NPC) is a distinct malignancy with a unique epidemiological distribution and a strong association with Epstein-Barr virus infection. Despite advances in radiotherapy and chemotherapy, late diagnosis and treatment resistance remain major obstacles in improving patient outcomes. Extracellular vesicles (EVs) are a heterogeneous population of membrane nanoparticles that carry bioactive molecules including proteins, nucleic acids, lipids, and metabolites. By transferring cargoes to recipient cells, EVs serve as critical mediators of intercellular communication and have emerged as key players in cancer biology. In addition to their roles in disease progression, EVs exhibit intrinsic anti-tumor effects and hold promise as emerging cell-free therapeutic agents. Although their therapeutic efficacy can be further enhanced through engineering strategies, their clinical application requires stringent validation. In this review, we provide an overview of recent advances in the key roles of EVs in NPC progression and highlight the potential of EVs as novel biomarkers for NPC diagnosis and prognosis. We also summarize the applications of EVs in NPC treatment and critically outline the specific verification priorities required for their future translation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43246586/",
+            "journal": "Frontiers in oncology",
+            "authors": "Shu, Zhang",
+            "published": "2026-01-01",
+            "doi": "10.3389/fonc.2026.2034450"
+          },
+          "score": 40,
+          "score_reason": "EV综述，与无细胞系统略相关",
+          "title_cn": "细胞外囊泡在鼻咽癌中的作用：致病信使、诊断标志物与治疗意义",
+          "one_liner": "综述细胞外囊泡在鼻咽癌进展、诊断预后标志物及治疗应用中的最新进展与转化验证要点。",
+          "key_findings": [
+            "EVs携带蛋白、核酸、脂质等货物，介导细胞间通讯并参与鼻咽癌进展。",
+            "EVs可作为鼻咽癌诊断与预后的新型生物标志物。",
+            "EVs具内在抗肿瘤效应，经工程化改造有望成为无细胞治疗剂，但需严格验证。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者，EVs工程化改造与无细胞治疗是潜在切入点；鼻咽癌在华南高发，深圳本地临床与产业转化价值较高。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43248959",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Human umbilical cord mesenchymal stem cells improve wound healing quality in mice via secretome-mediated extracellular matrix remodeling.",
+            "abstract": "BACKGROUND: Scar formation is a major clinical challenge after skin injuries, often leading to disability and aesthetic disfigurement. Mesenchymal stem cells(MSCs) have emerged as promising therapeutic candidates for promoting scarless wound healing, owing to their robust paracrine signaling capacity. However, the precise mechanisms by which the MSCs secretome regulates extracellular matrix(ECM) remodeling are not well elucidated.\nMETHODS: Human umbilical cord mesenchymal stem cells(HuMSCs) were cultivated in monolayer or a cells self-assembled 3-D scaffold. And the transcriptomic profiling and certain wound healing related proteins assay were performed. Full-thickness incisional wounds were created in mice, normal saline (control), HuMSCs, or 3D-HuMSCs-conditioned medium(CM) were administered before and after wounding; wound tissue samples were harvest on day 1, 3, 7, 14, 21, 32, and 54. HE, Masson's trichrome, Sirius red, and CD68 staining assessed wound quality, collagen architecture, immune infiltration, and angiogenesis.\nRESULTS: ELISA confirmed that the induced self-assembled cell-ECM complex sustained high-level secretion of multiple pro-healing growth factors over a prolonged period. In full-thickness incision model, 3D-HuMSCs-CM accelerated wound closure, with enhanced CD68 expression on day 1 (enhanced early inflammatory recruitment), more normalized epidermis and lower granulation tissue cell density by day 7, and thick, well-organized collagen with a balanced type I/III ratio resembling normal dermis by day 54.\nCONCLUSION: These findings suggest that HuMSC secretome may promote extracellular matrix remodeling during wound healing by modulating the TGF-β/Smad pathway, restoring the MMP/TIMP balance, and reprogramming the immune microenvironment. 3D-HuMSCs-CM offers a cell-free strategy for regenerative wound repair.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43248959/",
+            "journal": "Regenerative therapy",
+            "authors": "Ma, Ye, Wang, et al.",
+            "published": "2027-03-01",
+            "doi": "10.1016/j.reth.2026.101234"
+          },
+          "score": 35,
+          "score_reason": "干细胞分泌组促愈合，非核心方向",
+          "title_cn": "人脐带间充质干细胞通过分泌组介导的细胞外基质重塑改善小鼠伤口愈合质量",
+          "one_liner": "3D培养HuMSC条件培养基可加速小鼠伤口闭合，并促进胶原有序重塑、减少瘢痕形成。",
+          "key_findings": [
+            "3D自组装细胞-ECM复合物可长期高水平分泌多种促愈合生长因子。",
+            "3D-HuMSCs-CM加速伤口闭合，早期增强CD68炎症细胞募集，第7天表皮更趋正常。",
+            "第54天胶原厚且排列有序，I/III型胶原比例接近正常真皮，提示瘢痕减轻。"
+          ],
+          "why_it_matters": "为无细胞再生治疗提供候选策略，契合合成生物学开发工程化分泌组与ECM重塑疗法的方向，可评估其临床转化潜力。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43246626",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "The role of neuroinflammation in preserving and promoting optic nerve regeneration.",
+            "abstract": "Retinal neuroinflammation is increasingly recognized as a central regulator of both neuronal degeneration and tissue repair in optic neuropathies and other retinal diseases. While chronic inflammation contributes to retinal ganglion cell (RGC) death, vascular dysfunction, and progressive vision loss, experimental evidence indicates that acute and appropriately regulated inflammatory responses can support neuronal survival and, in selected injury paradigms, facilitate anatomical regrowth of injured RGC axons. This paradigm shift has transformed our understanding of the immune system from a passive contributor to neurodegeneration into an active determinant of retinal repair. In this review, we summarize current knowledge of the cellular and molecular mechanisms underlying retinal neuroinflammation, with particular emphasis on the dynamic interactions among Müller glia, microglia, infiltrating macrophages, neutrophils, and neurons within the retinal neurovascular unit. We discuss the roles of major inflammatory mediators, including tumor necrosis factor alpha, interleukin-1 beta, and interleukin-6, chemokines, and complement components, highlighting their context-dependent functions in regulating immune-cell recruitment, glial activation, blood-retinal barrier integrity, and neuronal survival. Special attention is given to immune-derived regenerative mediators such as oncomodulin and stromal cell-derived factor-1, which connect inflammatory activation with intrinsic axonal growth programs and promote optic nerve regeneration following injury. The review further examines emerging concepts of immune-cell plasticity, including phenotypic reprogramming of microglia and macrophages toward pro-repair states, and discusses recent advances in cell-free immunomodulatory therapies, including cell-free fat extract and caveolin-1-mediated regulation of retinal inflammation. We integrate evidence supporting the concept that successful regeneration depends on the coordinated interplay between immune-derived trophic signals and activation of intrinsic neuronal pathways involved in cell survival, growth, and regenerative signaling. Finally, we propose a conceptual framework in which the biological outcome of neuroinflammation is determined by its timing, cellular composition, and local retinal microenvironment, and discuss future therapeutic strategies based on precision immune engineering. Collectively, the available evidence supports a context-dependent view of retinal neuroinflammation, in which selected inflammatory responses may be therapeutically modulated to preserve RGC survival and, under specific experimental conditions, facilitate anatomical axon regrowth. However, the translation of these findings into clinically meaningful restoration of visual function remains an unresolved challenge. A deeper understanding of neuroimmune communication within the retina may facilitate the development of next-generation immunomodulatory therapies for glaucoma and other degenerative retinal disorders.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43246626/",
+            "journal": "Frontiers in immunology",
+            "authors": "Lisek, Silván-Ros, Abalo, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fimmu.2026.1967310"
+          },
+          "score": 35,
+          "score_reason": "神经炎症综述，非核心领域",
+          "title_cn": "神经炎症在视神经再生中的保护与促进作用",
+          "one_liner": "视网膜神经炎症具情境依赖性：急性适度炎症可促RGC存活与轴突再生，慢性则致退变。",
+          "key_findings": [
+            "综述Müller胶质、小胶质、巨噬、中性粒细胞与神经元在神经血管单元中的动态互作。",
+            "TNF-α、IL-1β、IL-6、趋化因子与补体功能依赖情境，调控免疫招募与血视网膜屏障。",
+            "oncomodulin、SDF-1等免疫源性再生介质连接炎症激活与轴突内在生长程序。"
+          ],
+          "why_it_matters": "为青光眼等视神经病变提供免疫调控新思路；免疫细胞重编程与无细胞免疫调节疗法或可转化为再生医学策略，值得关注。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43243828",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cell-free extracellular polymeric substances from Stenotrophomonas bentonitica BII-R7 as a platform for metal immobilization and selenium nanorod crystallization.",
+            "abstract": "BACKGROUND: Extracellular polymeric substances (EPS) are generally regarded as passive matrices that bind metals. Whether purified, cell-free EPS can mediate metal biomineralization and crystal growth remains unresolved.\nMETHODS: EPS produced by Stenotrophomonas bentonitica BII-R7 under 2 mM Ni(II), Cu(II) or Se(IV) was characterized biochemically and by infrared spectroscopy and X-ray diffraction, and purified cell-free EPS was incubated with Se(IV) and examined by electron microscopy and diffraction.\nRESULTS: Under Ni(II) and Cu(II), living cells enriched the matrix with polysaccharides, accumulating mannose, fucose and glucuronic acid at the expense of rhamnose. Cu(II) additionally promoted extracellular DNA accumulation and phosphate-associated metal binding. Se(IV) instead drove the production of protein-enriched EPS. Purified cell-free EPS (0.5 mg/mL) from control cultures removed up to 54% of 2 mM Se(IV) (171 mg g-1) through a protein-dependent process, reaching 66% with riboflavin. It retained 20.6 and 1.8 mg g-1 of Cu(II) and Ni(II) in equilibrium dialysis. Controls without active EPS removed ≤ 8% of the Se(IV), and the matrix also reduced Se(IV) in a defined buffer. High-resolution transmission electron microscopy showed monodisperse amorphous Se(0) nanospheres (188 ± 12 nm) associated with fibrillar extracellular structures and crystalline trigonal selenium (t-Se) nanorods, suggesting a templated transformation under ambient conditions.\nCONCLUSIONS: These findings identify bacterial EPS as a stress-responsive, redox-active biomaterial that coordinates metals and, without living cells, reduces Se(IV) and supports the formation of trigonal selenium nanorods. These properties suggest potential for cell-free effluent bioremediation and green nanomaterial synthesis, but performance in real wastewater and at scale remains to be tested.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43243828/",
+            "journal": "Bioresource technology",
+            "authors": "Pérez-Muelas, Ruiz-Fresneda, Lazuén-López, et al.",
+            "published": "2026-12-27",
+            "doi": "10.1016/j.biortech.2026.136575"
+          },
+          "score": 30,
+          "score_reason": "无细胞EPS金属矿化",
+          "title_cn": "无细胞胞外聚合物：金属固定与硒纳米棒结晶平台",
+          "one_liner": "纯化无细胞EPS可还原Se(IV)并模板化生成三方硒纳米棒，实现金属固定。",
+          "key_findings": [
+            "Ni/Cu诱导多糖富集，Cu促胞外DNA与磷酸盐结合；Se(IV)诱导蛋白富集EPS。",
+            "0.5 mg/mL无细胞EPS去除54% Se(IV)（171 mg/g），加核黄素达66%，依赖蛋白。",
+            "电镜显示无定形Se(0)纳米球与三方硒纳米棒，提示常温模板化转变。"
+          ],
+          "why_it_matters": "为无细胞生物修复与绿色纳米材料合成提供新思路，契合合成生物学底盘与生物矿化工程方向，但需验证真实废水与放大性能。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43245854",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Integrated Evaluation Reveals Isorhamnetin as a CARM1 Inhibitor Targeting Breast Cancer Apoptosis.",
+            "abstract": "INTRODUCTION: Coactivator-associated arginine methyltransferase 1 (CARM1) is a critical epigenetic driver in breast cancer. While synthetic CARM1 inhibitors exist, natural compounds with multi-target efficacy remain underexplored. This study systematically investigates the therapeutic potential of isorhamnetin as a novel natural CARM1 modulator.\nMETHODS: An integrated in silico and in vitro framework was employed. Computational analyses, including molecular docking, 500 ns molecular dynamics simulations, and MM/GBSA calculations, were utilized to assess binding thermodynamics. In vitro functional validations were subsequently conducted using cell-free recombinant CARM1 enzymatic assays and Western blot analyses in breast cancer cellular models.\nRESULTS: Computational models demonstrated that isorhamnetin stably occupies the CARM1 catalytic pocket, thermodynamically driven by strong hydrophobic packing and a persistent hydrogen-bonding network. In vitro enzymatic assays empirically confirmed that isorhamnetin directly inhibits CARM1 catalytic activity. Furthermore, cell-based experiments revealed a unique mechanism: isorhamnetin not only blocked enzymatic function but also dose-dependently downregulated total CARM1 protein levels and its specific downstream epigenetic substrates (H3R17me2a and H3R26me2a). This epigenetic blockade effectively dismantled the ERα-driven oncogenic transcriptional cascade and shifted the cellular balance toward intrinsic apoptosis.\nDISCUSSION: Our findings identify isorhamnetin as a promising natural modulator of CARM1. By simultaneously inhibiting catalytic activity and promoting target protein downregulation, isorhamnetin effectively disrupts the CARM1/ERα epigenetic signaling axis. This mechanism halts tumor proliferation and induces apoptosis, offering a distinct pharmacological advantage over conventional pure enzymatic inhibitors and establishing a robust preclinical foundation for targeted breast cancer therapy.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43245854/",
+            "journal": "Drug design, development and therapy",
+            "authors": "Ying, Zhao, Bai",
+            "published": "2026-01-01",
+            "doi": "10.2147/DDDT.S632962"
+          },
+          "score": 30,
+          "score_reason": "天然化合物抑癌，常规",
+          "title_cn": "整合评估揭示异鼠李素作为CARM1抑制剂靶向乳腺癌凋亡",
+          "one_liner": "异鼠李素既抑制CARM1催化活性又下调其蛋白水平，阻断CARM1/ERα表观遗传轴并诱导乳腺癌凋亡。",
+          "key_findings": [
+            "分子对接、500 ns MD与MM/GBSA显示异鼠李素稳定占据CARM1催化口袋，结合由疏水堆积与氢键网络驱动。",
+            "无细胞重组CARM1酶活实验与Western blot证实其直接抑制酶活，并剂量依赖性下调CARM1及H3R17me2a/H3R26me2a。",
+            "表观遗传阻断瓦解ERα驱动的致癌转录级联，使细胞转向内源性凋亡。"
+          ],
+          "why_it_matters": "为乳腺癌表观遗传靶向提供天然多靶点先导化合物，兼具酶活抑制与蛋白降解双重机制，对合成生物学改造表观调控与天然产物筛选有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43247901",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Biomarker-guided immunotherapy for gastric cancer with peritoneal metastasis: current evidence, challenges, and future directions.",
+            "abstract": "Peritoneal metastasis remains one of the most treatment-refractory patterns of spread in gastric cancer. PD-1 inhibitors combined with chemotherapy have improved outcomes in advanced gastric cancer. However, the observed benefit appears smaller and less consistent in patients with peritoneal metastasis, particularly in those with malignant ascites. This difference may reflect the distinct biology of the peritoneal compartment. Impaired drug penetration, stromal remodeling, and persistent immune suppression can limit treatment efficacy. Established and routinely assessed biomarkers include the PD-L1 combined positive score, microsatellite instability or mismatch repair deficiency, and HER2 status. These markers provide useful clinical information but may not represent the immune environment of peritoneal lesions. Ascites- and tissue-derived biomarkers may offer a more direct view of this compartment. Candidate markers include cell-free DNA, exosomal proteins, immune-cell profiles, metabolites, and signatures derived from spatial and single-cell analyses. Several stromal and myeloid populations have also been linked to immune escape and checkpoint blockade resistance. These include THBS2-positive cancer-associated fibroblasts and SPP1- or C1Q-positive tumor-associated macrophages. Most proposed markers remain exploratory, and their predictive value has not been established prospectively. Differences in sampling, assay platforms, disease burden, and treatment exposure also limit comparisons across studies. Future research should separate prognostic associations from treatment-specific prediction. Trials should also include malignant ascites as a stratification factor. Combining validated systemic biomarkers with longitudinal measurements from the peritoneal compartment may improve patient stratification, although prospective evidence of treatment-specific predictive utility is still required. This approach could also guide rational combinations of systemic and locoregional therapies.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43247901/",
+            "journal": "Frontiers in immunology",
+            "authors": "Li, Xiao, Chen, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fimmu.2026.1958350"
+          },
+          "score": 30,
+          "score_reason": "胃癌免疫治疗综述",
+          "title_cn": "胃癌腹膜转移的生物标志物指导免疫治疗：现有证据、挑战与未来方向",
+          "one_liner": "综述指出腹膜转移胃癌对PD-1抑制剂获益有限，腹水与组织来源标志物或更直接反映腹膜免疫微环境。",
+          "key_findings": [
+            "PD-L1 CPS、MSI/MMR、HER2等常规标志物难以代表腹膜病灶免疫环境。",
+            "腹水/组织来源候选标志物包括cfDNA、外泌体蛋白、免疫细胞谱、代谢物及空间/单细胞特征。",
+            "THBS2+ CAF与SPP1+/C1Q+ TAM等基质和髓系群体与免疫逃逸及检查点耐药相关。"
+          ],
+          "why_it_matters": "为合成生物学与免疫治疗研究者提供腹膜微环境标志物与耐药机制线索，提示腹水纵向采样和分层设计方向。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:9cc8672332a5add1",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: 3 major trends to watch in telehealth",
+            "abstract": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+            "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "远程医疗趋势，边缘相关",
+          "title_cn": "STAT+：远程医疗三大趋势值得关注",
+          "one_liner": "STAT 梳理远程医疗三大趋势：保险覆盖政策、药物优先营销之后的新方向、AI 的角色。",
+          "key_findings": [
+            "保险覆盖政策是远程医疗发展的关键变量",
+            "药物优先营销趋势之后，行业营销模式面临转向",
+            "AI 在远程医疗中的角色成为关注焦点"
+          ],
+          "why_it_matters": "远程医疗的支付政策与 AI 应用走向，关系到数字健康产品的商业化路径，对合成生物学背景读者评估递送与诊疗结合场景有参考价值。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:926805f7dc6ba26c",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Opinion: HIV prevention is being held back by American health policy",
+            "abstract": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+            "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 25,
+          "score_reason": "美国HIV政策评论，弱相关",
+          "title_cn": "观点：美国卫生政策正在拖累 HIV 预防进展",
+          "one_liner": "STAT 评论文章批评美国卫生政策阻碍 HIV 预防，称 HIV 不应成为检验政策能否跟上生物医药创新的试验场。",
+          "key_findings": [
+            "文章为观点评论，核心论点是美国卫生政策拖累 HIV 预防进展。",
+            "作者主张 HIV 不应被当作检验美国卫生政策能否跟上生物医药创新的试验场。",
+            "摘要未给出具体药物、数据或政策细节。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者而言，可借此了解美国 HIV 预防领域的政策与支付环境，判断相关长效预防或基因疗法管线的市场准入风险。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:929b0eedb43011f2",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+            "abstract": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+            "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "医保报销观点，非核心",
+          "title_cn": "观点：PCOS 更名为 PMOS，但保险仍将其中一种治疗视为美容项目",
+          "one_liner": "STAT 评论指出，多囊卵巢综合征已更名为 PMOS，但保险仍将多毛症的电解治疗归为美容项目，患者需自费。",
+          "key_findings": [
+            "PCOS 现更名为 PMOS，命名更新反映对该疾病认识的调整。",
+            "多毛症的电解治疗被保险视为美容项目，患者需自费承担。",
+            "评论主张电解治疗的可及性不应取决于经济条件。"
+          ],
+          "why_it_matters": "对合成生物学背景读者而言，这提示疾病命名与支付政策会影响治疗可及性；若关注女性生殖内分泌或毛发相关靶点开发，需留意支付端对“美容”与“医疗”的界定。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:56a1970c7710071e",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+            "abstract": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ...",
+            "url": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "美国政坛人事八卦，无关",
+          "title_cn": "前HHS发言人公开抨击特朗普政府，矛头指向高级官员Stefanie Spear",
+          "one_liner": "前美国卫生与公众服务部发言人Andrew Nixon周末连发推文，痛批现任高级官员，矛头直指Stefanie Spear。",
+          "key_findings": [
+            "Nixon曾担任特朗普政府卫生部门发言人，现公开抨击现任高层",
+            "其不满核心指向高级官员Stefanie Spear",
+            "事件为周末社交媒体上的连续发文，属人事与舆论争议"
+          ],
+          "why_it_matters": "属美国卫生监管机构内部人事与舆论风波，未涉及具体药物、临床数据或监管决策，对合成生物学研发与深圳产业判断参考价值有限。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:5d958eaf66163163",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "ãå»ä¿å»ç¨èææç½åä½å­å ¸ï¼è¯è¡ï¼ãå¸¸è§é®é¢è§£ç­",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ ãå»ä¿å»ç¨èææç½åä½å­å ¸ï¼è¯è¡ï¼ãå¸¸è§é®é¢è§£ç­ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->ãå»ä¿å»ç¨èææç½åä½å­å ¸ï¼è¯è¡ï¼ãå¸¸è§é®é¢è§£ç­end--> æ¥æï¼2026-12-28 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->è¿æ¥ï¼å½å®¶å»ä¿å±å°åäºãå»ä¿å»ç¨èææç½åä½å­å ¸ï¼è¯è¡ï¼ãï¼ä¸ºä¾¿äºåçåç¡®çè§£ãè§èä½¿ç¨ï¼ç°å°å¸¸è§é®é¢åè§£ç­æ±æ»å¦ä¸ã1.ä¸ºä»ä¹è¦è§èå»ç¨èææç½åä½ï¼ç­ï¼ä¸ä»¶ååçä»·æ ¼å å«ä¸¤éå«ä¹ï¼ä¸æ¯ä»·æ ¼æ¯å¤å°ï¼äºæ¯æä»ä¹åä½è®¡ä»·ãåä½ä¸ç»ä¸ï¼ä»·æ ¼å°±å¤±å»äºæ¯è¾çåºç¡ãè¿å»ï¼åä¸ä¸ªå»ç¨èæäº§åå¨ä¸åçä»½æç½æ¶ï¼åä½åç§°åä¸ç¸åãæ¯å¦æä¼ä¸æèæ·æå¨æçç",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/28/art_14_23787.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "耗材挂网字典属常规医保信息化",
+          "title_cn": "《医保医用耗材挂网单位字典（试行）》常见问题解答",
+          "one_liner": "国家医保局印发耗材挂网单位字典（试行），统一各省挂网计价单位口径。",
+          "key_findings": [
+            "印发《医保医用耗材挂网单位字典（试行）》，并汇总常见问题解答。",
+            "统一同一耗材产品在不同省份挂网时的计价单位名称，解决单位不统一问题。",
+            "单位统一是价格可比的基础，影响耗材挂网与价格比较。"
+          ],
+          "why_it_matters": "合成生物学企业若涉及医用耗材或诊断试剂挂网，计价单位统一将直接影响各省价格可比性与准入策略，需关注字典适用范围。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:ff39262c8d8989e8",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "åå·éå®æ­å»ºè§é¢åæå¡å¹³å° æé å»ä¿æå¡æ°åºæ¯",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ åå·éå®æ­å»ºè§é¢åæå¡å¹³å° æé å»ä¿æå¡æ°åºæ¯ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->åå·éå®æ­å»ºè§é¢åæå¡å¹³å° æé å»ä¿æå¡æ°åºæ¯end--> æ¥æï¼2026-12-28 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->åå·çéå®å¸å»ä¿é¨é¨æ¢ç´¢æ­å»ºéå®å»ä¿è§é¢åå¹³å°æå¡ï¼å ¨é¢æå»ºä»çº¿ä¸âé¢å¯¹é¢âå°çº¿ä¸âå±å¯¹å±âçæå¡æ°åºæ¯ï¼å¹³ååçæ¶éç¼©ç­60%ä»¥ä¸ï¼æªè³2026å¹´10æï¼æ¥ååä»¶éè¾¾52äººæ¬¡ï¼ç»åæå¡æè½å¤§å¹ åº¦æåãä¸ãé«ææ¨è¿éå®å»ä¿è§é¢åå¹³å°æ­å»ºï¼å¤¯å®âè§é¢åâåºç¡ååº¦ãä¸æ¯é«ä½æ¨å¨ãå¯¹æ åç»ï¼å¨å¯è°åå»ºè®¾æ¹æ¡ãä¼åå¸æ°æ®å±ãä¸­å½çµä¿¡éå®åå ¬å¸å¤åºèå¯å­¦ä¹ è§é¢åå¹³å°è®¾è",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/28/art_14_23784.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "地方医保服务场景，弱相关",
+          "title_cn": "四川遂宁搭建视频办服务平台，打造医保服务新场景",
+          "one_liner": "遂宁医保部门上线视频办平台，将线下面对面服务转为线上屏对屏，平均办理时限缩短60%以上。",
+          "key_findings": [
+            "构建从线下“面对面”到线上“屏对屏”的医保服务新场景",
+            "平均办理时限缩短60%以上，截至2026年10月日均办件量达52人次",
+            "高位推动、对标取经，会同市数据局、中国电信遂宁分公司谋划建设方案"
+          ],
+          "why_it_matters": "属地方医保数字化服务案例，与合成生物学研发无直接关联；若关注医疗健康数据平台或地方医保信息化合作，可作参考。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:7b4efa7fa5dbcb16",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "2026 was the year that AI changed security forever",
+            "abstract": "The good, the bad, and the hype of AI's role in today's security regimens.",
+            "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "AI安全综述，相关但非突破",
+          "title_cn": "2026：AI 永久改变安全格局的一年",
+          "one_liner": "Ars Technica 回顾 2026 年 AI 在安全领域的真实影响，区分成效、风险与炒作。",
+          "key_findings": [
+            "AI 已深度嵌入当今安全防护体系，成为常规组成部分",
+            "文章同时梳理 AI 带来的正面成效与负面风险",
+            "强调需剥离炒作，客观评估 AI 在安全中的实际作用"
+          ],
+          "why_it_matters": "合成生物学实验室与生物制造企业正加速引入 AI 做序列设计、菌株筛选与生物安全监测，理解其安全边界与炒作成分，有助于在深圳的研发与合规决策中规避风险。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:d4f028b93c8f34eb",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Big scientific publisher down for five days due to cybersecurity incident",
+            "abstract": "So far, no details on what's gone wrong, or schedule for restoring access.",
+            "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 30,
+          "score_reason": "学术出版事故，弱相关",
+          "title_cn": "大型科学出版商因网络安全事件停摆五天",
+          "one_liner": "一家大型科学出版商因网络安全事件已停摆五天，故障原因与恢复时间均未公布。",
+          "key_findings": [
+            "大型科学出版商系统已中断五天，属网络安全事件",
+            "官方未披露故障细节，也未给出恢复访问的时间表",
+            "事件影响范围与是否涉及数据泄露尚不明确"
+          ],
+          "why_it_matters": "科研文献平台是合成生物学研究的基础设施，长期中断会影响文献检索、投稿与同行评审；若涉及数据泄露，还可能波及未发表数据。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:c70cf2aba8077407",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Why zombie-ant corpses linger longer",
+            "abstract": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+            "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-28",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "昆虫病理研究，与关注领域无关",
+          "title_cn": "僵尸蚁尸体为何留存更久",
+          "one_liner": "研究发现，被感染的蚂蚁尸体比其他受感染节肢动物残骸多留存数月。",
+          "key_findings": [
+            "受感染蚂蚁尸体留存时间比其他受感染节肢动物残骸长数月",
+            "研究聚焦僵尸蚁尸体为何能长期留存",
+            "结论来自对受感染节肢动物残骸的比较观察"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，真菌操控宿主行为与尸体长期保存的机制，可为工程化微生物、生物防治及生物材料保存提供思路。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
