@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:07:39.631675+08:00",
+  "fetched_ids": [
+    "pubmed:43248959",
+    "pubmed:43251787",
+    "pubmed:43250182",
+    "pubmed:43252620",
+    "pubmed:43251297",
+    "pubmed:43251263",
+    "pubmed:43246135",
+    "pubmed:43245044",
+    "pubmed:43253212",
+    "pubmed:43252460",
+    "pubmed:43251310",
+    "pubmed:43251073",
+    "pubmed:43250965",
+    "pubmed:43250778",
+    "pubmed:43250669",
+    "pubmed:43244966",
+    "pubmed:43244904",
+    "pubmed:43244363",
+    "pubmed:43242326",
+    "pubmed:43243979",
+    "pubmed:43243828",
+    "pubmed:43243603",
+    "pubmed:43243260",
+    "pubmed:43243151",
+    "pubmed:43242536",
+    "pubmed:43242484",
+    "pubmed:43242986",
+    "pubmed:43242928",
+    "pubmed:43252679",
+    "pubmed:43245854",
+    "pubmed:43252688",
+    "pubmed:43251207",
+    "pubmed:43252017",
+    "pubmed:43251991",
+    "pubmed:43249481",
+    "pubmed:43248392",
+    "pubmed:43248270",
+    "pubmed:43247901",
+    "pubmed:43247680",
+    "pubmed:43247201",
+    "pubmed:43247197",
+    "pubmed:43246890",
+    "pubmed:43246693",
+    "pubmed:43246676",
+    "pubmed:43246626",
+    "pubmed:43246586",
+    "pubmed:43246392",
+    "pubmed:43246284",
+    "pubmed:43245420",
+    "pubmed:43242648",
+    "pubmed:43248616",
+    "pubmed:43252659",
+    "pubmed:43251700",
+    "biorxiv:10.64898/2026.12.17.773522",
+    "rss:ce666afad5903d2e",
+    "rss:56a1970c7710071e",
+    "rss:b0eb0099a604f6f1",
+    "rss:b1ffd410add3f84d",
+    "rss:8dc358a7a89f24d4",
+    "rss:45e4a991007e2e84",
+    "rss:c1c2afb21a069936",
+    "rss:58ff7a5dd5f819ef",
+    "rss:8ff816f878de6144",
+    "rss:41f8e18ceafb8f16",
+    "rss:9ecfd3d9f363d3b3",
+    "rss:a340b8a82b0f6cf0",
+    "rss:1fbdc7ff97c930c8",
+    "rss:6a0a1b4d10dfd5ce",
+    "rss:662eb479c857209a",
+    "rss:b191a9bfedc3caae",
+    "rss:f6af08ab41cc1966",
+    "rss:076634610e52936f",
+    "rss:dcd7d103896d730a",
+    "rss:12d55cc75df6134c",
+    "rss:c15a2a36043b116c",
+    "rss:d8680a717847db06",
+    "rss:bfa30a71c7d2b1b2",
+    "rss:929b0eedb43011f2",
+    "rss:926805f7dc6ba26c",
+    "rss:9cc8672332a5add1",
+    "rss:f5af381bbbac1504",
+    "rss:4a073192191fa5aa",
+    "rss:bd5e0a1c56012d06",
+    "rss:2f6b8ead40e699f6",
+    "ema:eed1f62ed2f30415",
+    "ema:0be6b337de6d4d53",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:701339d2de292656",
+    "ema:6a77bcd4c888388a",
+    "pbc:0c86b9242e277a74",
+    "pbc:95124d147c5a9d26",
+    "pbc:98d49a881ffe105b",
+    "pbc:acb090c2b240eccc",
+    "pbc:b823dc131424bb7b",
+    "pbc:26dad83b3043ed32",
+    "pbc:ae618d6cce2e2f62",
+    "pbc:bec0ccf0dd135d47",
+    "pbc:d621895772e4a374",
+    "pbc:f02bbef697956cd6",
+    "pbc:2e772b6f9168239e",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "nhsa:6fa5a64106cd6e0b",
+    "nhsa:cb31a2c44496bb94",
+    "nhsa:5d958eaf66163163",
+    "nhsa:ff39262c8d8989e8",
+    "nhsa:095e01ecbceb3235",
+    "nhsa:79cf007b25a86f3a",
+    "nhsa:0d416c2dedeb4f54",
+    "nhsa:1981babad78f9621",
+    "nhsa:96d5aeee541ee96d",
+    "nhsa:d8e1d50d8589246a",
+    "rss:b8db9f7af6da9bd5",
+    "rss:77d701e99377f9e0",
+    "rss:84e64b8c45edc5d5",
+    "rss:41c378d804a40b71",
+    "rss:b1d8e2fc810ad21f",
+    "rss:6ec55bfb4cfd286e",
+    "rss:da1f23461aa4016a",
+    "rss:0b22b90d4ddf7cea",
+    "rss:868e80f65a3f59f7",
+    "rss:95749477a11e67d7",
+    "rss:437a20e94453bd68",
+    "rss:3dfa03991d1692be",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:c70cf2aba8077407",
+    "rss:d4f028b93c8f34eb",
+    "rss:7b4efa7fa5dbcb16",
+    "rss:5bbc571792715d9f",
+    "rss:04db437ce71d72f6",
+    "rss:18f558078a638df2",
+    "rss:4faffa58bd0638c7",
+    "rss:5a65c9ef309545bb"
+  ],
+  "stats": {
+    "fetched": 156,
+    "new_items": 25,
+    "kept": 21,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43250669",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Decoding transcription factor recognition logic enables biosensor-driven evolution of steroid biocatalysts.",
+            "abstract": "The development of efficient microbial steroid biomanufacturing requires a comprehensive understanding of steroid recognition mechanisms and high-throughput tools for engineering steroid-modifying enzymes. Here, we combined machine learning and structural dynamics to decode steroid recognition principles of four TetR-family allosteric transcription factors (RamR, MtrR, SRTF1, and KstR). Systematic in vivo profiling against 27 structurally diverse steroids established a TF-steroid recognition landscape and revealed key pharmacophore features and local interaction patterns governing ligand specificity. Guided by these insights, we selected SRTF1 as a regulatory component and constructed a tunable biosensor by optimizing its genetic architecture. This biosensor was integrated with fluorescence-activated cell sorting (FACS) and tetracycline-based growth-coupled selection to establish a dual high-throughput evolution platform, enabling the generation of improved 3-ketosteroid-9α-hydroxylase (KSH) and 17β-hydroxysteroid dehydrogenase (17β-HSDcl) variants, with 18.99-fold and 2.74-fold increases in whole-cell product titers, respectively. Mechanistic analyses revealed that the improved catalytic properties were associated with changes in hydrogen-bonding networks and active-site geometry, accompanying expanded substrate scopes and efficient chemoenzymatic synthesis of high-value steroids, including boldenone and trenbolone. These findings establish a systematic framework for decoding steroid recognition logic and provide a generalizable strategy for biosensor-guided evolution of steroid biocatalysts toward sustainable pharmaceutical manufacturing.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43250669/",
+            "journal": "Metabolic engineering",
+            "authors": "Long, Tao, Zhang, et al.",
+            "published": "2026-12-28",
+            "doi": "10.1016/j.ymben.2026.102607"
+          },
+          "score": 78,
+          "score_reason": "转录因子解码+生物传感器定向进化",
+          "title_cn": "解码转录因子识别逻辑以驱动类固醇生物催化剂的生物传感器进化",
+          "one_liner": "结合机器学习与结构动力学解析TetR家族转录因子的类固醇识别规律，并构建生物传感器驱动的双高通量进化平台提升类固醇酶催化性能。",
+          "key_findings": [
+            "对27种结构多样的类固醇进行体内系统分析，建立TF-类固醇识别图谱并揭示关键药效团特征与局部相互作用模式。",
+            "基于SRTF1优化遗传架构构建可调生物传感器，结合FACS与四环素生长偶联选择建立双高通量进化平台。",
+            "获得KSH和17β-HSDcl改良变体，全细胞产物滴度分别提升18.99倍和2.74倍，并实现boldenone与trenolone的化学酶法合成。"
+          ],
+          "why_it_matters": "为类固醇生物制造提供可复用的转录因子识别解码框架与生物传感器引导进化策略，对合成生物学中高通量酶工程与药物中间体绿色制造具有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43251787",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering AurF for Enhanced m-Aminobenzoate Conversion Enables De Novo Microbial Production of m-Nitrobenzoate.",
+            "abstract": "m-Nitrobenzoate (mNBA) is an important intermediate used in the synthesis of pharmaceuticals, dyes, and pesticides. However, conventional production approaches require harsh reaction conditions. Although the microbial production of aromatic compounds is a promising alternative, only a few m-substituted aromatic compounds have been targeted compared to their p- and o-substituted counterparts. Therefore, we aimed to establish the de novo microbial production of mNBA. We integrated an m-aminobenzoate (mABA) synthetic pathway that generates m-substituted aromatic scaffolds with engineered AurF, a p-aminobenzoate N-oxygenase. We engineered AurF through site-saturation mutagenesis to enhance the conversion of mABA. The mABA-to-mNBA conversion rate of AurFY93F/T167I was 80.3%, representing a 12.7-fold increase compared to that of wild-type AurF. We then introduced the mABA synthase PctV into Escherichia coli and achieved mABA production from glucose. Further engineering of PctV yielded PctVY64Q/A32Y/S14V, resulting in a 3.16-fold increase in mABA production (78.9 mg/L) compared to that of wild-type PctV. In addition, cultivation in nutrient-rich media increased mABA production to 198 mg/L. Finally, the coexpression of AurFY93F/T167I and PctVY64Q/A32Y/S14V in E. coli yielded 47.2 mg/L mNBA from glucose. This study demonstrates that the combination of rare natural scaffold-forming reactions with enzyme engineering can expand microbial access to m-substituted aromatic compounds.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251787/",
+            "journal": "Chembiochem : a European journal of chemical biology",
+            "authors": "Mori, Hirata, Kishida, et al.",
+            "published": "2027-01-14",
+            "doi": "10.1002/cbic.70650"
+          },
+          "score": 68,
+          "score_reason": "酶工程与代谢途径改造，相关但非核心",
+          "title_cn": "工程化改造AurF提升间氨基苯甲酸转化效率，实现间硝基苯甲酸的微生物从头合成",
+          "one_liner": "通过改造AurF与PctV，在大肠杆菌中实现从葡萄糖从头合成间硝基苯甲酸47.2 mg/L。",
+          "key_findings": [
+            "AurF双突变体Y93F/T167I将mABA转化率提至80.3%，较野生型提高12.7倍。",
+            "PctV三突变体Y64Q/A32Y/S14V使mABA产量提高3.16倍至78.9 mg/L，富营养培养基达198 mg/L。",
+            "共表达两突变体后，大肠杆菌从葡萄糖合成mNBA 47.2 mg/L。"
+          ],
+          "why_it_matters": "间位取代芳香化合物微生物合成研究稀缺，该工作展示天然骨架反应与酶工程结合可拓展合成生物学底盘产物谱，对芳香族化学品绿色制造有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43251991",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering precision kinetics in CAR-T cells to surmount solid tumor spatiotemporal barriers.",
+            "abstract": "Despite durable remissions in hematologic malignancies, chimeric antigen receptor (CAR) T-cell therapy has shown limited clinical efficacy in solid tumors, due to poor trafficking, dense mechanovascular barriers, and premature functional exhaustion. Here, we examine the solid tumor microenvironment (TME) as an interconnected network of physical, metabolic, and clonal heterogeneities. Conceptualizing CAR-T cells as replicating living therapeutics, we establish a quantitative cellular pharmacokinetic (PK) and pharmacodynamic (PD) framework, which links phenotypical stemness and calibrated receptor signaling with clinical expansion (Cmax ), and long-term functional persistence (AUC). Evidence from recent indicates that severe immunotoxicities are not inevitable costs of heightened antitumor efficacy, but manageable consequences of constitutive hyperactivation and uncalibrated cargo stacking that can be resolved via rational receptor engineering. Furthermore, we outline the integration of spatial Boolean logic with adaptive analog circuits, and cellular chassis diversification to improve cytotoxicity and preserve mitochondrial fitness. Guided by quantitative systems pharmacology (QSP), these strategies shift CAR-T design from empirical trial and error toward predictive engineering to improve solid tumor control without compromising safety.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251991/",
+            "journal": "Frontiers in immunology",
+            "authors": "Guo, Shi, Lin, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fimmu.2026.2031330"
+          },
+          "score": 65,
+          "score_reason": "CAR-T线路工程，细胞治疗相关",
+          "title_cn": "工程化调控CAR-T细胞精准动力学以突破实体瘤时空屏障",
+          "one_liner": "提出CAR-T细胞药代/药效定量框架，以受体工程与逻辑回路突破实体瘤屏障。",
+          "key_findings": [
+            "将CAR-T视为可复制活体药物，建立细胞PK/PD框架，关联干性与受体信号至Cmax和AUC。",
+            "严重免疫毒性并非疗效必然代价，可通过理性受体工程缓解过度激活与载荷堆叠。",
+            "整合空间布尔逻辑、自适应模拟回路与细胞底盘多样化，提升杀伤并保护线粒体适应度。"
+          ],
+          "why_it_matters": "为CAR-T实体瘤设计提供从经验试错转向预测性工程的定量框架，对合成生物学回路设计与细胞治疗开发有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43252620",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering a highly active thermophilic F1-ATPase through a homolog-guided and machine-learning-assisted approach.",
+            "abstract": "The rotary motor F1-ATPase has been extensively studied as a model molecular machine, yet rational engineering of its catalytic activity remains challenging because ATP hydrolysis is regulated by long-range intersubunit allostery and large conformational transitions. Here, we developed a homolog-guided engineering strategy to increase the maximum rotation rate of the thermophilic Bacillus PS3 F1-ATPase (TF1). Candidate mutation sites were first identified by comparing TF1 with the homologous enzymes bovine mitochondrial F1 (bMF1) and Paracoccus denitrificans F1 (PdF1), both of which exhibit higher maximum rotation rates than TF1. Systematic exploration of these sites identified four activity-enhancing hotspots, followed by focused hotspot exploration and machine-learning-assisted prioritization of combinatorial mutants. The best mutant, TF1(βY313L/βE332S), exhibited a 1.8-fold higher maximum rotation rate than TF1(WT) while retaining its functional thermostability. Interestingly, activity-enhancing substitutions were not limited to the residues conserved in both bMF1 and PdF1, indicating that the bMF1-PdF1 consensus substitutions effectively identify activity-enhancing hotspots rather than uniquely defining the optimal amino acid. Machine-learning-assisted exploration efficiently prioritized highly active mutants, although the predictive performance was limited by the relatively small training dataset and epistatic interactions among mutations. Kinetic and structural comparisons further provided mechanistic insights into the enhanced catalytic activity of the engineered mutant. Together, these results establish a practical strategy for engineering complex molecular motors by combining homolog-guided hotspot identification with focused hotspot exploration.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43252620/",
+            "journal": "Protein science : a publication of the Protein Society",
+            "authors": "Kobayashi, Miyake, Oya, et al.",
+            "published": "2027-01-01",
+            "doi": "10.1002/pro.70904"
+          },
+          "score": 62,
+          "score_reason": "机器学习辅助蛋白工程，方法可借鉴",
+          "title_cn": "同源引导与机器学习辅助工程化改造高活性嗜热F1-ATPase",
+          "one_liner": "结合同源比对与机器学习，将嗜热F1-ATPase最大旋转速率提升1.8倍并保持热稳定性。",
+          "key_findings": [
+            "通过比对bMF1与PdF1识别4个活性增强热点，聚焦探索后获得最优双突变体。",
+            "最优突变体TF1(βY313L/βE332S)最大旋转速率较野生型提高1.8倍，热稳定性保留。",
+            "机器学习辅助优先排序有效，但受小样本与突变间上位效应限制。"
+          ],
+          "why_it_matters": "为复杂分子马达的理性改造提供可复用策略，对合成生物学中ATP驱动分子机器与酶工程有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43251207",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering Deinococcus: Advances in Deinoxanthin Production and Prospects for Synthetic Biology.",
+            "abstract": "Deinococcus species are extremophilic bacteria renowned for their exceptional resistance to ionizing radiation, oxidative stress, ultraviolet irradiation, and desiccation. Among their distinctive metabolic features, the production of deinoxanthin, a characteristic monocyclic xanthophyll carotenoid, contributes to cellular antioxidant defense. Deinoxanthin has emerged as a candidate bioactive compound with antioxidant, anticancer, and photoprotective potential. Elucidation of deinoxanthin biosynthesis has identified the major enzymatic steps from the methylerythritol phosphate pathway to terminal carotenoid modifications, providing a molecular basis for rational pathway engineering. Metabolic engineering strategies targeting precursor supply and carotenoid pathway flux, combined with fermentation optimization, have substantially improved carotenoid production in Deinococcus radiodurans. Moreover, the biosynthetic potential of Deinococcus extends beyond native carotenoids, as demonstrated by heterologous terpenoid production, extracellular polysaccharide biosynthesis, and the development of quantitative gene-expression systems. In parallel, recent advances in DNA delivery, genome editing, and programmable gene regulation have expanded the genetic tractability of D. radiodurans. This review summarizes the physiological and genetic characteristics of Deinococcus, the biosynthesis and biological functions of deinoxanthin, and current strategies for bioproduction and chassis engineering. These advances highlight how understanding and engineering deinoxanthin biosynthesis have provided a foundation for broader metabolic and genetic manipulation of Deinococcus. From this perspective, deinoxanthin serves as both a native high-value product and a model pathway through which D. radiodurans is being developed into an emerging extremophilic synthetic biology chassis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251207/",
+            "journal": "Journal of microbiology and biotechnology",
+            "authors": "Lim, Kim, Kim, et al.",
+            "published": "2026-12-15",
+            "doi": "10.4014/jmb.2609.09044"
+          },
+          "score": 60,
+          "score_reason": "极端菌合成生物学工程综述",
+          "title_cn": "工程化耐辐射球菌：脱氧黄素生产进展与合成生物学前景",
+          "one_liner": "综述脱氧黄素生物合成与代谢工程策略，提出耐辐射球菌作为极端微生物合成生物学底盘。",
+          "key_findings": [
+            "阐明脱氧黄素从MEP途径到末端修饰的酶学步骤，为理性通路设计提供依据。",
+            "前体供给与类胡萝卜素通路通量改造结合发酵优化，显著提升耐辐射球菌类胡萝卜素产量。",
+            "DNA递送、基因组编辑与可编程调控进展拓展了耐辐射球菌的遗传可操作性。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，该综述系统梳理了极端微生物底盘开发路径，脱氧黄素可作为高值产物与模型通路，为耐逆底盘工程提供参考。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.17.773522",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+            "abstract": "Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity and mortality worldwide, accounting for approximately 3.4 million deaths in 2023. Although numerous COPD-associated variants have been identified, their functional consequences remain incompletely characterized, particularly for those within enhancers and promoters, limiting their potential utility in disease prevention and management. Here, using massively parallel reporter assays (MPRA), we identified 310 significant enhancer variants and 53 significant promoter variants associated with 50 protein-coding genes. Enhancer variants preferentially altered motifs associated with AP-1/ATF, ETS, GLIS2, and TEAD factors, potentially affecting signaling-responsive transcriptional programs. In contrast, promoter variants significantly affected GC-rich motifs, with some disrupting core promoter elements, including the initiator (Inr). Furthermore, multi-omics analyses prioritized putative target genes for enhancer variants, and CRISPRi-mediated repression of an endogenous enhancer significantly reduced NTN4 expression, supporting its regulatory function. Notably, 37 of the 50 promoter-associated genes (74%) were not linked to enhancer-associated variants, underscoring the complementary value of promoter variant screening. These genes were enriched in biological processes related to stimulus responses, signaling, and cell communication (27 genes, 54%), as well as clinically relevant traits involving respiratory disease biomarkers and pulmonary function (20 genes, 40%). Furthermore, 13 genes (26%) were differentially expressed in inflamed cell states derived from COPD patients. Together, these findings reveal distinct yet complementary regulatory architectures, through which enhancer and promoter variants may influence different sets of genes and contribute to inter-individual variation in COPD susceptibility. This study provides an MPRA-based framework for functionally interpreting noncoding genetic variation in complex diseases.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1",
+            "journal": "bioRxiv · genetics",
+            "authors": "Wang, Y.,  Zhang, Z.,  Yin, Z.,  Li, Z.,  Zheng, G.,  Wang, W.,  Guo, Y.,  Gu, W",
+            "published": "NA",
+            "doi": "10.64898/2026.12.17.773522"
+          },
+          "score": 58,
+          "score_reason": "MPRA功能图谱+CRISPRi，方法相关",
+          "title_cn": "非编码调控变异的功能图谱定位COPD候选基因",
+          "one_liner": "MPRA鉴定310个增强子变异和53个启动子变异，关联50个COPD候选基因。",
+          "key_findings": [
+            "增强子变异主要改变AP-1/ATF、ETS、GLIS2、TEAD基序，影响信号响应转录程序。",
+            "启动子变异影响GC富集基序及Inr等核心启动子元件，与增强子靶基因互补。",
+            "CRISPRi抑制内源增强子降低NTN4表达，验证其调控功能。"
+          ],
+          "why_it_matters": "为COPD非编码GWAS变异提供功能注释框架，MPRA+CRISPRi流程可迁移至其他复杂疾病，对合成生物学调控元件设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43253212",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Chlamydomonas reinhardtii as a Sustainable Expression System for Monellin and Other Food-Relevant Proteins.",
+            "abstract": "The use of artificial non-caloric sweeteners has become commonplace in the food industry as the consumer's awareness regarding health risks associated with sugar intake has steadily increased. However, some artificial sweeteners have been reported to have long-term detrimental effects on human health, highlighting the need for healthier and safer replacements. In this regard, sweet proteins are promising alternatives to both sugar and artificial sweeteners. Natively produced by tropical plants in Africa and Asia, these proteins are receiving increasing attention for their stronger sweetness compared to carbohydrate-based sugars and their proven safety for human consumption. Due to their remarkable potential for applications in the food industry, there have been several attempts to facilitate the large-scale production of sweet proteins in heterologous hosts. Microalgae hold great potential as sustainable and low-cost bio-factories for the recombinant production of high-value proteins intended for human consumption. In this work, the green microalga Chlamydomonas reinhardtii was used to produce Brazzein, Monellin, and Thaumatin, three sweet proteins of major interest due to their remarkable sweetening power and stability. The obtained transformants were screened for performance at the gene and protein level, with Monellin showing the highest expression levels. Further, the effect of subcellular targeting on sweet protein accumulation was also assessed by using different cell localization peptides, obtaining a yield of 404.19 μg/L for the highest Monellin expressor. This study represents the first attempt to use microalgae for the recombinant production of Monellin and other sweet proteins, expanding the range of available expression systems for their biotechnological production.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43253212/",
+            "journal": "ACS synthetic biology",
+            "authors": "Alzuria, Milito, Femat Pérez, et al.",
+            "published": "2026-12-29",
+            "doi": "10.1021/acssynbio.5c00549"
+          },
+          "score": 55,
+          "score_reason": "微藻表达系统，合成生物学应用常规",
+          "title_cn": "莱茵衣藻作为Monellin及其他食品相关蛋白的可持续表达系统",
+          "one_liner": "首次用莱茵衣藻重组表达三种甜蛋白，Monellin表达最高，产量达404.19 μg/L。",
+          "key_findings": [
+            "在莱茵衣藻中表达Brazzein、Monellin和Thaumatin三种甜蛋白，Monellin表达水平最高。",
+            "通过不同亚细胞定位肽评估定位对积累的影响，最高Monellin产量为404.19 μg/L。",
+            "这是首次利用微藻重组生产Monellin等甜蛋白，拓展了可用表达系统范围。"
+          ],
+          "why_it_matters": "微藻作为低成本可持续生物工厂，为甜蛋白等食品蛋白的规模化生产提供新路径，对合成生物学底盘与食品蛋白表达体系开发有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43252688",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Transplant Immunology in the 21st Century: Mechanisms, Biomarkers, and Therapeutic Frontiers.",
+            "abstract": "Transplantation has greatly improved the treatment of end-stage organ failure, but long-term results are hampered by issues including infection risk, immunological rejection, and the requirement for lifelong immunosuppression. The area is moving toward precision and tolerance-based approaches thanks to recent developments in biotechnology and molecular immunology. This review highlights the functions of dendritic cells and regulatory T cells in fostering tolerance while discussing advances in transplant immunology, including biomarker identification and infection control. For early rejection identification, novel biomarkers such as donor-derived cell-free DNA are essential. Co-stimulation blockade and CAR-Treg treatments are examples of therapeutic advancements, although problems like infection consequences and biomarker validation still exist. Organ transplantation is about to enter a new age characterized by precision, predicting, and tolerance induction.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43252688/",
+            "journal": "Frontiers in bioscience (Landmark edition)",
+            "authors": "Rathored, Budhbaware",
+            "published": "2026-12-18",
+            "doi": "10.31083/FBL49115"
+          },
+          "score": 40,
+          "score_reason": "移植免疫综述，CAR-Treg略相关",
+          "title_cn": "21世纪移植免疫学：机制、生物标志物与治疗前沿",
+          "one_liner": "综述移植免疫学进展，聚焦耐受诱导、生物标志物与新型免疫治疗。",
+          "key_findings": [
+            "树突状细胞与调节性T细胞在诱导移植耐受中发挥关键作用。",
+            "供体来源游离DNA等新型生物标志物可用于早期排斥识别。",
+            "共刺激阻断与CAR-Treg是治疗前沿，但感染风险与标志物验证仍待解决。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者，CAR-Treg与细胞治疗工程化设计可借鉴，且移植耐受与免疫调控是细胞治疗的重要应用方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43252460",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Beyond chromosome counting in routine NIPT: interpreting cfDNA-derived readouts from biological origins to clinical readiness.",
+            "abstract": "Ultra-low-coverage whole-genome sequencing (ulcWGS)-based noninvasive prenatal testing (NIPT) uses cell-free DNA from maternal plasma to screen for common fetal aneuploidies through chromosome-level dosage analysis. However, routine clinical NIPT primarily exploits fetoplacental chromosome-dosage signals, whereas the dominant maternal cfDNA component is largely treated as analytical background despite retaining substantial genomic information. Low-depth NIPT libraries also preserve fragmentomic, coverage-derived and sparse allele-level signals, enabling recovery of additional maternal, placental and fetal information beyond conventional chromosome counting. Realizing this potential depends on whether these readouts can be measured or inferred reproducibly from ultra-low-coverage data, assigned to the relevant biological source, and translated into clinically meaningful decisions. Whether such analytically detectable signals are suitable for clinical reporting further depends on their clinical validity and utility and on the availability of an appropriate confirmatory pathway. From this perspective, routine NIPT can be viewed as a mixed-source, ultra-low-depth measurement system in which the biological origins of maternal and fetoplacental cfDNA shape the interpretation of dosage-based, fragmentomic, coverage-derived and genetic readouts. We further evaluate representative fetal, placental and maternal applications according to analytical reliability, source attribution and clinical readiness. Together, this framework helps define the current boundaries of routine NIPT and provides a structured basis for assessing the translational readiness of emerging applications.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43252460/",
+            "journal": "Critical reviews in clinical laboratory sciences",
+            "authors": "Li, Jiang, Kong, et al.",
+            "published": "2026-12-29",
+            "doi": "10.1080/10408363.2026.2777201"
+          },
+          "score": 38,
+          "score_reason": "NIPT cfDNA解读，临床检测方向",
+          "title_cn": "超越常规NIPT的染色体计数：从生物学来源解读cfDNA读数到临床就绪度评估",
+          "one_liner": "常规NIPT超低深度数据除染色体剂量外，还蕴含母体、胎盘与胎儿的多类可解读信号。",
+          "key_findings": [
+            "低深度NIPT文库保留片段组学、覆盖度及稀疏等位基因信号，可提取染色体计数之外的信息。",
+            "这些信号能否临床报告取决于可重复测量、生物学来源归属及临床有效性与效用。",
+            "作者按分析可靠性、来源归属和临床就绪度评估胎儿、胎盘与母体应用。"
+          ],
+          "why_it_matters": "对合成生物学与诊断开发者而言，该框架有助于判断cfDNA多组学信号能否转化为可落地的检测产品，并明确验证与确认路径。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43251297",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Cisplatin Alters Cell-free DNA Integrity Index Across Multiple Cell Lines With Varying Impact on Cell Viability.",
+            "abstract": "BACKGROUND/AIM: Cell-free DNA (cfDNA) integrity indices offer a valuable, mutation-independent tool for liquid biopsy research. This in vitro study investigated whether cfDNA fragmentation accurately reflects the extent of drug-induced cytotoxicity. To test this, breast cancer (MCF-7, MDA-MB-231) and colon cancer (SW480, HCT-15) cells were treated with either cisplatin or UNC0642, a non-chemotherapeutic synthetic inhibitor of the histone methyltransferase EHMT2 with anti-tumor, anti-proliferative, and pro-apoptotic activities.\nMATERIALS AND METHODS: Cell viability was evaluated using the WST-8 assay. To assess cfDNA fragmentation, the cfDNA integrity index was determined by calculating the ratio of long (247 bp, ALU247) to short (115 bp, ALU115) amplicons in cells treated with cisplatin or UNC0642 using real-time PCR.\nRESULTS: In MCF-7 cells, cisplatin (100 μM) reduced the basal ALU247/ALU115 ratio by an average of 2.7-fold (p=0.18), despite exerting no cytotoxic effect. Conversely, UNC0642 showed a dose-dependent reduction in cell viability in MCF-7 cells, where a 25 μM dose decreased the integrity by an average of 9.3-fold (p=0.07). In MDA-MB-231 cells, cisplatin was effective in reducing cell viability and decreased the cfDNA integrity index by an average of 8.3-fold (p=0.01); in contrast, UNC0642 exhibited a negligible effect (p=0.42), accompanied by a relatively low cytotoxic effect. Interestingly, cisplatin had a substantially greater impact on cfDNA fragmentation in colon cancer cells, even though it impaired cell viability to a lesser extent. Specifically, cisplatin treatment in SW480 cells reduced the integrity index 15-fold compared to controls (p=0.001), while UNC0642 led to a 3.3-fold non-significant reduction (p=0.1). In HCT-15 cells, cisplatin reduced the ALU247/ALU115 ratio by an average of 81-fold (p<0.001), whereas UNC0642 increased cfDNA integrity by an average of 50%, a statistically non-significant change.\nCONCLUSION: Cisplatin-induced cfDNA fragmentation may occur in a cell type-specific manner and does not necessarily reflect metabolic viability.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251297/",
+            "journal": "In vivo (Athens, Greece)",
+            "authors": "Demir, Aksu, Özgür, et al.",
+            "published": "2027-01-01",
+            "doi": "10.21873/invivo.14550"
+          },
+          "score": 35,
+          "score_reason": "cfDNA完整性指标，与合成生物学弱相关",
+          "title_cn": "顺铂改变多种细胞系的游离DNA完整性指数，对细胞活力的影响因细胞类型而异",
+          "one_liner": "顺铂诱导的cfDNA片段化具有细胞类型特异性，且不一定反映代谢活力。",
+          "key_findings": [
+            "用ALU247/ALU115比值评估cfDNA完整性，比较顺铂与EHMT2抑制剂UNC0642。",
+            "MCF-7中顺铂无细胞毒性却使完整性指数降2.7倍；MDA-MB-231中降8.3倍且活力下降。",
+            "结肠癌细胞中顺铂使完整性指数降15倍（SW480）和81倍（HCT-15），但活力受损较轻。"
+          ],
+          "why_it_matters": "提示液体活检中cfDNA完整性指数不能简单等同于药物细胞毒性，设计体外药效与cfDNA标志物研究时需按细胞类型校准。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43252017",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Clonal hematopoiesis and innate immune reprogramming: a proposed genotype-resolved framework for interpretation and laboratory translation.",
+            "abstract": "Clonal hematopoiesis (CH) is increasingly recognized as an interface between somatic evolution, hematopoietic stem-cell biology, inflammation, and systemic disease. Population studies and mechanistic investigations have established its age-related prevalence, association with myeloid malignancy, and links to cardiovascular and other non-hematologic outcomes. However, CH is often treated as a binary exposure, despite evidence that driver genotype, clonal burden, lineage distribution, and tissue environment shape distinct immune consequences. This narrative review organizes the evidence around four interacting dimensions: driver genotype, clone burden, hematopoietic lineage, and disease context. Mechanistic evidence is strongest for TET2-associated NOD-, LRR- and pyrin domain-containing protein 3 (NLRP3)-interleukin-1β (IL-1β) and interleukin-6 (IL-6) signaling, while DNMT3A and TET2 perturbation can also alter mitochondrial DNA integrity and cyclic GMP-AMP synthase (cGAS)-dependent type I interferon signaling in human macrophages. DNMT3A- and TET2-mutant cells exhibit divergent epigenetic and inflammatory responses across cell types and inflammatory settings; JAK2 V617F links Janus kinase-signal transducer and activator of transcription (JAK-STAT) signaling to thrombo-inflammatory phenotypes; and emerging evidence implicates ASXL1, TP53, and PPM1D in additional pathways. Inflammatory resistance in mutant stem and progenitor cells can coexist with amplified or qualitatively altered responses in differentiated progeny. Tissue-specific studies further show that the same genotype may have different consequences across vascular, cardiac, renal, infectious, and tumor microenvironments. We propose that CH is best interpreted as a spectrum of genotype-, clone-burden-, lineage-, and context-dependent immune-inflammatory states rather than as a uniform pro-inflammatory condition. Laboratory translation requires alignment of sequencing validity, variant allele fraction (VAF), clonal architecture, hematologic phenotype, immune readouts, clinical context, and longitudinal behavior. Emerging machine-learning approaches may support variant prioritization, risk triage, and cell-free DNA source attribution, but they are not yet validated to predict genotype-specific innate immune phenotypes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43252017/",
+            "journal": "Frontiers in immunology",
+            "authors": "Yu, Chen, Hua, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fimmu.2026.2013820"
+          },
+          "score": 35,
+          "score_reason": "克隆造血免疫，非核心",
+          "title_cn": "克隆性造血与先天免疫重编程：基因型分辨的解释与实验室转化框架",
+          "one_liner": "综述提出克隆性造血应按驱动基因型、克隆负荷、谱系与疾病背景四维解读，而非二元暴露。",
+          "key_findings": [
+            "TET2 经 NLRP3-IL-1β/IL-6 通路促炎，DNMT3A/TET2 可影响线粒体 DNA 与 cGAS-I 型干扰素信号。",
+            "JAK2 V617F 关联 JAK-STAT 与血栓炎症表型；ASXL1、TP53、PPM1D 涉及其他通路。",
+            "突变干/祖细胞可具炎症抗性，而分化子代反应增强或质变；同一基因型在不同组织后果不同。"
+          ],
+          "why_it_matters": "为 CH 相关免疫表型研究提供基因型分辨框架，提示测序 VAF、克隆结构、免疫读出与临床背景需联合解读，对免疫细胞工程与疾病模型设计有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43251700",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Practical recommendations for selecting CNV detection tools and optimizing parameters in sWGS cfDNA analysis.",
+            "abstract": "BackgroundCell-free DNA (cfDNA)-based copy number variation (CNV) detection via shallow whole-genome sequencing (sWGS) is a promising approach for non-invasive cancer monitoring. However, selecting appropriate bioinformatics tools and optimizing key parameters such as bin size remain challenging for clinical implementation.ObjectiveTo provide practical recommendations for selecting and configuring CNV detection tools for low-coverage cfDNA data.MethodsThree tools (WisecondorX, IchorCNA, and CNVkit) were evaluated on two oncological datasets: a clinical dataset (DHM, n = 17; eight cancer and nine control samples; 0.9-1.7x coverage) and a public dataset (FinaleDB, n = 286; 143 cancer and 143 control samples; 0.7-2.7x coverage). Performance was assessed via robustness to sub-sampling, bin size variation (50-500 kb), and biological plausibility metrics.ResultsWisecondorX produced the fewest CNV calls in controls and showed the strongest tumor-to-control discrimination. IchorCNA provided complementary tumor fraction estimation with high cross-tool concordance (Spearman ρ = 0.956). CNVkit produced the most CNV calls in controls at the tested coverage levels (0.7-2.7x), consistent with reported limitations below 10x coverage.ConclusionsThe appropriate tool depends on the intended analysis. Therefore, a practical recommendation matrix for tool and parameter selection based on coverage level and analytical goals is provided, offering laboratories implementation guidance for cfDNA-based CNV analysis.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251700/",
+            "journal": "Tumour biology : the journal of the International Society for Oncodevelopmental Biology and Medicine",
+            "authors": "Simon, von Braun, Bronkhorst, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1177/14230380261519109"
+          },
+          "score": 32,
+          "score_reason": "cfDNA CNV工具评估，临床生信",
+          "title_cn": "sWGS cfDNA 分析中 CNV 检测工具选择与参数优化的实用建议",
+          "one_liner": "低覆盖 cfDNA 数据中，WisecondorX 区分肿瘤与对照最强，IchorCNA 可补充肿瘤分数估计，CNVkit 在低覆盖下假阳性偏多。",
+          "key_findings": [
+            "在 0.9-1.7x 临床数据与 0.7-2.7x 公共数据上评估了 WisecondorX、IchorCNA、CNVkit 三种工具。",
+            "WisecondorX 在对照中 CNV 检出最少、肿瘤-对照区分最强；IchorCNA 肿瘤分数估计与跨工具一致性高（ρ=0.956）。",
+            "CNVkit 在 0.7-2.7x 覆盖下对照 CNV 检出最多，与已知 10x 以下覆盖局限一致；bin size 50-500 kb 变化被纳入评估。"
+          ],
+          "why_it_matters": "为液体活检 cfDNA 低覆盖 CNV 分析提供工具与 bin size 选择矩阵，可直接指导实验室建立 sWGS 检测流程与参数配置。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43251263",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Immediate and Late Genotoxic and Radiosensitizing Effects of Cisplatin in Murine Cells In Vivo.",
+            "abstract": "BACKGROUND/AIM: Cisplatin (cis-Pt) is a bifunctional antineoplastic agent widely used for the treatment of various types of cancer. In a cell-free model, cis-Pt substitution substantially increased the number of gamma-radiation-induced DNA breaks, demonstrating that OH radicals and hydrated electrons can induce both DNA single- and double-strand breaks. However, the kinetics of radiosensitizing effects have not been established in normal tissues in vivo. The objectives of this study were to determine the immediate effects of cis-Pt on DNA damage and radiosensitization in mouse tissues in vivo and to elucidate the long-term effect of cis-Pt on ionizing radiation-induced micronuclei formation in murine normoblasts in vivo.\nMATERIALS AND METHODS: The kinetics of early DNA damage induction and early radiosensitization with cis-Pt were evaluated using single-cell gel electrophoresis in mouse leukocytes and bone marrow cells in vivo, respectively. To evaluate radiosensitization, micronuclei formation and cytotoxicity in mouse normoblasts were assessed in vivo.\nRESULTS: A rapid and significant increase in the degree of DNA damage was observed starting at 10 min after cis-Pt treatment, which plateaued at 40 min after treatment. This increase fluctuated slightly until 240 min after treatment, and at 360 min after treatment, it clearly decreased, although it remained significant compared with the value prior to cis-Pt administration. The early radiosensitization index of cis-Pt based on the area beneath the curve of the frequency of tail migration was 2.7. Cis-Pt exerted an inhibitory effect with radiation in terms of micronuclei induction and a near additive effect on cytotoxicity in murine normoblasts in vivo.\nCONCLUSION: The genotoxic and radiosensitizing effects of cis-Pt were very clear immediately after treatment, resulting in a synergistic effect on DNA damage production. However, the combined treatment had a late inhibitory effect on total micronuclei induction, but a synergistic increase occurred during the late peak of micronucleated reticulocyte (MN-RET) induction, in addition to causing a nearly additive effect on cell toxicity.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43251263/",
+            "journal": "In vivo (Athens, Greece)",
+            "authors": "Cruz-Vallejo, Ortiz-Muñiz, Cervantes-Ríos, et al.",
+            "published": "2027-01-01",
+            "doi": "10.21873/invivo.14549"
+          },
+          "score": 30,
+          "score_reason": "顺铂放射增敏，非关注领域",
+          "title_cn": "顺铂在小鼠体内细胞的即时与晚期遗传毒性及放射增敏效应",
+          "one_liner": "顺铂处理后即刻产生显著DNA损伤与放射增敏，但晚期对微核诱导呈抑制性。",
+          "key_findings": [
+            "顺铂处理后10分钟DNA损伤即显著升高，40分钟达平台，360分钟明显下降但仍高于基线。",
+            "基于尾迁移频率曲线下面积的早期放射增敏指数为2.7，显示协同DNA损伤效应。",
+            "联合处理晚期抑制总微核诱导，但在MN-RET晚期峰值出现协同增加，细胞毒性近相加。"
+          ],
+          "why_it_matters": "为顺铂联合放疗的时序设计提供体内动力学依据，提示早期增敏与晚期微核抑制的差异，对DNA损伤修复与遗传毒性评估有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43252659",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Liquid Biopsy in Crohn's Disease: From Circulating Biomarkers to Multi-Omics Integration for Precision Medicine.",
+            "abstract": "Inflammatory bowel diseases (IBD) are chronic inflammatory conditions of the digestive tract, mainly represented by Crohn's disease (CD) and ulcerative colitis (UC). CD is driven by complex aetiopathophysiological mechanisms which include immune dysfunction, alteration in gut microbiota, genetic predispositions and environmental factors. Diagnosis and severity scoring, through imaging and endoscopy, are often limited by the subjective determination of disease activity indices, with scores dictating management. Liquid biopsy (LB) represents an emerging non-invasive approach for objective and continuous disease assessment. This methodology facilitates the isolation of circulating cell-free DNA (ccfDNA) from peripheral blood, enabling the simultaneous assessment of circulating exosomes, their cargo (microRNA) and inflammation-related molecules. Recent progress incorporates fragmentomics, the structural analysis of ccfDNA and the interpretation and integration of multi-omics models. These powerful combined approaches, driven by machine learning, could become essential for modern precision medicine, supporting the development of highly specific, individualised and predictive biomarkers for therapeutic response. This review discusses the role of LB in the management of patients with IBD and explores the future opportunities in precision medicine.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43252659/",
+            "journal": "Frontiers in bioscience (Scholar edition)",
+            "authors": "Fuschillo, Esposito, Sahnan, et al.",
+            "published": "2026-11-13",
+            "doi": "10.31083/FBS51203"
+          },
+          "score": 30,
+          "score_reason": "克罗恩病液体活检，弱相关",
+          "title_cn": "克罗恩病液体活检：从循环生物标志物到多组学整合的精准医学",
+          "one_liner": "综述液体活检在克罗恩病管理中的应用，并展望多组学与机器学习整合的精准医学前景。",
+          "key_findings": [
+            "液体活检可无创分离外周血游离DNA，并同步检测外泌体、microRNA及炎症相关分子。",
+            "片段组学与多组学模型结合机器学习，有望构建高特异性、个体化的疗效预测标志物。",
+            "影像与内镜的疾病活动度评分主观性较强，液体活检提供客观、连续评估的替代路径。"
+          ],
+          "why_it_matters": "对合成生物学背景研究者，游离DNA片段组学与多组学建模可迁移至生物标志物开发与诊断工具设计，值得关注其技术路线与数据整合方法。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43250965",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Producer-Specific Cell-Free Supernatants from Bacillus licheniformis and Lactiplantibacillus plantarum Differentially Potentiate Antibiotics and Attenuate Biofilms in Multidrug-Resistant Pathogens.",
+            "abstract": "MDR infections require complementary antibiotics, and CFS may contain bioactive components. This study evaluated CFS from mutagenized Bacillus licheniformis UV-MN-HN-8 (BL-CFS) and Lactiplantibacillus plantarum FH185 (LP-CFS) against methicillin-susceptible Staphylococcus aureus (MSSA), Klebsiella pneumoniae, and Pseudomonas aeruginosa. CFS activity was assessed by broth microdilution, checkerboard assays, growth kinetics, biofilm formation and established-biofilm assays, biochemical attribution, HPLC, LC-MS/MS, biofilm-matrix analysis, and RT-qPCR. BL-CFS showed lower MICs than LP-CFS against MRSA (6.33 ± 0.14 vs 12.58 ± 0.14% v/v), K. pneumoniae (3.17 ± 0.07 vs 6.33 ± 0.14%), and P. aeruginosa (6.33 ± 0.14 vs 12.58 ± 0.14%; p = 0.100). BL-CFS produced FICI values of 0.38 ± 0.03, 0.31 ± 0.02, and 0.50 ± 0.02, with 8.0 ± 1.2-, 10.7 ± 1.5-, and 5.3 ± 0.9-fold antibiotic MIC reductions, respectively. At ¼ MIC, BL-CFS inhibited biofilm formation by 68.4 ± 2.3%, 84.1 ± 1.7%, and 47.6 ± 2.9%, while established-biofilm viability decreased by 1.8 ± 0.3, 2.1 ± 0.3, and 1.2 ± 0.2 log10 CFU/mL. Under the tested CFS-antibiotic combination regimens, established-biofilm viability reductions were 2.9 ± 0.4, 3.4 ± 0.5, and 2.2 ± 0.3 log10 CFU/mL, respectively (p < 0.001 versus untreated established biofilms). Proteinase K reduced BL-CFS activity to 18.7 ± 2.4%, whereas neutralization left 31.5 ± 3.6% LP-CFS activity. HPLC and LC-MS/MS supported bacitracin A in BL-CFS, whereas LP-CFS showed an organic-acid-associated profile. Both CFS reduced eDNA and EPS and altered the expression of virulence-, adhesion-, quorum-sensing-, and biofilm-associated transcripts (p < 0.001 versus untreated controls). Distinct extracellular profiles were associated with different antimicrobial and checkerboard interaction patterns, as well as biofilm, matrix, and transcriptional outcomes. These findings support producer-specific CFS characterization and activity-guided validation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43250965/",
+            "journal": "Microbial pathogenesis",
+            "authors": "Ahmad, Shafique, Saleem, et al.",
+            "published": "2026-12-28",
+            "doi": "10.1016/j.micpath.2026.108989"
+          },
+          "score": 28,
+          "score_reason": "无细胞上清抗菌，非核心方向",
+          "title_cn": "地衣芽孢杆菌与植物乳植杆菌无细胞上清液对多重耐药病原菌的差异化抗生素增效及生物膜清除作用",
+          "one_liner": "两种益生菌无细胞上清液可差异化增效抗生素并清除多重耐药菌生物膜，BL-CFS 活性更强。",
+          "key_findings": [
+            "BL-CFS 对 MRSA、肺炎克雷伯菌和铜绿假单胞菌的 MIC 均低于 LP-CFS，约为后者一半。",
+            "BL-CFS 与抗生素联用 FICI 为 0.31–0.50，抗生素 MIC 降低 5.3–10.7 倍，已建生物膜活菌降 2.2–3.4 log10。",
+            "BL-CFS 活性主要被蛋白酶 K 削弱，LC-MS/MS 支持含杆菌肽 A；LP-CFS 呈有机酸相关谱。"
+          ],
+          "why_it_matters": "为多重耐药菌感染提供无细胞上清液与抗生素联用的增效策略，并提示需按生产菌株分别表征活性组分，对合成生物学改造益生菌产物有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:ce666afad5903d2e",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+            "abstract": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case. A federal appeals court for the federal ...",
+            "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-29",
+            "doi": null
+          },
+          "score": 62,
+          "score_reason": "mRNA专利诉讼，Moderna胜诉",
+          "title_cn": "Moderna 在针对 Roivant 与 Arbutus 的专利上诉案中胜诉",
+          "one_liner": "美国联邦上诉法院支持 Moderna，其或无需再向 Roivant 与 Arbutus 支付专利和解金。",
+          "key_findings": [
+            "上诉法院在备受关注的专利案中支持 Moderna",
+            "Moderna 可能无需继续向 Roivant 与 Arbutus 支付和解金",
+            "案件涉及 Moderna 的 Covid-19 疫苗相关专利"
+          ],
+          "why_it_matters": "mRNA 疫苗核心专利归属与许可费格局可能生变，对从事 mRNA 递送与 LNP 相关研发的团队评估专利风险与授权策略有参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:d8680a717847db06",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+            "abstract": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+            "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-29",
+            "doi": null
+          },
+          "score": 45,
+          "score_reason": "临床AI综述，非核心领域",
+          "title_cn": "2026年医疗AI爆发：研究者如何用证据回应",
+          "one_liner": "STAT 邀请专家盘点 2026 年临床 AI 领域最重要的研究论文及其意义。",
+          "key_findings": [
+            "专家提名 2026 年临床 AI 领域最重要论文",
+            "聚焦研究者如何以证据回应 AI 爆发",
+            "属年度回顾性盘点，非单一试验结果"
+          ],
+          "why_it_matters": "临床 AI 证据格局可提示合成生物学与生物医药研发中 AI 辅助设计、数据合规与验证路径的走向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:c15a2a36043b116c",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+            "abstract": "Access to drug prevention education often depends on where a young person goes to school.",
+            "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-29",
+            "doi": null
+          },
+          "score": 22,
+          "score_reason": "公共卫生政策评论，弱相关",
+          "title_cn": "观点：我们教会了美国人戒烟，也能对毒品做到同样的事",
+          "one_liner": "STAT 评论文章呼吁像控烟一样普及毒品预防教育，指出其可及性取决于学生所在学校。",
+          "key_findings": [
+            "文章主张借鉴美国控烟经验，推动毒品预防教育普及。",
+            "毒品预防教育的可及性常取决于年轻人就读的学校。",
+            "属观点评论，未提供具体数据或政策方案。"
+          ],
+          "why_it_matters": "对合成生物学背景读者而言，这是公共卫生政策层面的观点，与药物研发、CRISPR、mRNA 等技术方向关联较弱，仅作背景了解即可。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:bfa30a71c7d2b1b2",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "3 questions about drug and addiction policy to watch",
+            "abstract": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+            "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-29",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "成瘾政策话题，弱相关",
+          "title_cn": "值得关注的药物与成瘾政策三大问题",
+          "one_liner": "美国药物过量死亡已回落至疫情前水平，但成瘾专家担忧治疗经费削减与毒品供应新趋势。",
+          "key_findings": [
+            "药物过量死亡人数已回到疫情前水平",
+            "成瘾专家担忧治疗相关经费被削减",
+            "毒品供应出现新趋势，需持续监测"
+          ],
+          "why_it_matters": "成瘾治疗与药物政策直接影响新药研发与市场准入；深圳合成生物学团队若布局成瘾或疼痛相关管线，需关注美国政策与供应端变化。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": [
+        {
+          "item": {
+            "id": "nhsa:cb31a2c44496bb94",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "åæç±»çç©è¯é¦æ¬¡å ¨å½éé ä¸´åºä¸»æµäº§åæ®éä¸­é",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ åæç±»çç©è¯é¦æ¬¡å ¨å½éé ä¸´åºä¸»æµäº§åæ®éä¸­é --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->åæç±»çç©è¯é¦æ¬¡å ¨å½éé ä¸´åºä¸»æµäº§åæ®éä¸­éend--> æ¥æï¼2026-12-29 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->2026å¹´12æ29æ¥ï¼åå éæä½ç±»çç©è¯å ¨å½èçéè´­ï¼ä»¥ä¸ç®ç§°âåæééâï¼å¨å®å¾½åè¥å¼æ ï¼8ä¸ªåæç±»æ³¨å°ååç§å ¨é¨éè´­æåãå ¨å½å ±7000ä½å®¶å»è¯æºæåä¸ï¼éè´­éæ±é1460å¤ä¸æ¯ï¼25å®¶ä¼ä¸ç50ä¸ªäº§åææ ï¼24å®¶ä¼ä¸ç45ä¸ªäº§åæä¸­éãæ¬æ¬¡ééæ¯åæç±»çç©è¯é¦æ¬¡å ¨å½ééãåæééçº³å ¥çä¸»è¦æ¯ä¸´åºä½¿ç¨æçãä¾åºç»æå¤å ãå¸åºè¾¾å°ä¸å®è§æ¨¡çåç§ï¼å æ¬é¿è¾¾æ¨åæãè´ä¼ç åæã",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/29/art_14_23797.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-29",
+            "doi": null
+          },
+          "score": 88,
+          "score_reason": "单抗首次全国集采，影响生物药定价",
+          "title_cn": "单抗类生物药首次全国集采，临床主流产品普遍中选",
+          "one_liner": "2026年12月29日单抗类生物药首次全国集采开标，8个注射剂品种全部采购成功，临床主流产品普遍中选。",
+          "key_findings": [
+            "8个单抗类注射剂品种全部采购成功，全国7000余家医药机构参与，采购需求1460多万支。",
+            "25家企业50个产品投标，24家企业45个产品拟中选，临床主流产品普遍中选。",
+            "纳入品种为临床使用成熟、供应结构多元、市场规模较大的品种，含阿达木单抗、贝伐珠单抗等。"
+          ],
+          "why_it_matters": "单抗集采落地将重塑生物药价格与供应格局，合成生物学背景研究者可关注抗体表达、工艺成本及替代性生物药研发机会。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "nhsa:6fa5a64106cd6e0b",
+            "source": "nhsa",
+            "source_label": "国家医保局 · 医保动态",
+            "tier": "official",
+            "title": "åå°å¤æªå¹¶ä¸¾æ¨å¨ç«é¡¹æåè½å°è§æ",
+            "abstract": "å½å®¶å»çä¿éå± å»ä¿å¨æ åå°å¤æªå¹¶ä¸¾æ¨å¨ç«é¡¹æåè½å°è§æ --> 1å»ä¿æ°é»/col/col5/index.htmlå»ä¿å¨æ/col/col14/index.html é¦é¡µ > å»ä¿æ°é» > å»ä¿å¨æ è§åä¿æ¤è²ï¼ begin-->åå°å¤æªå¹¶ä¸¾æ¨å¨ç«é¡¹æåè½å°è§æend--> æ¥æï¼2026-12-30 è®¿é®æ¬¡æ°ï¼ å­å·ï¼[ å¤§ ä¸­ å° ] begin-->ä½ä¸ºæ·±åå»çæå¡ä»·æ ¼æ¹é©çéè¦å¶åº¦æ§å®æï¼è¿å¹´æ¥å½å®¶å»ä¿å±æç»­æå¯¼åå°æ¨å¨ç«é¡¹æåå¯¹æ¥è½å°ï¼å®ç°å ¨å½ä»·æ ¼é¡¹ç®ä»âæ¹è¨âèµ°åâæ®éè¯âãç®åï¼40æ¹æåå·²å ¨é¢å°åï¼åå°å´ç»âæä¹è½ãæä¹è®­ãæä¹ç¨âï¼æ¢ç´¢åºä¸æ¹å¡å®ææçè½å°ä¸¾æªãä¸ãå»ºæºå¶ãå¶è§ç¨ï¼è®©è½å°æç« å¯å¾ªä½ä¸ºæ·±åå»çæå¡ä»·æ ¼æ¹é©è¯ç¹çä»½ï¼å èå¤éè¿å»ºç«âè¯ä¼°âæµç®âè°ä»·âçæµâé­ç¯ï¼å°å¹´åº¦è°ä»·ä¸ç«é¡¹æåè½å°ç»ç­¹æ¨è¿",
+            "url": "https://www.nhsa.gov.cn/art/2026/12/30/art_14_23802.html",
+            "journal": "国家医保局 · 医保动态",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "立项指南落地属常规政策推进",
+          "title_cn": "各地多措并举推动立项指南落地见效",
+          "one_liner": "国家医保局推动40批立项指南全面印发，各地探索落地举措，实现价格项目全国统一。",
+          "key_findings": [
+            "40批立项指南已全面印发，推动价格项目从“方言”走向“普通话”。",
+            "各地围绕“怎么落、怎么训、怎么用”探索务实落地举措。",
+            "内蒙古等试点省份建立“评估—测算—调价—监测”闭环，统筹年度调价与指南落地。"
+          ],
+          "why_it_matters": "立项指南统一全国医疗服务价格项目，直接影响合成生物学相关检测、治疗项目的定价与医保准入路径，深圳企业需关注本地落地节奏。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": []
+    }
+  ]
+}
