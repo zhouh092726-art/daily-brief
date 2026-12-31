@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:13:48.280463+08:00",
+  "fetched_ids": [
+    "pubmed:43248959",
+    "pubmed:43251787",
+    "pubmed:43258007",
+    "pubmed:43250182",
+    "pubmed:43257722",
+    "pubmed:43254488",
+    "pubmed:43252620",
+    "pubmed:43251297",
+    "pubmed:43251263",
+    "pubmed:43246135",
+    "pubmed:43245044",
+    "pubmed:43257919",
+    "pubmed:43257851",
+    "pubmed:43256924",
+    "pubmed:43255154",
+    "pubmed:43256085",
+    "pubmed:43254621",
+    "pubmed:43254121",
+    "pubmed:43253844",
+    "pubmed:43253212",
+    "pubmed:43252460",
+    "pubmed:43251310",
+    "pubmed:43251073",
+    "pubmed:43250965",
+    "pubmed:43250778",
+    "pubmed:43250669",
+    "pubmed:43244966",
+    "pubmed:43244904",
+    "pubmed:43244363",
+    "pubmed:43243979",
+    "pubmed:43243828",
+    "pubmed:43243603",
+    "pubmed:43256192",
+    "pubmed:43254031",
+    "pubmed:43257217",
+    "pubmed:43252679",
+    "pubmed:43245854",
+    "pubmed:43252688",
+    "pubmed:43255394",
+    "pubmed:43255509",
+    "pubmed:43251207",
+    "pubmed:43255338",
+    "pubmed:43252017",
+    "pubmed:43251991",
+    "pubmed:43249481",
+    "pubmed:43248392",
+    "pubmed:43248270",
+    "pubmed:43247901",
+    "pubmed:43247680",
+    "pubmed:43247201",
+    "pubmed:43247197",
+    "pubmed:43246890",
+    "pubmed:43246693",
+    "pubmed:43246676",
+    "pubmed:43246626",
+    "pubmed:43246586",
+    "pubmed:43246392",
+    "pubmed:43246284",
+    "pubmed:43254649",
+    "pubmed:43245420",
+    "pubmed:43248616",
+    "pubmed:43255760",
+    "pubmed:43252659",
+    "pubmed:43254964",
+    "pubmed:43251700",
+    "biorxiv:10.64898/2026.12.22.776148",
+    "rss:739f47dac665a109",
+    "rss:ce666afad5903d2e",
+    "rss:56a1970c7710071e",
+    "rss:b0eb0099a604f6f1",
+    "rss:b1ffd410add3f84d",
+    "rss:8dc358a7a89f24d4",
+    "rss:45e4a991007e2e84",
+    "rss:c1c2afb21a069936",
+    "rss:58ff7a5dd5f819ef",
+    "rss:8ff816f878de6144",
+    "rss:41f8e18ceafb8f16",
+    "rss:9ecfd3d9f363d3b3",
+    "rss:a340b8a82b0f6cf0",
+    "rss:1fbdc7ff97c930c8",
+    "rss:6a0a1b4d10dfd5ce",
+    "rss:662eb479c857209a",
+    "rss:b191a9bfedc3caae",
+    "rss:f6af08ab41cc1966",
+    "rss:076634610e52936f",
+    "rss:dcd7d103896d730a",
+    "rss:7c9adee0393c6f7d",
+    "rss:fc297b02839c171f",
+    "rss:491655a81c6b8cd6",
+    "rss:c15a2a36043b116c",
+    "rss:d8680a717847db06",
+    "rss:bfa30a71c7d2b1b2",
+    "rss:929b0eedb43011f2",
+    "rss:926805f7dc6ba26c",
+    "rss:9cc8672332a5add1",
+    "rss:f5af381bbbac1504",
+    "ema:eed1f62ed2f30415",
+    "ema:0be6b337de6d4d53",
+    "ema:26b30e3815277e43",
+    "ema:5264ffac78e5bda8",
+    "ema:70764ba06bbf4eee",
+    "ema:78c108dc8763d76d",
+    "ema:50deb688febcdc0e",
+    "ema:6a77bcd4c888388a",
+    "ema:701339d2de292656",
+    "pbc:0c86b9242e277a74",
+    "pbc:95124d147c5a9d26",
+    "pbc:98d49a881ffe105b",
+    "pbc:acb090c2b240eccc",
+    "pbc:b823dc131424bb7b",
+    "pbc:26dad83b3043ed32",
+    "pbc:ae618d6cce2e2f62",
+    "pbc:bec0ccf0dd135d47",
+    "pbc:d621895772e4a374",
+    "pbc:f02bbef697956cd6",
+    "pbc:2e772b6f9168239e",
+    "pbc:d39897bcf74b423e",
+    "pbc:5d8a9d9db02c3daf",
+    "pbc:6edd207e1c39ca92",
+    "pbc:905adcfa13c6a477",
+    "nhsa:6fa5a64106cd6e0b",
+    "nhsa:cb31a2c44496bb94",
+    "nhsa:5d958eaf66163163",
+    "nhsa:ff39262c8d8989e8",
+    "nhsa:095e01ecbceb3235",
+    "nhsa:79cf007b25a86f3a",
+    "nhsa:0d416c2dedeb4f54",
+    "nhsa:1981babad78f9621",
+    "nhsa:96d5aeee541ee96d",
+    "nhsa:d8e1d50d8589246a",
+    "rss:b8db9f7af6da9bd5",
+    "rss:77d701e99377f9e0",
+    "rss:84e64b8c45edc5d5",
+    "rss:41c378d804a40b71",
+    "rss:b1d8e2fc810ad21f",
+    "rss:6ec55bfb4cfd286e",
+    "rss:da1f23461aa4016a",
+    "rss:0b22b90d4ddf7cea",
+    "rss:868e80f65a3f59f7",
+    "rss:95749477a11e67d7",
+    "rss:437a20e94453bd68",
+    "rss:3dfa03991d1692be",
+    "rss:078ad3d70f5016fd",
+    "rss:2b3a80b64ce1079c",
+    "rss:cbdb601d84dcebf2",
+    "rss:243cbc46da2c19e3",
+    "rss:dc1210b83ca6e8f2",
+    "rss:d437024c60f89a44",
+    "rss:d4af203ac5fa2e4c",
+    "rss:009465c8c00a120f",
+    "rss:5191831283b6d160",
+    "rss:1749a4ff601a0319",
+    "rss:c1c842cc283e6099",
+    "rss:c2462eb4ade4bb40",
+    "rss:301a8f4ac4673726",
+    "rss:b7a235e5806cfc52",
+    "rss:602bde816290736e",
+    "rss:93689718e36227a2",
+    "rss:8312c4346136d52d",
+    "rss:53ab39a537ade319",
+    "rss:0070b15f66bc9bb1",
+    "rss:8c70d96b63b0e14f",
+    "rss:c70cf2aba8077407",
+    "rss:d4f028b93c8f34eb",
+    "rss:7b4efa7fa5dbcb16",
+    "rss:5bbc571792715d9f",
+    "rss:04db437ce71d72f6"
+  ],
+  "stats": {
+    "fetched": 167,
+    "new_items": 27,
+    "kept": 21,
+    "mock": false
+  },
+  "sections": [
+    {
+      "id": "papers",
+      "title": "文献 · 合成生物学",
+      "cards": [
+        {
+          "item": {
+            "id": "pubmed:43255338",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "The Cas9-RT-pegRNA junction regulates scaffold readthrough in prime editing.",
+            "abstract": "Prime editing enables diverse genome modifications, but unintended insertions of the prime editing guide RNA (pegRNA) scaffold can compromise editing product purity. This problem is exacerbated in evolved prime editors such as PE6d, optimized for structured reverse-transcription templates (RTTs). Here, we determine the cryo-EM structure of PE6d in a reverse-transcription termination state and show that its evolved reverse transcriptase (RT) exhibits enhanced template-primer engagement and accelerated DNA synthesis. We identify the Cas9-RT-pegRNA junction as a control point for pegRNA-scaffold readthrough: perturbing it reduces scaffold-derived insertions in cells without compromising intended editing. These effects extend to the AI-designed prime editor PE8d, identifying Cas9-RT-pegRNA junction engineering as a strategy for improving prime-editing outcomes.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43255338/",
+            "journal": "Research square",
+            "authors": "Lapinaite, King, Anteneh, et al.",
+            "published": "2026-12-14",
+            "doi": "10.21203/rs.3.rs-11168393/v1"
+          },
+          "score": 82,
+          "score_reason": "先导编辑支架通读机制，重要",
+          "title_cn": "Cas9-RT-pegRNA 连接区调控先导编辑中的支架通读",
+          "one_liner": "解析 PE6d 冷冻电镜结构，发现 Cas9-RT-pegRNA 连接区是 pegRNA 支架通读的控制点。",
+          "key_findings": [
+            "PE6d 逆转录终止态冷冻电镜结构显示其 RT 模板-引物结合增强、DNA 合成加速。",
+            "扰动 Cas9-RT-pegRNA 连接区可减少细胞内支架来源插入，且不影响预期编辑。",
+            "该效应同样适用于 AI 设计的 PE8d，提示连接区工程可改善先导编辑产物纯度。"
+          ],
+          "why_it_matters": "先导编辑产物纯度是临床转化的关键瓶颈；连接区工程为降低支架插入、提升编辑纯度提供可操作策略，对基因编辑工具优化有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43254031",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "PreciCE: Precision engineering of cell fates via data-driven multi-gene control of transcriptional networks.",
+            "abstract": "Directed differentiation of stem cells is essential for regenerative medicine and cell-based applications, yet current approaches remain inefficient, imprecise, and reliant on trial and error. Here, we present precision cell-fate engineering (PreciCE), a unified platform for data-driven, multi-gene control of transcriptional networks. We developed bidirectional CRISPR systems based on dCas12a, Cas13d, and dCas9 that simultaneously activate and repress multiple genes. To navigate the combinatorial complexity of multi-gene regulation, we developed a machine-learning algorithm that uses single-cell RNA sequencing data to predict perturbation sets for converting a starting cell type into a desired target state. During early stem cell differentiation, PreciCE suppressed alternative fates and increased lineage specificity. To demonstrate the potential of this technology, algorithm-predicted simultaneous modulation of six transcription factors programmed human pluripotent stem cells into posterior second heart field mesoderm progenitors. PreciCE therefore establishes a synthetic-biology framework for predictable and precise engineering of cell identity.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43254031/",
+            "journal": "Molecular cell",
+            "authors": "Magnusson, Roohani, Stauber, et al.",
+            "published": "2026-12-24",
+            "doi": "10.1016/j.molcel.2026.12.007"
+          },
+          "score": 78,
+          "score_reason": "多基因CRISPR调控细胞命运，重要",
+          "title_cn": "PreciCE：基于数据驱动的多基因转录网络调控实现细胞命运的精准工程化",
+          "one_liner": "PreciCE 结合双向 CRISPR 与机器学习，预测多基因扰动组合，实现干细胞命运的精准定向分化。",
+          "key_findings": [
+            "基于 dCas12a、Cas13d 和 dCas9 构建双向 CRISPR 系统，可同时激活和抑制多个基因。",
+            "机器学习算法利用单细胞 RNA 测序数据预测扰动组合，将起始细胞类型转化为目标状态。",
+            "算法预测同时调控 6 个转录因子，将人多能干细胞编程为后第二心场中胚层祖细胞。"
+          ],
+          "why_it_matters": "为合成生物学提供可预测的多基因调控框架，可加速干细胞定向分化与细胞治疗研发，对深圳细胞工程与再生医学产业有直接参考价值。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43258007",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM.",
+            "abstract": "UDP-glucose ceramide glucosyltransferase (UGCG), a Golgi-resident enzyme, catalyzes the first committed step of glycosphingolipid biosynthesis by generating glucosylceramide. UGCG inhibition is a therapeutic strategy for Gaucher disease, Parkinson's disease, cancer, and inflammatory disorders. Here, we identify cornichon homolog 4 (CNIH4) as a potential UGCG trafficking chaperone and determine cryoelectron microscopy structures of human UGCG in the apo state and in complexes with CNIH4, eliglustat/UDP-glucose, venglustat/UDP-glucose, TP-060, and glucosylceramide using a designed protein binder. UGCG comprises three transmembrane-helices (TMs) and a Rossmann-fold catalytic domain. CNIH4 and UGCG interact via their TMs and disruption of the UGCG-CNIH4 interface abolishes CNIH4 binding and affects the trafficking of UGCG. The TMs of UGCG form a lateral membrane-entry pathway that channels ceramide from the membrane into the catalytic center while the cytosolic domain coordinates UDP-glucose. The structures further reveal distinct inhibitor-binding modes, providing a molecular framework for glycosphingolipid biosynthesis and structure-guided therapeutic development.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43258007/",
+            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+            "authors": "Li, Pan, Subramaniyan, et al.",
+            "published": "2027-01-05",
+            "doi": "10.1073/pnas.2632413124"
+          },
+          "score": 72,
+          "score_reason": "蛋白设计+冷冻电镜解析酶结构",
+          "title_cn": "蛋白设计与冷冻电镜揭示人UGCG介导葡萄糖神经酰胺合成的分子基础",
+          "one_liner": "冷冻电镜解析人UGCG多种状态结构，揭示CNIH4为转运伴侣及抑制剂结合模式。",
+          "key_findings": [
+            "鉴定CNIH4为UGCG潜在转运伴侣，破坏其跨膜界面影响UGCG转运。",
+            "UGCG跨膜螺旋形成侧向膜入口通道，将神经酰胺导入催化中心。",
+            "解析eliglustat、venglustat、TP-060等抑制剂的差异化结合模式。"
+          ],
+          "why_it_matters": "UGCG是戈谢病、帕金森病、癌症等治疗靶点；该结构框架可直接指导合成生物学改造与结构导向药物设计。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43256085",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineered living materials for next-generation electronics.",
+            "abstract": "Over the past 25 years, synthetic biology has matured from proof-of-concept circuit designs into a rigorous engineering discipline. This foundational progress enabled a pivotal advancement in 2014 through the integration of synthetic biology with materials science, leading to the development of engineered living materials (ELMs). In ELMs, living cells transcend their traditional role as production units to become integral, functional constituents that endow materials with programmable, life-like properties, including self-healing and environmental responsiveness. This review traces the progress in the field of ELMs and examines their subsequent convergence with flexible bioelectronics, which has given rise to ELM-integrated electronic devices. Within these device architectures, the incorporation of engineered living cells transforms conventionally inert electronic components into dynamic, adaptive systems capable of sensing, diagnosis, and autonomous repair.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43256085/",
+            "journal": "mLife",
+            "authors": "Peng, Zhang, Zhang, et al.",
+            "published": "2026-12-29",
+            "doi": "10.1002/mlf2.70130"
+          },
+          "score": 68,
+          "score_reason": "工程活体材料与电子融合综述",
+          "title_cn": "面向下一代电子器件的工程化活体材料",
+          "one_liner": "综述工程化活体材料（ELM）与柔性生物电子融合，使惰性电子器件具备感知、诊断与自主修复能力。",
+          "key_findings": [
+            "2014年合成生物学与材料科学融合催生ELM，活细胞成为材料的功能组分。",
+            "ELM赋予材料可编程、自修复与环境响应等类生命特性。",
+            "ELM与柔性生物电子结合，形成可感知、诊断和自主修复的动态自适应器件。"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，ELM是细胞工程与材料/器件交叉的新方向，可为活体传感与自修复电子器件提供设计思路。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43256192",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Engineering a Modular Bacterial Galactose Oxidase through CBM Recombination and Second-Shell Substitutions.",
+            "abstract": "Galactose oxidases (GalOxs) are copper-radical enzymes that selectively oxidize primary alcohols, yet the structure-function determinants governing their catalytic efficiency and substrate scope remain incompletely understood, particularly in bacterial enzymes. Here, we combine biochemical and structural characterization with directed evolution of PsGalOx from Pseudarthrobacter siccitolerans. Spectroscopic analysis showed that PsGalOx can form the catalytically competent Cu-(II)-tyrosyl radical state. The enzyme also displays an unusual modular architecture comprising two tandem carbohydrate-binding modules (CBMs). The enzyme preferentially oxidizes d-galactose and d-galactose-containing oligo- and polysaccharides. Functional analyses reveal distinct roles for the two CBM32 domains: CBM32-I enhances polysaccharide binding but limits soluble expression, whereas CBM32-II primarily contributes to protein stability. During directed evolution with d-galactose, recombination between the homologous CBMs generated chimeric single-CBM variants enriched primarily through increased soluble production rather than intrinsic catalytic improvement. Subsequent screening with benzyl alcohol as a model noncarbohydrate substrate selected second-shell substitutions near the copper center that increased intrinsic catalytic turnover and broadened substrate scope. The final variant, 14G3, exhibited approximately 40-, 900-, and 1800-fold higher catalytic efficiencies (k cat/K m) than WT toward d-galactose, 5-hydroxymethylfurfural, and benzyl alcohol, respectively, while retaining the primary copper coordination geometry. These findings identify accessory-domain architecture and second-shell composition as distinct engineering levers for improving soluble enzyme production and catalytic performance in a modular bacterial copper radical oxidase (CRO).",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43256192/",
+            "journal": "Chem & bio engineering",
+            "authors": "Taborda, Frazão, Lopes, et al.",
+            "published": "2026-12-24",
+            "doi": "10.1021/cbe.6c00167"
+          },
+          "score": 62,
+          "score_reason": "定向进化改造半乳糖氧化酶",
+          "title_cn": "通过CBM重组与第二壳层替换工程化模块化细菌半乳糖氧化酶",
+          "one_liner": "PsGalOx的CBM重组提升可溶表达，第二壳层替换提高催化效率并拓宽底物谱。",
+          "key_findings": [
+            "PsGalOx含两个串联CBM32：CBM32-I增强多糖结合但限制可溶表达，CBM32-II主要维持蛋白稳定性。",
+            "同源CBM重组产生单CBM嵌合体，主要通过提高可溶产量而非内在催化活性被富集。",
+            "以苯甲醇筛选获得铜中心附近第二壳层替换，终变体14G3对D-半乳糖、HMF和苯甲醇的kcat/Km分别提高约40、900和1800倍。"
+          ],
+          "why_it_matters": "为合成生物学中铜自由基氧化酶的模块化改造提供可迁移策略：辅助结构域调控可溶表达，第二壳层替换优化催化与底物谱，可用于生物催化与生物制造。",
+          "priority": 3
+        },
+        {
+          "item": {
+            "id": "pubmed:43254621",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Synthetic biology and sustainability: a reality check.",
+            "abstract": "Synthetic biology entertains applications in carbon capture, biofuels, biomanufacturing, and ecosystem restoration. In this opinion article, we assess whether selected practices can deliver sustainability benefits at the scales required. Biomass-based energy illustrates how laboratory success can be challenging to translate into widespread deployment when energy density, land and water demands, and ecological trade-offs constrain actual outputs. The relevance of these limitations depends on the specific production pathway and the magnitude of the contribution expected from it. Comparative advantage may emerge in waste valorization, decentralized biogas production, precision biomanufacturing, environmental remediation, and adaptive ecological interventions. We propose assessing each application against available alternatives at the scale of its intended benefit, taking into account the physical, ecological, economic, and geopolitical conditions that shape deployment.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43254621/",
+            "journal": "Trends in biotechnology",
+            "authors": "Ramanathan, de Lorenzo",
+            "published": "2026-12-29",
+            "doi": "10.1016/j.tibtech.2026.12.007"
+          },
+          "score": 60,
+          "score_reason": "合成生物学可持续性现实评估",
+          "title_cn": "合成生物学与可持续性：现实检验",
+          "one_liner": "合成生物学可持续应用需按目标规模评估，生物质能源受能量密度、土地水与生态权衡制约。",
+          "key_findings": [
+            "生物质能源实验室成功难转化为大规模部署，受能量密度、土地水需求与生态权衡限制。",
+            "局限性的相关性取决于具体生产路径及预期贡献规模。",
+            "比较优势可能出现在废物增值、分散式沼气、精准生物制造、环境修复与适应性生态干预。"
+          ],
+          "why_it_matters": "为合成生物学应用提供按目标规模与替代方案评估的框架，有助于在深圳判断项目落地可行性与资源约束。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43256924",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "A quantitative framework for analyzing toxin-induced growth inhibition and antitoxin-mediated modulation in Escherichia coli toxin-antitoxin systems.",
+            "abstract": "Toxin-antitoxin (TA) systems are widespread genetic modules that regulate bacterial growth and stress responses. Although many toxins have been extensively characterized, toxin-induced growth inhibition is often described qualitatively using terms such as growth arrest, delayed growth, and subsequent increases in population density, limiting systematic comparisons across TA systems. In this study, we applied a unified T7-driven expression system to examine 23 chromosomally encoded TA systems from Escherichia coli MG1655 and quantitatively assess their effects on population growth. Toxin expression produced diverse phenotypes, including sustained growth arrest, monotonic growth suppression, and non-monotonic growth responses. To systematically compare these phenotypes, we developed a quantitative framework based on the area under the growth curve and the time required to reach half-maximal growth. Mapping each toxin within this two-dimensional space revealed that toxin-induced growth inhibition spans a broad continuum rather than forming discrete phenotypic classes. Analysis of cognate TA pairs further showed that TA co-expression produced heterogeneous shifts in population growth trajectories across the tested systems. Several systems, including hipBA and chpSB, maintained robust growth-control properties even in a wild-type background containing endogenous TA loci, highlighting their potential utility for bacterial growth engineering. Together, these findings establish a quantitative framework for comparing toxin-associated growth phenotypes and phenotypic shifts during cognate TA co-expression and provide new insight into the multidimensional nature of TA-dependent growth regulation.IMPORTANCEToxin-antitoxin (TA) systems are often characterized with qualitative terms, such as growth arrest, persistence, and recovery. Although useful as descriptors of individual toxins, these terms offer limited resolution for comparing the diverse growth phenotypes generated by different TA systems. This study shows that toxin-induced growth inhibition is better understood as a continuous, multidimensional phenotype defined by both cumulative growth suppression and growth delay. Likewise, cognate TA co-expression produced varied population growth outcomes among the tested systems rather than uniformly restoring null-like growth profiles. By introducing a quantitative framework for comparing these phenotypes, this work shifts the focus from whether growth is inhibited to how growth inhibition and modulation occur. This framework advances understanding of TA biology and provides a practical basis for identifying TA modules with desirable growth-control properties for synthetic biology and evolutionary engineering.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43256924/",
+            "journal": "Microbiology spectrum",
+            "authors": "Wada, Sato, Fukuoka",
+            "published": "2026-12-30",
+            "doi": "10.1128/spectrum.03405-26"
+          },
+          "score": 58,
+          "score_reason": "毒素-抗毒素定量框架，基因线路相关",
+          "title_cn": "大肠杆菌毒素-抗毒素系统毒素诱导生长抑制与抗毒素调控的定量分析框架",
+          "one_liner": "用统一表达系统定量刻画23个大肠杆菌TA系统，发现毒素生长抑制是连续多维表型而非离散类别。",
+          "key_findings": [
+            "以T7驱动统一表达23个染色体编码TA系统，定量比较群体生长表型。",
+            "基于生长曲线下面积与半最大生长时间构建二维定量框架，揭示抑制呈连续谱。",
+            "同源TA共表达导致异质性生长轨迹偏移；hipBA、chpSB在野生型背景仍具稳健生长调控。"
+          ],
+          "why_it_matters": "为合成生物学中筛选生长调控元件提供可量化、可比较的TA模块评估方法，有助于设计稳健的细菌生长控制与进化工程策略。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43257919",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Hydrogen Bond-Directed Coacervation versus Fibrillation in Minimal Peptides: From Functional Compartments to Near-Superhydrophobic Surfaces.",
+            "abstract": "Coacervates are phase-separated liquid droplets considered as synthetic models of protocells, providing a unique confined microenvironment for biomimetic compartmentalization. We present here the hydrogen bond as a molecular switch that operates between coacervates and fibers. The interplay of intra- and intermolecular hydrogen bonding, π-π stacking, and zipper-like interactions, dictated by the molecular structure and packing arrangement, plays a decisive role in determining whether the peptides undergo liquid condensation or ordered fibrillar assembly. This is illustrated with o-pyridoyl-functionalized dipeptides that show reversible, pH-dependent intramolecular hydrogen bond-driven liquid-liquid phase separation. At pH ≥ 2.0, intramolecular hydrogen bonding drives the system toward coacervate formation. These coacervates function as microreactors, enhancing 1,3-dipolar cycloaddition reaction and hydrazone product formation in aqueous medium. Replacing the o-pyridoyl with a benzoyl group drives fibrillar aggregation. In the benzoyl analogue, a strong parallel β-sheet network along with phenylalanine aromatic zipper drives ordered fibrillar growth making the fiber surface near-superhydrophobic, with a water contact angle approaching 145°. A series of o-pyridoyl and benzoyl-tagged dipeptides was synthesized to investigate the positional role of different amino acids. This work provides an unique paradigm for the strategic design of intramolecular hydrogen bond-driven, switchable peptide coacervates that respond to pH and thermal stimuli, offering a potential candidate for synthetic biology.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43257919/",
+            "journal": "Langmuir : the ACS journal of surfaces and colloids",
+            "authors": "Jawla, Samanta, Haridas",
+            "published": "2026-12-30",
+            "doi": "10.1021/acs.langmuir.6c06081"
+          },
+          "score": 55,
+          "score_reason": "多肽凝聚与纤维化，合成生物学边缘",
+          "title_cn": "氢键导向的极简肽凝聚与纤维化：从功能区室到近超疏水表面",
+          "one_liner": "极简二肽中氢键可切换凝聚与纤维化，凝聚体可作微反应器，纤维表面近超疏水。",
+          "key_findings": [
+            "邻吡啶酰基二肽在pH≥2.0时由分子内氢键驱动液-液相分离形成凝聚体。",
+            "凝聚体作为微反应器增强水相1,3-偶极环加成与腙产物生成。",
+            "换为苯甲酰基后，平行β-折叠与芳香拉链驱动纤维化，水接触角近145°。"
+          ],
+          "why_it_matters": "为合成生物学提供可pH/热响应的极简肽区室与功能表面设计范式，可用于无细胞反应区室化与生物材料界面工程。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "biorxiv:10.64898/2026.12.22.776148",
+            "source": "biorxiv",
+            "source_label": "bioRxiv",
+            "tier": "official",
+            "title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+            "abstract": "Profiling every human cell type with genome-scale CRISPR interference (CRISPRi) is costly and slow. Predicting knockdown responses zero-shot from existing screens could accelerate perturbation studies, yet what drives transfer accuracy remains unclear. We developed calibrated shrinkage pooling (CPOOL), keeping a shared cross-target mean while down-weighting cross-study noise, and Tether (Tether-v1/v2), extending CPOOL with a compact per-gene neural network. After leave-study-out cross-validation on 15 public CRISPRi screens, we evaluated profiled targets in two pre-registered blind tests: smooth muscle cells (HCASMC, 971 targets) and stimulated macrophages (THP-1, 563 targets). In HCASMC, pre-registered Tether-v1 reduced response-weighted MSE versus averaging (12.8%), ridge regression (14.5%) and PIE (17.1%), though zero-change and screen-average baselines gave similar reductions in additional comparisons. In THP-1, CPOOL and Tether reduced response-weighted MSE by 3.3%-4.3%, with Tether-v2 also outperforming the screen average and Tether-v1. Benchmark comparisons showed preserving the shared mean drove most gains, while neural corrections acted mainly as rescaling and unperturbed controls barely altered predictions in tested architectures. However, median split-half reliability was negative in all but one evaluated single-cell screen. In THP-1, equal weighting reversed ridge-regression rankings and lower MSE masked below-chance direction calls. Furthermore, amplitude shifts undermined uncertainty-interval coverage, while synthetic counts distorted single-cell distributions even at true means. Finally, simulated 20-target pilots improved scale calibration versus Tether-v1. Here, calibrated shrinkage pooling around a shared response drove most zero-shot accuracy without relying on unperturbed controls. Overcoming shallow-screen noise, cross-study scale shifts and metric traps requires noise-aware, multi-metric evaluation and small target-cell calibration pilots.",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148v1",
+            "journal": "bioRxiv · bioinformatics",
+            "authors": "Helal, M.,  Riedel, A.",
+            "published": "NA",
+            "doi": "10.64898/2026.12.22.776148"
+          },
+          "score": 55,
+          "score_reason": "CRISPRi预测方法，相关但偏计算",
+          "title_cn": "校准收缩池化与迁移边界：零样本CRISPRi扰动预测",
+          "one_liner": "CPOOL通过保留共享跨靶标均值并降低跨研究噪声，实现零样本CRISPRi敲低响应预测。",
+          "key_findings": [
+            "在15个公开CRISPRi筛选中留一研究交叉验证，并在HCASMC与THP-1两个预注册盲测中评估。",
+            "HCASMC中Tether-v1较平均法、岭回归和PIE分别降低响应加权MSE 12.8%、14.5%和17.1%。",
+            "保留共享均值贡献主要增益；神经校正主要起重缩放作用，未扰动对照影响很小。"
+          ],
+          "why_it_matters": "对合成生物学与功能基因组学团队，零样本预测可减少昂贵CRISPRi筛选；但浅层筛选噪声、跨研究尺度漂移和指标陷阱需多指标评估与小规模校准试点。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43253844",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Janus PER DNA nanomachine enables orthogonal dual-channel amplification and logic programming.",
+            "abstract": "DNA nanomachines with orthogonal multi-channel architectures hold great promise for high-performance biosensing and molecular computation. Herein, we report a Janus primer exchange reaction DNA nanomachine (J-PER) that enables orthogonal dual-channel amplification for dual-mode biosensing and logic programming. A symmetric double-stranded DNA (sym-dsDNA) is designed as the core scaffold, with azide and alkyne moieties site-specifically installed at its central position. Upon target-controlled click chemistry, an in situ-formed triazole knot acts as a polymerase stop site, splitting the sym-dsDNA into two back-to-back PER modules. Each PER module generates distinct amplification products, enabling simultaneous dual-channel nucleic acid amplification with negligible crosstalk, which is highly advantageous for signal calibration in high-interference environments. The nanomachine is demonstrated to respond to a broad spectrum of analytes, including Cu(II), alkaline phosphatase (ALP), and nucleic acids, exhibiting excellent versatility. Furthermore, the nanomachine is successfully applied to construct programmable Boolean logic gates, demonstrating intelligent molecular computing capacity for multi-input decision-making and advanced information processing. This work establishes a novel design principle for orthogonal dual-amplification and programmable biosensing, paving the way for applications in intelligent diagnostics, synthetic biology, and molecular computing systems.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43253844/",
+            "journal": "Biosensors & bioelectronics",
+            "authors": "Ding, Bo, Li, et al.",
+            "published": "2026-12-29",
+            "doi": "10.1016/j.bios.2026.119547"
+          },
+          "score": 52,
+          "score_reason": "DNA纳米机器逻辑编程，分子计算",
+          "title_cn": "Janus PER DNA纳米机器实现正交双通道扩增与逻辑编程",
+          "one_liner": "设计对称双链DNA核心支架，经点击化学原位形成三唑结，分裂为两个背靠背PER模块，实现正交双通道扩增与逻辑编程。",
+          "key_findings": [
+            "对称双链DNA中心位点特异性安装叠氮与炔基，靶控点击化学原位形成三唑结作为聚合酶终止位点。",
+            "三唑结将支架分裂为两个背靠背PER模块，各自产生不同扩增产物，双通道扩增串扰可忽略。",
+            "可响应Cu(II)、碱性磷酸酶和核酸等多种分析物，并构建可编程布尔逻辑门。"
+          ],
+          "why_it_matters": "为合成生物学与智能诊断提供正交双通道扩增和可编程逻辑设计原则，可用于高干扰环境下的多靶标检测与分子计算系统构建。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43255509",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Phase separation in cytoskeletal homeostasis: pathological mechanisms and therapeutic implications.",
+            "abstract": "Liquid-liquid phase separation (LLPS) is a fundamental mechanism by which intracellular biomolecules spontaneously assemble into membrane-less condensates through multivalent weak interactions, enabling spatiotemporal compartmentalization and regulation. The cytoskeleton-comprising microtubules, actin filaments, and intermediate filaments-provides the structural basis for essential cellular processes including morphological maintenance, motility, and intracellular transport. Classical regulatory paradigms, centered on linear signaling cascades and site-specific post-translational modifications, fall short of fully explaining the rapid, site-specific, reversible, and multicomponent coordination inherent to cytoskeletal remodeling. Recent evidence demonstrates that LLPS governs cytoskeletal dynamics via a tripartite framework-phase-separating drivers coupled with cytoskeleton-binding functional modules-operating at three hierarchically organized levels: enrichment of components to lower nucleation energy barriers, signaling compartmentalization for precision switching, and functional coupling to integrate multi-pathway crosstalk. Collectively, these constitute a novel LLPS-cytoskeleton regulatory axis. Dysregulation of this axis is intimately linked to the pathogenesis of major diseases, including tumor invasion and metastasis, neurodegenerative disorders, cardiovascular diseases, and bone metabolic diseases. This axis not only presents an emerging therapeutic intervention target but also offers versatile modules for synthetic biology engineering. This review systematically dissects the molecular underpinnings and core operational modes of LLPS in cytoskeletal regulation, synthesizes common themes underlying its physiological functions and pathological aberrations, and summarizes current targeted intervention strategies, synthetic biology applications, and prevailing technical bottlenecks. We further discuss future directions to address central field controversies, thereby establishing a comprehensive theoretical framework to propel both basic research and clinical translation.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43255509/",
+            "journal": "Frontiers in cell and developmental biology",
+            "authors": "Liu, Mao, Luo, et al.",
+            "published": "2026-01-01",
+            "doi": "10.3389/fcell.2026.2023278"
+          },
+          "score": 50,
+          "score_reason": "相分离与细胞骨架综述",
+          "title_cn": "细胞骨架稳态中的相分离：病理机制与治疗启示",
+          "one_liner": "综述提出LLPS-细胞骨架调控轴，阐明相分离通过三级机制调控骨架动态并关联多种疾病。",
+          "key_findings": [
+            "提出相分离驱动因子与骨架结合模块构成的三方框架，在三个层级调控骨架动态",
+            "机制包括降低成核能垒的组分富集、信号区室化精准切换及多通路功能耦合",
+            "该轴失调与肿瘤侵袭转移、神经退行、心血管及骨代谢疾病相关，并可用于合成生物学工程"
+          ],
+          "why_it_matters": "为合成生物学提供可编程的相分离模块设计思路，可用于构建骨架动态调控回路；同时提示疾病靶点与工程化应用方向。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43257851",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Public perceptions of microbial factories and their applications in synthetic biology.",
+            "abstract": "Synthetic biology is a rapidly evolving research field where microorganisms are genetically reprogrammed to produce valuable industrial and medical products. However, public perception regarding the development and intended use of these microbial factories remains poorly understood. To address this, we conducted an online questionnaire surveying 503 English-speaking participants from 20 different countries about their general perception of microbial factories and their perceived safety and benefits across four specific applications of microbial factories: mycelium art, bioremediation with engineered soil bacteria, microbial stevia production and living lactobacilli bacteria as a vaccine. Overall, participants expressed generally positive views on the development and application of microbial factories. However, acceptance varied strongly by the application and was mediated by the potential impact of a specific application. Lactobacilli-based vaccines and bioremediation with engineered soil bacteria were generally more supported than microbial production of stevia and mycelium art. These findings highlight the importance of integrating public perception in ethical research. Understanding societal views on safety and benefits can help guide responsible development of microbial factories and shape regulatory frameworks regarding GMOs.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43257851/",
+            "journal": "PloS one",
+            "authors": "Van Tente, Gehrmann, Boon, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1371/journal.pone.0363895"
+          },
+          "score": 45,
+          "score_reason": "公众认知调查，非技术核心",
+          "title_cn": "公众对微生物工厂及其合成生物学应用的认知",
+          "one_liner": "503名受访者对微生物工厂总体持正面态度，但接受度因具体应用而异。",
+          "key_findings": [
+            "在线问卷覆盖20国503名英语受访者，评估四类微生物工厂应用。",
+            "乳酸菌疫苗与工程菌生物修复的支持度高于甜菊糖生产与菌丝体艺术。",
+            "接受度受具体应用的潜在影响调节，而非整体技术本身。"
+          ],
+          "why_it_matters": "为合成生物学产品在中国的公众沟通、伦理审查与监管框架设计提供实证参考，尤其涉及GMO与活菌疫苗等敏感应用。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43255154",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Advancing Mesenchymal Stem Cell-Based Interventions in Aging: Therapeutic Potential of Mesenchymal Stem Cells and Mesenchymal Stem Cell-Derived Extracellular Vesicles.",
+            "abstract": "Mesenchymal stem cells (MSCs) and MSC-derived extracellular vesicles (MSC-EVs) hold great potential for treating aging and age-related diseases. MSCs have been recognized for their multi-target effects, counteracting systemic decline by recalibrating immune responses, restoring metabolic homeostasis, and enhancing regenerative signaling across various tissues. Consistent with this therapeutic profile, MSC-EVs represent a cell-free therapeutic platform that recapitulates many of the regenerative and immunomodulatory functions of their parent cells. By transferring bioactive cargoes, including proteins, lipids, and regulatory RNAs, MSC-EVs can mitigate cellular senescence, attenuate chronic inflammation, and promote tissue repair and angiogenesis in multiple age-associated contexts. In this review, we summarize the therapeutic efficacy and mechanisms underlying MSC-and MSC-EV-based interventions observed in preclinical models of natural and induced aging, as well as in models of disease and tissue repair. We also provide an overview of current clinical trials evaluating these modalities for age-related conditions, highlighting early safety and efficacy data alongside remaining translational challenges. Furthermore, we discuss how recent progress in aging research can translate into advanced regenerative medicine, emphasizing opportunities to integrate geroscience-based strategies into future clinical research and therapeutic applications.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43255154/",
+            "journal": "International journal of stem cells",
+            "authors": "Son, Choi, Kim, et al.",
+            "published": "2026-12-30",
+            "doi": "10.15283/ijsc26086"
+          },
+          "score": 40,
+          "score_reason": "MSC综述，非合成生物学核心",
+          "title_cn": "推进基于间充质干细胞的衰老干预：MSC 及其来源细胞外囊泡的治疗潜力",
+          "one_liner": "综述 MSC 与 MSC-EV 通过免疫调节、代谢稳态和抗衰老信号延缓衰老及年龄相关疾病。",
+          "key_findings": [
+            "MSC 具多靶点效应，可重校准免疫、恢复代谢稳态并增强组织再生信号。",
+            "MSC-EV 作为无细胞平台，经蛋白、脂质和调控 RNA 传递减轻细胞衰老与慢性炎症。",
+            "汇总自然与诱导衰老临床前模型及在研临床试验，提示早期安全性与疗效数据。"
+          ],
+          "why_it_matters": "为合成生物学背景研究者提供 MSC-EV 无细胞疗法在衰老干预中的机制与临床转化全景，可评估工程化 EV 递送与再生医学方向的机会。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43254964",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Factorial screening of enzymatic methylation sequencing protocols for cell-free DNA analysis in plasma.",
+            "abstract": "BackgroundEnzymatic methylation sequencing (EM-seq) provides an alternative to bisulfite conversion for cell-free DNA (cfDNA) methylation analysis with reduced DNA degradation.ObjectiveTo identify which library-preparation, pre-analytical, and sequencing factors affect EM-seq methylation and quality readouts on plasma cfDNA, and to provide preliminary guidance for protocol control.MethodsWe systematically characterize key factors affecting EM-seq performance on cfDNA from blood plasma: (1) library-prep factors like DNA input, post-ligation and post-PCR bead ratios, different denaturation agents, protocol variants, and spike-in lot; (2) pre-analytical factors like collection tubes with and without preservation reagent, storage delay, hemolysis, manual and automated DNA extraction methods; and (3) sequencing chemistry.ResultsFive of the eleven screened factors had a detectable, directional effect. Detected: automated EZ2 yielded 3-4 pp lower global CpG methylation than manual CNA, with larger differences at more highly methylated CpG sites; higher post-PCR bead ratio enriched shorter fragments (short/mononucleosome ratio +0.27, fragment peak about 1 bp shorter, mapping rate +3.1 pp); formamide raised non-CpG CHG/CHH methylation by about 0.3 pp versus NaOH, with CpG unchanged; longer storage (3 d vs 1 h) raised mapping rate (+1.1 pp) and lowered M-bias range; Streck tubes raised pUC19 methylation retention versus EDTA (+0.35 pp). Not detected: DNA input, post-ligation bead ratio, protocol variant, spike-in lot, and hemolysis. Global CpG methylation did not differ between standard sequencing-by-synthesis (SBS) and XLEAP-SBS chemistry (p = 0.97).ConclusionsAmong the factors screened, extraction kit and post-PCR bead ratio showed the largest observed effects on cfDNA EM-seq output and are candidates for targeted follow-up of shorter cfDNA fragment enrichment.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43254964/",
+            "journal": "Tumour biology : the journal of the International Society for Oncodevelopmental Biology and Medicine",
+            "authors": "Uhlig, Polatoglou, Mayer, et al.",
+            "published": "2026-01-01",
+            "doi": "10.1177/14230380261519163"
+          },
+          "score": 35,
+          "score_reason": "cfDNA甲基化测序方法学，边缘",
+          "title_cn": "血浆游离DNA酶法甲基化测序方案的因素筛选",
+          "one_liner": "筛选11个因素，发现提取试剂盒和PCR后磁珠比例对血浆cfDNA的EM-seq输出影响最大。",
+          "key_findings": [
+            "自动化EZ2提取的全局CpG甲基化比手动CNA低3-4个百分点，高甲基化位点差异更大。",
+            "提高PCR后磁珠比例可富集短片段：短/单核小体比+0.27，片段峰短约1bp，比对率+3.1个百分点。",
+            "甲酰胺使非CpG CHG/CHH甲基化升高约0.3个百分点；Streck管较EDTA提高pUC19甲基化保留+0.35个百分点。"
+          ],
+          "why_it_matters": "为血浆cfDNA的EM-seq方案优化提供实证依据，尤其提示提取方法和磁珠比例是控制甲基化偏差与富集短片段的优先靶点，对液体活检甲基化标志物开发有直接参考价值。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "pubmed:43254649",
+            "source": "pubmed",
+            "source_label": "PubMed",
+            "tier": "official",
+            "title": "Circulating cell-free tumor DNA analysis identifies therapy-related myeloid neoplasms in heavily pre-treated multiple myeloma patients.",
+            "abstract": "BACKGROUND: Therapy-related myeloid neoplasms (t-MN) are rare but serious complications of cytotoxic therapy, and tools to identify patients at increased risk are lacking. Circulating cell-free DNA (cfDNA) sequencing is a non-invasive approach for genomic profiling; however, clonal hematopoiesis (CH) can confound interpretation of cfDNA findings. We hypothesized that cfDNA sequencing could simultaneously detect myeloma-associated and CH-derived variants, providing a non-invasive strategy to monitor clonal evolution and assess t-MN risk in heavily pre-treated multiple myeloma (MM) patients.\nPATIENTS AND METHODS: We performed targeted sequencing of plasma cfDNA samples from 39 heavily pre-treated patients with relapsed/refractory myeloma (RRMM) undergoing clinical evaluation at Royal Prince Alfred Hospital, Sydney, Australia. Participants were prospectively enrolled irrespective of disease status, treatment stage or response. The cohort also included four patients with pre-malignant monoclonal gammopathy of undetermined significance (MGUS) and five with newly-diagnosed myeloma (NDMM). Matched bone marrow and peripheral blood samples were available in a subset of patients for comparative genomic analyses and variant interpretation.\nRESULTS: Myeloid/CH-associated mutations predominated in cfDNA from 50% of heavily pre-treated patients. In patients who subsequently developed t-MN, BM mutations were generally concordant with variants detected in cfDNA. Serial cfDNA monitoring identified emerging myeloid variants prior to t-MN diagnosis in selected patients.\nCONCLUSION: These findings demonstrate that targeted cfDNA sequencing can detect both myeloma- and CH-associated variants and may provide a non-invasive approach for monitoring clonal evolution in heavily pre-treated MM patients. Further investigation is warranted to determine its utility in risk stratification and early detection of therapy-related myeloid neoplasms.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43254649/",
+            "journal": "Clinical lymphoma, myeloma & leukemia",
+            "authors": "Kwarteng, Kong, Ringkowski, et al.",
+            "published": "2026-12-10",
+            "doi": "10.1016/j.clml.2026.12.003"
+          },
+          "score": 30,
+          "score_reason": "cfDNA检测髓系肿瘤，临床弱相关",
+          "title_cn": "循环游离肿瘤DNA分析识别重度预处理多发性骨髓瘤患者的治疗相关髓系肿瘤",
+          "one_liner": "靶向cfDNA测序可同时检出骨髓瘤与克隆性造血变异，或可无创监测t-MN风险。",
+          "key_findings": [
+            "39例重度预处理复发/难治骨髓瘤患者血浆cfDNA靶向测序，50%以髓系/CH相关突变为主要变异。",
+            "发生t-MN者骨髓突变与cfDNA检出变异基本一致，部分患者t-MN诊断前已见髓系变异出现。",
+            "部分患者有配对骨髓与外周血样本，用于比较基因组分析与变异解读。"
+          ],
+          "why_it_matters": "为多发性骨髓瘤患者提供无创监测克隆演化与t-MN早期预警的cfDNA策略，对合成生物学背景的液体活检与基因检测开发有参考价值。",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "新药与疗法",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:7c9adee0393c6f7d",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+            "abstract": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+            "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 55,
+          "score_reason": "FDA政策动向，间接相关",
+          "title_cn": "STAT+：2027年FDA值得关注的三大关键议题",
+          "one_liner": "STAT盘点2027年FDA三大看点：桑德斯主导关键拨款法案，AI崛起带来监管挑战。",
+          "key_findings": [
+            "Bernie Sanders掌控一项关键拨款法案，或影响FDA资金与政策走向",
+            "AI的快速崛起给FDA监管带来重大挑战",
+            "文章梳理2027年FDA需重点关注的三大议题"
+          ],
+          "why_it_matters": "FDA资金与AI监管走向将直接影响合成生物学相关疗法、基因编辑与AI辅助药物研发的审批路径与合规成本，值得提前跟踪。",
+          "priority": 2
+        },
+        {
+          "item": {
+            "id": "rss:491655a81c6b8cd6",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Opinion: How the U.S. medical school association thinks about AI",
+            "abstract": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+            "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 25,
+          "score_reason": "医学教育AI观点，弱相关",
+          "title_cn": "观点：美国医学院协会如何看待AI",
+          "one_liner": "AAMC领导人撰文呼吁医学教育者采用新方法评估AI在医学教育中的效果。",
+          "key_findings": [
+            "AAMC领导人主张医学及健康专业教育者必须采用新方法",
+            "核心问题是确定AI对谁有效、在何种场景下有效",
+            "文章为观点评论，未提供具体数据或政策细节"
+          ],
+          "why_it_matters": "合成生物学博士若关注AI辅助研发与人才培养，可借此了解美国医学教育界对AI评估框架的取向，判断行业人才与工具标准走向。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:fc297b02839c171f",
+            "source": "rss",
+            "source_label": "STAT News",
+            "tier": "curated",
+            "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+            "abstract": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+            "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+            "journal": "STAT News",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 20,
+          "score_reason": "读者观点评论，无实质信息",
+          "title_cn": "观点：STAT 读者对 2026 年医学最激烈的看法",
+          "one_liner": "STAT 读者评论文章，讨论 2026 年医疗与科研经费动荡，并称其像“胸痛送急诊”。",
+          "key_findings": [
+            "读者观点文章，非新药或临床数据报道",
+            "聚焦 2026 年医疗体系与科研经费动荡",
+            "以“胸痛送急诊”比喻行业危机"
+          ],
+          "why_it_matters": "对合成生物学研究者而言，科研经费与监管环境变化直接影响项目立项和融资节奏，可作为行业情绪参考。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:739f47dac665a109",
+            "source": "rss",
+            "source_label": "Endpoints News",
+            "tier": "curated",
+            "title": "Oura refreshes registration filing months after postponing IPO",
+            "abstract": "Three months after Oura pulled its initial public offering, the smart ring maker on Wednesday filed an amended registration statement with the SEC. Oura in September delayed its public market debut at ...",
+            "url": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+            "journal": "Endpoints News",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 15,
+          "score_reason": "智能戒指公司IPO，与生物医药无关",
+          "title_cn": "Oura推迟IPO三个月后更新SEC注册文件",
+          "one_liner": "智能戒指厂商Oura在推迟IPO三个月后向SEC提交修订注册声明。",
+          "key_findings": [
+            "Oura于9月推迟上市，三个月后提交修订注册声明",
+            "公司为智能戒指制造商，此次为IPO注册文件更新",
+            "摘要未披露发行规模、估值或时间表等细节"
+          ],
+          "why_it_matters": "与合成生物学及新药研发无直接关联，属可穿戴健康硬件公司资本市场动态，仅作行业背景了解。",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "政策公告",
+      "cards": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "cards": [
+        {
+          "item": {
+            "id": "rss:0070b15f66bc9bb1",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+            "abstract": "Op-ed: A fridge should keep food cold, even without the latest software.",
+            "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 25,
+          "score_reason": "智能硬件评论，弱相关",
+          "title_cn": "2026年智能设备公司的成长阵痛由消费者买单",
+          "one_liner": "评论指出，智能家电因软件更新与云服务依赖，连冰箱制冷这类基础功能都可能失效。",
+          "key_findings": [
+            "智能设备公司扩张期的软件与云服务问题，成本转嫁给消费者",
+            "冰箱等基础家电在缺少最新软件时无法正常制冷",
+            "文章为评论观点，未提供具体厂商或数据"
+          ],
+          "why_it_matters": "对合成生物学背景的读者，提示生物设备与实验室自动化同样依赖软件和云服务，选型与运维需评估离线可用性与长期支持。",
+          "priority": 1
+        },
+        {
+          "item": {
+            "id": "rss:8c70d96b63b0e14f",
+            "source": "rss",
+            "source_label": "Ars Technica",
+            "tier": "curated",
+            "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+            "abstract": "One court after another rejects claim that sports event contracts aren't gambling.",
+            "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+            "journal": "Ars Technica",
+            "authors": "",
+            "published": "2026-12-30",
+            "doi": null
+          },
+          "score": 10,
+          "score_reason": "预测市场法律，无关",
+          "title_cn": "预测市场2026：自称不是赌博，法官：你就是",
+          "one_liner": "多家法院接连驳回预测市场平台“体育赛事合约非赌博”的抗辩，认定其属赌博。",
+          "key_findings": [
+            "法院逐案否定预测市场关于体育赛事合约不构成赌博的主张",
+            "争议核心是体育事件合约是否落入赌博监管范围",
+            "监管与司法压力持续上升，平台合规空间收窄"
+          ],
+          "why_it_matters": "与合成生物学无直接关联，但提示美国对事件合约的监管收紧，若涉及生物科技预测市场或相关投资需留意合规风险。",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
